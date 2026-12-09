@@ -1,11 +1,11 @@
 ---
-title: "Kartenspiel Punktezettel: Punkte für 34 Kartenspiele führen"
+title: "Kartenspiel Punktezettel: Punkte für 37 Kartenspiele führen"
 slug: card-game-score-sheets
 locale: de
 type: pillar
 category: card
-meta_title: "Kartenspiel Punktezettel für 34 Kartenspiele"
-meta_description: "Wertungsregeln und digitale Punktezettel für 34 Kartenspiele, von Klaverjassen und Bridge bis Hearts, Canasta und Spades. Rechnende Punktezettel, ohne Konto."
+meta_title: "Kartenspiel Punktezettel für 37 Kartenspiele"
+meta_description: "Wertungsregeln und digitale Punktezettel für 37 Kartenspiele, von Klaverjassen und Bridge bis Hearts, Canasta und Spades. Rechnende Punktezettel, ohne Konto."
 primary_keyword: "kartenspiele punkte app"
 secondary_keywords:
   - "skat zaehlen"
@@ -15,7 +15,7 @@ secondary_keywords:
   - "digitaler punktezettel karten"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -33,7 +33,7 @@ internal_links:
 trademark_note: "Uno, Uno Flip und Beverbende sind Marken ihrer jeweiligen Verlage. Braggster steht in keiner Verbindung dazu, wird nicht unterstützt, und jeder Name wird ausschließlich beschreibend verwendet."
 ---
 
-# Kartenspiel Punktezettel: Punkte für 34 Kartenspiele führen
+# Kartenspiel Punktezettel: Punkte für 37 Kartenspiele führen
 
 Fast jedes Kartenspiel, das man zweimal spielt, braucht einen Punktezettel, und fast jeder Haushalt
 führt Punkte auf dieselbe Art: ein abgerissenes Blatt Papier, ein Stift, der verschwunden ist, und
@@ -42,7 +42,7 @@ einen rechnenden Punktezettel, gebaut für genau das Spiel, das du spielst, soda
 Konstruktion stimmt und nicht durch Kopfrechnen.
 
 Dieser Guide zeigt, wie die Wertung in den wichtigsten Kartenspiel-Familien funktioniert, und welche
-der 34 Kartenspiele in Braggster zu welcher Familie gehören.
+der 37 Kartenspiele in Braggster zu welcher Familie gehören.
 
 ## Was ein Kartenspiel-Punktezettel leisten muss
 
@@ -59,7 +59,7 @@ Punktezettel muss wissen:
   das vertauscht, setzt den Verlierer an die erste Stelle.
 - **Wann die Partie endet.** Bis 500, bis 11, sechzehn Runden, oder wer zuerst keine Karten mehr hat.
 
-Braggsters Punktezettel kodieren alle vier pro Spiel, deshalb gibt es 34 davon statt einer einzigen
+Braggsters Punktezettel kodieren alle vier pro Spiel, deshalb gibt es 37 davon statt einer einzigen
 Tabelle.
 
 ## Stichspiele
@@ -70,7 +70,7 @@ Wertung kommt aus den erbeuteten Karten oder den gewonnenen Stichen.
 **Punkte-Fang.** Das Deck trägt eine feste Anzahl Kartenpunkte, die jede Runde aufgeteilt werden.
 Klaverjassen teilt 162 Punkte plus Roem zwischen zwei Teams auf. [Jass](/games/) macht dasselbe über
 36 Karten mit Weis-Kombinationen und einem Trumpf-Multiplikator. Belote, Briscola, Scopa, Skat,
-Doppelkopf, Schnapsen, Königrufen und Cuarenta funktionieren alle nach diesem Prinzip mit
+Doppelkopf, Schnapsen, Tarot und Cuarenta funktionieren alle nach diesem Prinzip mit
 unterschiedlichen Decks und Zielen.
 
 **Stichzählung.** Die Karten haben keinen Einzelwert, du zählst nach Anzahl der Stiche. Whist zählt
@@ -128,9 +128,9 @@ Push ist 1, eine Niederlage ist 0.
 Das ist Absicht. Braggster hält Ergebnisse fest, niemals Beträge. Es gibt nirgendwo in der App etwas,
 das Geld vertritt.
 
-Blackjack lässt sich in der App auch wirklich spielen: Es teilt Hände gegen den Dealer aus, mit Hit
-und Stand, und wertet das Ergebnis über denselben Rundenweg wie ein per Tastatur eingetragenes
-Ergebnis.
+Blackjack lässt sich in der App auch wirklich spielen, in den Varianten Klassisch und Europäisch: Es
+teilt Hände gegen den Dealer aus, mit Hit und Stand, und wertet das Ergebnis über denselben Rundenweg
+wie ein per Tastatur eingetragenes Ergebnis. Atlantic City und Spanisch 21 werden von Hand gewertet.
 
 ## Solo-Kartenspiele
 
@@ -142,7 +142,7 @@ Vertiefung: [Solitaire Wertung und das Klondike Brett](/blog/how-to-score-solita
 
 ## Regionale Kartenspiele in einer App
 
-Der Sinn eines Katalogs mit 34 Kartenspielen ist unter anderem, dass das Spiel, das deine Familie
+Der Sinn eines Katalogs mit 37 Kartenspielen ist unter anderem, dass das Spiel, das deine Familie
 spielt, vermutlich dabei ist, selbst wenn außerhalb deines Landes kaum jemand davon gehört hat.
 Braggster markiert jedes Spiel mit den Ländern, in denen es fest verankert ist, sodass der Katalog auf
 deine Region vorgefiltert werden kann:
@@ -150,8 +150,8 @@ deine Region vorgefiltert werden kann:
 | Region | Erfasste Kartenspiele |
 |---|---|
 | Niederlande, Belgien | Klaverjassen, Pesten, Toepen, Jokeren, Bollen, Beverbende, Whist |
-| Deutschland, Österreich, Schweiz | Skat, Doppelkopf, Schnapsen, Königrufen, Jass |
-| Frankreich, Monaco | Belote, Bridge, Königrufen |
+| Deutschland, Österreich, Schweiz | Skat, Doppelkopf, Schnapsen, Tarot (Königrufen), Jass |
+| Frankreich, Monaco | Belote, Bridge, Tarot (Französisches Tarot) |
 | Italien, San Marino | Briscola, Scopa, Canasta |
 | Spanien | Mus, Briscola, Scopa |
 | Brasilien, Argentinien, Chile | Truco, Canasta, Briscola, Scopa |

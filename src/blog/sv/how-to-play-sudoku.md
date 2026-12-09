@@ -15,7 +15,7 @@ secondary_keywords:
   - "bli bättre på sudoku"
   - "sudoku pennanteckningar"
 search_intent: informational
-updated: 2026-10-21
+updated: 2026-12-09
 priority: 1
 schema:
   - Article
@@ -108,7 +108,9 @@ appen talar ju om ifall du har fel. Ta bort det så måste du faktiskt vara säk
 Misstag räknas i tysthet och avslöjas i sammanfattningen på slutet, så du får veta hur ren din lösning
 var utan att bli tillsagd under vägen.
 
-Hjälpmedel som finns: **pennanteckningar och tips.** Inget annat.
+Hjälpmedel som finns: **pennanteckningar, tips och Ångra.** När alla rutor är ifyllda men pusslet inte
+är löst säger appen det, och **Visa fel rutor** markerar de felaktiga siffrorna för priset av ett tips.
+Inget annat.
 
 ## Hur en lösning poängsätts
 
@@ -130,7 +132,8 @@ Inte medan du spelar. Misstag räknas i tysthet och visas i sammanfattningen. De
 samtliga pussel i appen.
 
 **Kan jag använda pennanteckningar?**
-Ja. Pennanteckningar och tips är de två hjälpmedlen.
+Ja. Pennanteckningar är ett av hjälpmedlen, tillsammans med tips, Ångra och Visa fel rutor på ett fullt
+rutnät.
 
 **Kommer pusslen tillbaka?**
 Nej. De skapas på nytt vid behov av en seedad generator och hämtas inte ur en medföljande bank, så

@@ -17,7 +17,7 @@ secondary_keywords:
 search_intent: informational
 priority: 1
 published: 2026-09-28
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -32,6 +32,7 @@ internal_links:
   - /games/backgammon/
   - /games/reversi/
   - /games/memory/
+  - /games/freestyle/
   - /blog/how-to-score-yahtzee/
   - /blog/how-to-play-memory/
   - /blog/how-to-score-backgammon/
@@ -118,6 +119,8 @@ In beiden Fällen gibt es kein Konto anzulegen, keinen Benutzernamen und keine F
 - **[Memory](/games/memory/)**, für bis zu sechs Spieler. Nur das Handy des Gastgebers kennt die
   Anordnung; jedes andere Handy sieht die offenen Karten und sonst nichts, sodass niemand schummeln
   kann. Siehe [Memory Spielregeln](/blog/how-to-play-memory/).
+- **[Freestyle](/games/freestyle/)**, der kostenlose Karten- und Würfeltisch, an dem jeder nur seine
+  eigene Hand sieht.
 
 ![Ein Yahtzee-Punktezettel für Alex, Sam, Mia und Lee, darunter der digitale Würfelwurf von Alex und was dieser Wurf in jeder Kategorie bringen würde](shot:yahtzee "Yahtzee, mit digitalen Würfeln für den ganzen Tisch.")
 ![Ein Schachbrett in der Grundstellung, Alex ist gegen Sam am Zug, ein weißer Springer ist ausgewählt und seine zwei möglichen Züge sind markiert](shot:chess "Schach, bei dem jeder Zug nach den Regeln geprüft wird.")
@@ -177,7 +180,7 @@ online per Einladungslink. Beide Spieler sehen das Brett live, und jeder zieht v
 **Können wir online mit Freunden spielen, die nicht im selben Raum sind?**
 Ja. Eröffne einen Tisch, tippe auf **Einladung senden** und schicke den Link per WhatsApp oder eine
 andere App, oder lies den Code aus 8 Zeichen vor. Es funktioniert mit Yahtzee, Memory, Chess,
-Checkers, Internationales Damespiel, Backgammon und Othello. Du musst kein Konto anlegen, das Beitreten ist
+Checkers, Internationales Damespiel, Backgammon, Othello und Freestyle. Du musst kein Konto anlegen, das Beitreten ist
 kostenlos, und die Partie ist Ende-zu-Ende-verschlüsselt, der Server reicht sie also nur weiter und
 kann sie nicht lesen.
 
@@ -193,6 +196,7 @@ Spieler online können sich einen Tisch teilen.
 **Wie viele Spieler können an einem Tisch mitspielen?**
 Yahtzee und Memory erlauben bis zu sechs Spieler, ein Handy pro Person. Chess, Checkers, Internationales
 Damespiel, Backgammon und Othello sind Zweispielerspiele, also zwei Handys.
+Freestyle erlaubt bis zu acht Spieler, ein Handy pro Person.
 
 **Muss jeder das Spiel kaufen?**
 Nein. Nur der Gastgeber braucht das Spiel. Das Beitreten zu einem Tisch ist kostenlos, im WLAN und

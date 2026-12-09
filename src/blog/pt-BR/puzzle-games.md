@@ -15,7 +15,7 @@ secondary_keywords:
   - "jogos de quebra cabeça sem anúncio"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -159,7 +159,9 @@ Coloque um dígito errado e o app não vai piscar vermelho. Os erros são contad
 revelados no resumo da solução, no final. Um quebra-cabeça que avisa na hora quando você erra não
 é mais bem um quebra-cabeça de lógica, é um jogo de tentativa com validador.
 
-As ajudas são apenas anotações a lápis e dicas, dependendo do quebra-cabeça.
+As ajudas são anotações a lápis, dicas e Desfazer, dependendo do quebra-cabeça. Nas grades de
+números, quando todas as casas estão preenchidas mas o quebra-cabeça não está resolvido,
+**Mostrar casas erradas** marca as erradas ao custo de uma dica.
 
 ## Por que a solução única importa
 

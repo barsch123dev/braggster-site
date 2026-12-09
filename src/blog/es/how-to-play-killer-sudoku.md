@@ -16,7 +16,7 @@ secondary_keywords:
   - "sudoku de sumas como se juega"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -123,8 +123,10 @@ jaulas: cinco tonos, bordes discontinuos y una etiqueta de suma en la esquina. C
 para que las jaulas contiguas siempre se diferencien sin que la cuadrícula se convierta en una
 carta de colores.
 
-Las ayudas son las notas a lápiz y las pistas. No hay indicación en vivo de errores en ningún puzle
-de Braggster, así que los errores se cuentan en silencio y se revelan en el resumen final. La
+Las ayudas son las notas a lápiz, las pistas y Deshacer. No hay indicación en vivo de errores en
+ningún puzle de Braggster, así que los errores se cuentan en silencio y se revelan en el resumen
+final. Cuando todas las casillas están llenas pero el puzle no está resuelto, Mostrar casillas
+incorrectas marca las cifras erróneas a cambio de una pista. La
 puntuación es el tiempo de resolución más una penalización por error y por pista, y gana el total
 más bajo.
 

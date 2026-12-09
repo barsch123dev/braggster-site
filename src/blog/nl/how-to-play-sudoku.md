@@ -16,7 +16,7 @@ secondary_keywords:
   - "sudoku potloodnotities"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -110,7 +110,9 @@ de app je toch wel vertelt of je fout zit. Neem dat weg en je moet echt zeker zi
 Fouten worden stilzwijgend geteld en onthuld in de samenvatting aan het eind, zodat je te weten komt
 hoe schoon je oplossing was zonder erdoorheen gehouden te worden.
 
-Beschikbare hulpmiddelen: **potloodnotities en hints.** Niets anders.
+Beschikbare hulpmiddelen: **potloodnotities, hints en Ongedaan maken.** Zodra alle vakjes zijn
+ingevuld maar de puzzel niet is opgelost, meldt de app dat, en **Toon foute vakjes** markeert de
+foute cijfers voor de prijs van één hint. Niets anders.
 
 ## Hoe een oplossing gescoord wordt
 
@@ -132,7 +134,8 @@ Niet tijdens het spelen. Fouten worden stilzwijgend geteld en getoond in de same
 bewust zo bij elke puzzel in de app.
 
 **Kan ik potloodnotities gebruiken?**
-Ja. Potloodnotities en hints zijn de twee hulpmiddelen.
+Ja. Potloodnotities zijn een van de hulpmiddelen, naast hints, Ongedaan maken en Toon foute vakjes
+bij een vol diagram.
 
 **Herhalen de puzzels zich ooit?**
 Nee. Ze worden vers gegenereerd op aanvraag door een gezaaide generator in plaats van uit een

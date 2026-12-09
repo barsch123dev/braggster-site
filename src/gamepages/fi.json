@@ -5,19 +5,19 @@
   },
   "jass": {
     "lead": "Jass on Sveitsin kansallinen korttipeli: kaksi kahden joukkuetta, 36 korttia ja kisa 2500 pisteeseen Weis-yhdistelmin ja valttikertoimin.",
-    "scoring": "Joka kierroksella kirjaat korttipisteet, mahdolliset Weisit ja pöydässänne sovitun kertoimen sopimukselle, olipa se väri, Obenabe tai Undenufe. Pistelista pitää kokonaissummat kohti lukemaa 2500. Schieber on oletus, ja Coiffeur-pelimuodossa jokainen kuudesta sopimustyypistä pelataan tasan kerran."
+    "scoring": "Joka kierroksella kirjaat korttipisteet jaon 157 pisteestä, tai kytket Matsin päälle, kun joukkue vie kaikki yhdeksän tikkiä 257 pisteellä, sekä parhaan Weisin, mahdollisen Stöckin ja pöydässänne sovitun kertoimen sopimukselle, olipa se väri, Obenabe tai Undenufe. Pistelista pitää kokonaissummat kohti lukemaa 2500 tai valitsemaanne tavoitetta. Schieber on oletus, ja Coiffeur-pelimuodossa jokainen kuudesta sopimustyypistä pelataan tasan kerran."
   },
   "belote": {
     "lead": "Belote on ranskalainen tikkipeli kahdelle kahden joukkueelle: huuda valtti, kerää pelin 162 pistettä ja ilmoita belote-rebelote.",
-    "scoring": "Jokaisessa jaossa pistelista pisteyttää sopimuksen joukkueiden kesken. Valtin nimennyt joukkue pitää pisteensä vain, jos se ottaa enemmän kuin toinen joukkue. Muuten jako on dans ja puolustajat saavat kaikki 162 pistettä sekä belote-bonukset. Capot lisää 90, ja Coinche-pelimuodossa tulos kaksinkertaistuu tai nelinkertaistuu. Pelatkaa sovittuun summaan, yleensä 501 tai 1000."
+    "scoring": "Klassinen-pelimuodossa pistelista pisteyttää jokaisen jaon joukkueiden kesken: valtin nimennyt joukkue pitää pisteensä vain, jos se ottaa enemmän kuin toinen joukkue, muuten jako on dans ja puolustajat saavat kaikki 162 pistettä sekä belote-bonukset. Capot lisää 90. Coinche kirjaa sopimuksen, 80:stä 160:een tai capot: täytettynä hyökkääjät saavat pisteensä ja sopimuksen, epäonnistuneena puolustus saa 160 ja sopimuksen. Coinche ja surcoinche tuplaavat vain sopimuksen. Pelatkaa sovittuun summaan, yleensä 501 tai 1000."
   },
   "whist": {
     "lead": "Whist on klassinen pariskuntien tikkipeli: kaksi kahden joukkuetta, kuusi ensimmäistä tikkiä ovat perusmäärä, ja jokainen sen ylittävä tikki tuo pisteen.",
-    "scoring": "Kirjaa kummankin puolen ottamat tikit, niin pistelista laskee vain kuuden tikin perusmäärän ylittävät: kahdeksan tikkiä ottanut puoli saa kaksi pistettä. Ensimmäinen viiteen pisteeseen yltävä puoli voittaa pelin. Wiezen-pelimuoto lisää sopimushuutokaupan ja nimeää valtin korkeimman tarjouksen mukaan."
+    "scoring": "Kirjaa yhden puolen voittamat tikit, niin pistelista täyttää toisen puolen tikit ja laskee vain kuuden tikin perusmäärän ylittävät: kahdeksan tikkiä ottanut puoli saa kaksi pistettä. Ensimmäinen viiteen pisteeseen yltävä puoli voittaa pelin, tai seitsemään, jos valitsette sen ottelun alussa."
   },
   "bridge": {
     "lead": "Bridge on korttipelien suuri parikilpailu: huutakaa sopimus kumppanin kanssa, pelatkaa se lepääjä avoimena pöydällä ja pisteyttäkää viivan ylä- ja alapuolelle.",
-    "scoring": "Kirjaa sopimus, sen pelaaja, kaksinkertaistus ja otetut tikit, niin pistelista laskee loput: tarjouksen arvon viivan alle, ylitikit sekä pelin, slämmin ja robberin bonukset viivan yläpuolelle sekä puolustajien rangaistuspisteet, kun sopimus kaatuu. Rubber seuraa haavoittuvuutta pelin edetessä, Duplicate asettaa sen valmiiksi jokaiselle jaolle."
+    "scoring": "Kirjaa sopimus, sen pelaaja, kaksinkertaistus, onko puoli haavoittuva ja otetut tikit, niin pistelista laskee loput: tarjouksen arvon viivan alle, ylitikit, pelin tai osapelin bonuksen ja slämmibonukset viivan yläpuolelle sekä puolustajien rangaistuspisteet, kun sopimus kaatuu. Jokainen jako pisteytetään erikseen, Chicagon neljän jaon sarjoissa tai Duplicatessa lauta kerrallaan."
   },
   "euchre": {
     "lead": "Euchre on nopea valtinhuutopeli kahdelle kahden joukkueelle: viisi korttia kullekin, lyhyt pakka ja kymmenen pisteen kisa.",
@@ -33,15 +33,15 @@
   },
   "cuarenta": {
     "lead": "Cuarenta on Ecuadorin kansallinen korttipeli: ota pöydästä kortteja pareina ja sarjoina, tee caidoja ja limpioita ja kisaa puolellasi 40 pisteeseen.",
-    "scoring": "Joka kierroksella kirjaat, montako 40 kortista puolesi keräsi, sekä kummankin puolen caidat ja limpiat. Caida ja limpia ovat kumpikin 2 pisteen arvoisia, ja yli 19 kerätystä kortista saa pisteen kustakin, enintään 6. Summat kertyvät, ja ensimmäinen 40 pisteeseen yltävä puoli voittaa."
+    "scoring": "Joka kierroksella kirjaat, montako 40 kortista puolesi keräsi, sekä kummankin puolen caidat ja limpiat. Caida ja limpia ovat kumpikin 2 pisteen arvoisia. Kaksikymmentä kerättyä korttia tuo 6, ja jokainen kortti yli 20:n tuo yhden lisää pyöristettynä ylöspäin parilliseen lukuun; jos kummallakin on 20, vain puoli, joka ei jakanut, saa pisteet. Summat kertyvät, ja ensimmäinen 40 pisteeseen yltävä puoli voittaa."
   },
   "mus": {
     "lead": "Mus on espanjalainen bluffauspeli kahdelle parille 40 kortin pakalla: jokainen jako huudetaan neljässä vaiheessa: grande, chica, pares ja juego.",
-    "scoring": "Jokaisesta jaosta kirjaat, mikä pari otti vaiheet grande, chica, pares ja juego sekä huutokaupassa korotetut panokset. Grande, chica ja pares tuottavat perustana 1, juego 2, ja vaihe, jota kukaan ei omista, ohitetaan. Ensimmäinen pari 40 pisteeseen voittaa, lyhyessä pelissä 30 pisteeseen."
+    "scoring": "Jokaisesta jaosta kirjaat, mikä pari otti vaiheet grande, chica, pares ja juego, tai punton, kun kenelläkään ei ole juegoa, sekä huutokaupassa korotetut pisteet. Grande, chica ja punto tuottavat 1 sekä korotuksen. Pareissa ja juegossa korotus menee huutokaupan voittajalle, ja parhaat kädet omaava pari saa lisäksi niiden arvon. Hyväksytty órdago päättää ottelun. Ensimmäinen pari 40 pisteeseen voittaa, lyhyessä pelissä 30 pisteeseen."
   },
   "hearts": {
     "lead": "Hearts on tikkipeli, jonka voittaa välttelemällä tikkejä: jokainen hertta maksaa pisteen, patadaami 13, ja kuun ampuminen kääntää kaiken ympäri.",
-    "scoring": "Kirjaa kunkin pelaajan kierroksella ottamat rangaistuspisteet, jotka summautuvat 26:een. Kuunampumisen valitsin kääntää kierroksen, kun yksi pelaaja ottaa kaikki hertat ja patadaamin. Peli päättyy, kun joku yltää 100:aan, ja pienin summa voittaa. Omnibus, Spot ja Cancellation ovat mukana, ja koko pelin voit pelata sovelluksessa kolmea tietokonevastustajaa vastaan."
+    "scoring": "Kirjaa kunkin pelaajan kierroksella ottamat rangaistuspisteet, jotka summautuvat 26:een, ja pistelista ehdottaa viimeisen pelaajan osuutta. Kuunampumisen valitsin kääntää kierroksen, kun yksi pelaaja ottaa kaikki hertat ja patadaamin. Peli päättyy, kun joku yltää 100:aan tai asettamaanne rajaan, ja pienin summa voittaa. Omnibus, Spot ja Cancellation ovat mukana, Cancellation 6-11 pelaajalle, ja koko pelin voit pelata sovelluksessa kolmea tietokonevastustajaa vastaan."
   },
   "poker": {
     "lead": "Pokeri kattaa Texas Hold'emin, Omahan, Seven card studin ja Five card drawn. Braggster pisteyttää, kuka sijoittui minnekin, ei sitä, mitä kukin pani peliin.",
@@ -49,7 +49,7 @@
   },
   "blackjack": {
     "lead": "Blackjack on kisa 21:een jakajaa vastaan. Braggsterissa pelaat käsiä näytöllä olevaa jakajaa vastaan tai pidät pisteet fyysisellä pakalla pelatulle pelille.",
-    "scoring": "Jokainen käsi pisteytetään tuloksensa mukaan: blackjack on 3 pistettä, voitto 2, tasapeli 1 ja tappio 0, ja suurin summa voittaa. Sovelluksen pöydässä jakaja jakaa ja pelaa omansa, ja tulos pisteytetään puolestasi. Classic-, European-, Atlantic City- ja Spanish 21 -säännöt ovat mukana."
+    "scoring": "Jokainen käsi pisteytetään tuloksensa mukaan: blackjack on 3 pistettä, voitto 2, tasapeli 1 ja tappio 0, ja suurin summa voittaa. Sovelluksen pöydässä, pelimuodoissa Klassinen ja Eurooppalainen, jakaja jakaa ja pelaa omansa, ja tulos pisteytetään puolestasi. Atlantic City ja Spanish 21 pisteytetään käsin, oikealla korttipakalla pelattavaa peliä varten."
   },
   "solitaire": {
     "lead": "Pasianssi on yksi pelaaja jakoa vastaan. Pelaa Klondikea suoraan sovelluksessa tai pisteytä oikeilla korteilla levittämäsi jako.",
@@ -61,19 +61,19 @@
   },
   "canasta": {
     "lead": "Canasta on kahden pakan yhdistelmäpeli, jossa seitsemän samanarvoista kortia on canasta, jokerit ja kakkoset ovat villejä ja peli kestää 5000 pisteeseen.",
-    "scoring": "Pistelista on jokaisen jaon laskentaruudukko: pöytään lasketut korttiarvot, 500 luonnolliselle canastalle, 300 sekalaiselle, 100 ulos pääsystä, miinus käteen jäänyt. Se seuraa myös ensimmäisen laskun nousevaa vähimmäisarvoa pisteiden kasvaessa. Buraco-pelimuoto jakaa moottorin omilla canasta-säännöillään."
+    "scoring": "Pistelista on jokaisen jaon laskentaruudukko: pöytään lasketut korttiarvot, 500 luonnolliselle canastalle, 300 sekalaiselle, 100 ulos pääsystä, miinus käteen jäänyt. Klassinen laskee myös punaiset kolmoset ja piilotetun ulosmenon, ja se seuraa ensimmäisen laskun nousevaa vähimmäisarvoa pisteiden kasvaessa. Buraco-pelimuoto jakaa moottorin omilla canasta-säännöillään."
   },
   "jokeren": {
     "lead": "Jokeri-rommi on hollantilainen rommi kahdella pakalla ja jokereilla: laske sarjoja ja ryhmiä, pääse ensin ulos ja pidä rangaistuspisteesi pieninä.",
-    "scoring": "Kun joku pääsee ulos, kaikki muut kirjaavat käteen jääneiden korttien rangaistusarvon ja voittaja kirjaa 0. Pöytänne päättää, mitä jokeri on arvoltaan. Muutaman jaon jälkeen pienin summa voittaa, ja tilanne järjestetään sen mukaan."
+    "scoring": "Kun joku pääsee ulos, napauta hänet voittajaksi, ja kaikki muut kirjaavat käteen jääneiden korttien rangaistusarvon. Pöytänne päättää, mitä jokeri on arvoltaan. Muutaman jaon jälkeen pienin summa voittaa, ja tilanne järjestetään sen mukaan."
   },
   "pesten": {
     "lead": "Mau-Mau eli hollantilainen Pesten on Crazy Eights -sukuinen korttipeli, jossa erikoiskortit pakottavat nostamaan, ohittamaan vuoron tai vaihtamaan maata.",
-    "scoring": "Kun yksi pelaaja jää ilman kortteja, kaikki muut kirjaavat käteen jääneet rangaistuspisteet ja voittaja kirjaa 0. Summat kertyvät jako jaolta, ja pienin summa voittaa. Sääntönäytöllä on useimmissa pöydissä käytetyt erikoiskortit, koska kotisäännöt vaihtelevat alueittain."
+    "scoring": "Kun yksi pelaaja jää ilman kortteja, napauta hänet voittajaksi, ja kaikki muut kirjaavat käteen jääneet rangaistuspisteet. Summat kertyvät jako jaolta ja pienin summa voittaa, ja alussa voit asettaa 100 pisteen rajan. Vain voitot -pelimuoto ohittaa rangaistuspisteet ja laskee voitetut jaot. Sääntönäytöllä on useimmissa pöydissä käytetyt erikoiskortit, koska kotisäännöt vaihtelevat alueittain."
   },
   "toepen": {
     "lead": "Toepen on hollantilainen pudotuspeli neljällä kortilla ja paljolla röyhkeydellä: koputa korottaaksesi jaon arvoa, ja viimeinen mukana oleva voittaa.",
-    "scoring": "Jaon häviäjä ottaa rangaistuspisteitä jaon arvon verran kunkin toepin jälkeen, ja luovuttanut pelaaja ottaa edellisen, pienemmän arvon. Pistelista seuraa jokaista pelaajaa kohti rajaa ja pudottaa hänet pelistä 15 pisteessä, lyhyemmässä pelimuodossa 10:ssä. Viimeinen jäljelle jäävä voittaa."
+    "scoring": "Valitse, kuka voitti viimeisen tikin ja mikä jaon arvo oli kunkin toepin jälkeen, niin jokainen muu vielä mukana oleva pelaaja ottaa sen verran rangaistuspisteitä; aiemmin luovuttanut pelaaja ottaa edellisen, pienemmän arvon. Pistelista seuraa jokaista pelaajaa kohti rajaa ja pudottaa hänet pelistä 15 pisteessä, lyhyemmässä pelimuodossa 10:ssä. Viimeinen jäljelle jäävä voittaa."
   },
   "bollen": {
     "lead": "Bollen on hollantilainen ennustuspeli: sano, montako tikkiä otat, ja väärä arvaus tuo bolin, kun korttien määrä nousee ja laskee.",
@@ -93,7 +93,7 @@
   },
   "briscola": {
     "lead": "Briscola on Italian suosikkitikkipeli 40 kortin pakalla: kerää ässät ja kolmoset, pidä silmällä valttia ja yllä 61 pisteeseen 120:stä.",
-    "scoring": "Jokaisen jaon jälkeen jokainen pelaaja kirjaa keräämänsä korttipisteet, jotka yhteensä ovat 120: ässä 11, kolmonen 10, kuningas 4, ratsumies 3 ja jätkä 2. Summat kertyvät niin monen jaon yli kuin sovitte. Cinque carte -pelimuodossa jaetaan viisi korttia eikä nostoja ole."
+    "scoring": "Jokaisen jaon jälkeen jokainen pelaaja kirjaa keräämänsä korttipisteet, jotka yhteensä ovat 120: ässä 11, kolmonen 10, kuningas 4, ratsumies 3 ja jätkä 2. Pelatkaa yksin tai pareittain, ja asettakaa tavoite alussa tai pelatkaa niin kauan kuin haluatte. Cinque carte -pelimuodossa jaetaan viisi korttia eikä nostoja ole, ja Voitetut jaot laskee jakoja pisteiden sijaan, paras kolmesta tai viidestä."
   },
   "scopa": {
     "lead": "Scopa on italialainen keräilypeli, jossa otat pöydästä kortteja arvon mukaan ja tyhjennät koko pöydän scopaksi: ensimmäinen 11 pisteeseen voittaa.",
@@ -105,27 +105,27 @@
   },
   "skat": {
     "lead": "Skat on Saksan kolmen pelaajan klassikko: huuda tullaksesi yksinpelaajaksi, ota skat ja voita kaksi muuta vähintään 61 pisteellä 120:stä.",
-    "scoring": "Pistelista on aito Skatliste. Kirjaa peli, matadorit, korttipisteet sekä mahdollinen schneider tai schwarz, niin se laskee pelin arvon, lisää sen voitosta ja vähentää kaksinkertaisena tappiosta. Null-pelit saavat kiinteän arvonsa, ja Bock-pelimuoto kaksinkertaistaa seuraavan jaon."
+    "scoring": "Pistelista on aito Skatliste. Kirjaa peli, matadorit, korttipisteet sekä mahdollinen schneider tai schwarz, niin se laskee pelin arvon, lisää sen voitosta ja vähentää kaksinkertaisena tappiosta. Kontra tuplaa jaon ja Re tuplaa sen uudelleen. Null-pelit saavat kiinteän arvonsa, ja Bock-pelimuoto kaksinkertaistaa seuraavan jaon."
   },
   "doppelkopf": {
     "lead": "Doppelkopf on saksalainen nelinpeli tuplatulla 48 kortin pakalla, jossa risti-daamit omistavat muodostavat salaa Re-joukkueen.",
-    "scoring": "Kirjaa Re:tä pelannut ja hänen ottamansa korttipisteet pelin 240:stä. Pistelista pisteyttää voiton 90, 60 ja 30 pisteen rajoja sekä schwarzia vasten, lisää ylimääräisen pisteen risti-daamien lyömisestä ja kirjaa yksinpelaajalle kolminkertaisen määrän siihen, mitä kukin vastustaja voittaa tai häviää. Jokainen jako summautuu pöydässä nollaan. Hochzeit on oma pelimuotonsa."
+    "scoring": "Kirjaa Re:tä pelannut, hänen ottamansa korttipisteet pelin 240:stä sekä mahdolliset ilmoitukset Re:stä ja Kontrasta schwarziin asti. Pistelista pisteyttää voiton 90, 60 ja 30 pisteen rajoja sekä schwarzia vasten, lisää ilmoituspisteet ja ylimääräisen pisteen risti-daamien lyömisestä ja kirjaa yksinpelaajalle kolminkertaisen määrän siihen, mitä kukin vastustaja voittaa tai häviää. Jokainen jako summautuu pöydässä nollaan. Hochzeit on oma pelimuotonsa."
   },
   "schnapsen": {
     "lead": "Schnapsen on itävaltalainen kahden pelaajan kisa 66 korttipisteeseen 20 kortin pakalla, avioparit 20 tai 40 pisteen arvoisina ja mahdollisuus sulkea pakka.",
-    "scoring": "Jokaisesta jaosta kirjaat voittajan ja ansaitut pelipisteet, 1-3 sen mukaan, kuinka kauas häviäjä jäi, tai 2, kun sulkija epäonnistuu. Ensimmäinen seitsemään pelipisteeseen yltävä voittaa ottelun. Bela-pelimuoto lisää oman lisäpisteensä, ja säännöissä on kortit esillä."
+    "scoring": "Jokaisesta jaosta kirjaat voittajan ja ansaitut pelipisteet, 1-3 sen mukaan, kuinka kauas häviäjä jäi. Pelaaja, joka sulkee nostopakan ja epäonnistuu, antaa toiselle 2, tai 3, jos toisella ei vielä ollut tikkiä sulkemishetkellä. Ensimmäinen seitsemään pelipisteeseen yltävä voittaa ottelun, ja säännöissä on kortit esillä."
   },
   "tarot": {
-    "lead": "Königrufen on itävaltalainen tarokki neljälle pelaajalle: julistaja kutsuu kuninkaan, ja sen haltijasta tulee hänen salainen kumppaninsa.",
-    "scoring": "Kirjaa sopimus, julistaja ja kumppani sekä julistajapuolen keräämät korttipisteet. Pistelista mittaa marginaalin yli 36:n, lisää kiinteän pisteen, kaksinkertaistaa sen soolossa ja kirjaa sen julistajapuolelle ja puolustajia vastaan. Yksinkertaistettu pelimuoto pelaa jokaisen jaon soolona."
+    "lead": "Tarotia pelataan Ranskassa ja Itävallassa: oletuksena ranskalainen tarot 3-5 pelaajalle tai Königrufen neljälle, jossa julistaja kutsuu kuninkaan.",
+    "scoring": "Ranskalainen tarot on oletus: kirjaa sopimus, pelinviejä, bouts-kortit ja hyökkäyksen korttipisteet sekä mahdollinen petit au bout, poignée tai chelem, niin pistelista pisteyttää jokaisen pelaajan, viidellä pelaajalla myös kutsutun kuninkaan haltijan kumppanina. Königrufen pisteyttää jokaisen sopimuksen sen kiinteällä arvolla, ja mukana ovat Kontra, bonukset kuten Trull ja Pagat ultimo sekä Trischaken, kun kaikki passaavat. Yksinkertainen pelimuoto säilyttää vain Ruferin, Solon, Dreierin ja Trischakenin."
   },
   "twentyfive": {
     "lead": "Twenty-Five on irlantilainen tikkipeli, jossa valtin viitonen päihittää kaiken, jokainen tikki on 5 pisteen arvoinen ja ensimmäinen 25:een voittaa.",
-    "scoring": "Jokaisen jaon jälkeen kirjaat, montako tikkiä kukin pelaaja otti ja kuka pelasi korkeimman valtin. Jokainen tikki tuo 5 pistettä ja korkein valtti 5 lisää. Pistelista kulkee 25:een, pareille Forty-Fivessä 45:een ja pidemmässä pelimuodossa 110:een."
+    "scoring": "Jokaisen jaon jälkeen napautat, montako tikkiä kukin pelaaja otti ja kuka pelasi korkeimman valtin. Jokainen tikki tuo 5 pistettä ja korkein valtti 5 lisää. Pistelista kulkee 25:een, Forty-Fivessä 45:een yksin tai pareittain, tai pidemmässä pelimuodossa 110:een, joka kirjaa myös tarjoajan ja tarjouksen: tarjouksestaan jäävä tarjoaja menettää tarjouksen verran."
   },
   "allfours": {
     "lead": "All Fours on vanha tikkipeli, jota rakastetaan yhä Karibialla: jokaisessa jaossa on neljä pistettä, High, Low, Jack ja Game, ja ensimmäinen 14:ään voittaa.",
-    "scoring": "Kirjaa jokaisen pelaajan jaon pisteet: High jaetusta korkeimmasta valtista, Low matalimmasta, Jack valtin jätkän voittamisesta ja Game tikkien suurimmasta korttipistemäärästä. Ensimmäinen 14:ään voittaa, Seven Upissa 7:ään. Karibian pelimuoto lisää jokerin."
+    "scoring": "Napauta, kuka otti Highn, Lown, Jackin ja Gamen jaossa, ja lisää mahdolliset lisäpisteet: kick käännetystä valtista, myönnetty pyyntö ja 3 jätkän hirttämisestä karibialaisessa pelissä. Ensimmäinen 14:ään voittaa, Seven Upissa 7:ään, ellette valitse toista tavoitetta alussa. Karibian pelimuoto lisää jokerin."
   },
   "burro": {
     "lead": "Burro on latinalaisamerikkalainen nopeuspeli: kortteja kierrätetään, kunnes jollakulla on neljä samaa, ja hitain huomaaja saa BURRO-sanan kirjaimen.",
@@ -173,7 +173,7 @@
   },
   "killersudoku": {
     "lead": "Killer Sudoku lisää 9x9-ruudukkoon häkkejä: häkin numerot summautuvat painettuun summaan eivätkä koskaan toistu, tavallisten Sudoku-sääntöjen lisäksi.",
-    "scoring": "Jokainen pulma luodaan uutena ja varmistetaan yksiselitteiseksi Sudoku- ja häkkisääntöjen yhdessä, viidellä vaikeustasolla. Häkin summa muuttuu musteeksi, kun sen numerot ovat oikein. Pisteesi on ratkaisuaika plus rangaistukset virheistä ja vihjeistä, pienin voittaa."
+    "scoring": "Jokainen pulma luodaan uutena ja varmistetaan yksiselitteiseksi Sudoku- ja häkkisääntöjen yhdessä, viidellä vaikeustasolla. Häkin summa muuttuu musteeksi, kun häkki on täynnä, sen luvut antavat summan eikä mikään numero toistu. Pisteesi on ratkaisuaika plus rangaistukset virheistä ja vihjeistä, pienin voittaa."
   },
   "kakuro": {
     "lead": "Kakuro on summaristikkopulma: täytä jokainen valkoisten ruutujen jakso eri numeroilla 1-9 niin, että ne summautuvat jakson alussa olevaan vihjeeseen.",
@@ -197,7 +197,7 @@
   },
   "nonogram": {
     "lead": "Nonogram on kuvalogiikkaa: rivien vieressä ja sarakkeiden yläpuolella olevat luvut kertovat täytettyjen ruutujen jaksot, ja ratkaistu ruudukko paljastaa kuvan.",
-    "scoring": "Ruudukot ovat 5x5:stä 15x15:een, ja ne on poimittu käsin tehtyjen kuvien pankista, joista jokainen on varmistettu yksiselitteiseksi. Napauta täyttääksesi ruudun ja pidä pohjassa ruksataksesi sen. Pisteesi on ratkaisuaika plus rangaistukset virheistä ja vihjeistä, pienempi on parempi."
+    "scoring": "Ruudukot ovat 5x5:stä 15x15:een, ja ne on poimittu käsin tehtyjen kuvien pankista, joista jokainen on varmistettu yksiselitteiseksi. Valitse Täytä tai Risti ja napauta sitten ruutua tai vedä rivin tai sarakkeen suuntaisesti; pidä ruutua pohjassa toista merkkiä varten, ja Kumoa peruu vedon. Pisteesi on ratkaisuaika plus rangaistukset virheistä ja vihjeistä, pienempi on parempi."
   },
   "minesweeper": {
     "lead": "Minesweeper ilman arvailua: jokainen kenttä on todistettu ratkaistavaksi pelkällä logiikalla ennen kuin näet sen, 9x9:stä 10 miinalla 16x30:een 99 miinalla.",
@@ -249,7 +249,7 @@
   },
   "rummikub": {
     "lead": "Rummikub on laattarommi: laske sarjoja ja ryhmiä, avaa 30 pisteellä ja ole ensimmäinen, joka tyhjentää telineensä.",
-    "scoring": "Kun kierros päättyy, jokainen muu pelaaja kirjaa telineelleen jääneiden laattojen arvon, jokeri 30:nä. Voittaja saa koko summan ja kaikki muut menevät miinukselle oman summansa verran. Muutaman kierroksen jälkeen suurin summa voittaa."
+    "scoring": "Kun kierros päättyy, jokainen muu pelaaja kirjaa telineelleen jääneiden laattojen arvon, jokeri 30:nä. Voittaja saa koko summan ja kaikki muut menevät miinukselle oman summansa verran. Valitsin merkitsee jumiin jääneen kierroksen, jossa pienin teline voittaa. Muutaman kierroksen jälkeen suurin summa voittaa."
   },
   "cluedo": {
     "lead": "Cluedo on klassinen murhamysteerilautapeli. Braggster antaa sinulle yksityisetsivän muistilehtiön omalle puhelimellesi, joten kukaan ei kurki listaasi.",
@@ -257,7 +257,7 @@
   },
   "darts": {
     "lead": "Darts 501:stä tai 301:stä: laske alas kolmella tikalla vuorossa, osu täsmälleen nollaan voittaaksesi ja mene yli, jos ylität.",
-    "scoring": "Kirjaa jokainen heitto näytön tikkataululla tai kirjoita vuoron summa, niin pistelista vähentää sen jäljellä olevasta pistemäärästäsi. Vuoro, joka veisi nollan alle, on bust eikä se lasketa. Ensimmäinen täsmälleen nollaan osuva voittaa erän."
+    "scoring": "Kirjaa jokainen heitto näytön tikkataululla tai kirjoita vuoron summa, niin pistelista vähentää sen jäljellä olevasta pistemäärästäsi. Vuoro, joka veisi nollan alle, on bust eikä se lasketa. Ensimmäinen täsmälleen nollaan osuva voittaa erän, ja 501 tuplalopetuksessa viimeisen tikan on osuttava tuplaan tai bullseyehin."
   },
   "bowling": {
     "lead": "Keilaus pisteytettynä kuten paperilomake radalla: kymmenen kehystä, kaato vie seuraavat kaksi palloa ja varaus seuraavan yhden.",

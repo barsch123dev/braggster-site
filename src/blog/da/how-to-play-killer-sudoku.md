@@ -16,7 +16,7 @@ secondary_keywords:
   - "sum sudoku sådan spiller du"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -119,8 +119,9 @@ Killer-brættet genbruger Sudokus gitter og lægger et burlag oven på: fem nuan
 en sum i hjørnet. Fem nuancer er nok til, at nabobure altid kan skelnes, uden at gitteret bliver et
 farvekort.
 
-Hjælpemidlerne er blyantsnoter og hint. Der er ingen live-feedback på forkerte tal nogen steder i
-Braggsters gåder, så fejl tælles i stilhed og vises i opsummeringen af løsningen. Scoren er løsningstid
+Hjælpemidlerne er blyantsnoter, hint og Fortryd. Der er ingen live-feedback på forkerte tal nogen steder i
+Braggsters gåder, så fejl tælles i stilhed og vises i opsummeringen af løsningen. Når alle felter er
+udfyldt, men gåden ikke er løst, markerer Vis forkerte felter de forkerte cifre for prisen af ét hint. Scoren er løsningstid
 plus en straf for hver fejl og hvert hint, og den laveste vinder.
 
 ## Ofte stillede spørgsmål

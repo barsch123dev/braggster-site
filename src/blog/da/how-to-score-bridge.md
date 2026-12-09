@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Bridge pointberegning: Kontrakter, zone og rubber
@@ -112,11 +112,13 @@ Pointarket følger papirblokken: én kolonne pr. makkerpar med en streg på tvæ
 indtaster du, hvem der spillede kontrakten, meldingsniveauet, trumffarven, eventuel dobling eller
 redobling, om siden er i zone, og hvor mange stik den tog. Braggster skriver kontraktpointene under
 stregen i udspillersidens kolonne og bonusserne over den, eller straffen over stregen for forsvarerne,
-hvis kontrakten går ned, og holder en total for hver side. Rubber og Duplicate er begge med.
+hvis kontrakten går ned, og holder en total for hver side. Chicago og Duplicate er begge med.
 
-Det scorer hver giv for sig, så du slår zone til selv, når en side har vundet sit første parti. Det
-lægger partibonussen til, når en gives kontrakt når 100, men det overfører ikke delscorer og lægger
-hverken rubberbonus eller honnører til, så læg dem oveni, hvis jeres bord spiller med dem.
+Det scorer hver giv for sig, sådan som Chicago fungerer: fire giv i en omgang, med zonen fastlagt for
+hvert giv, og du slår zone til for hvert giv, hvor den spillende side er i zone. Det lægger
+partibonussen til, når en gives kontrakt når 100, og ellers en delkontraktbonus på 50 point, men det
+overfører ikke delscorer og lægger hverken rubberbonus eller honnører til, så læg dem oveni, hvis jeres
+bord spiller med dem.
 
 Pointet med et digitalt ark her er ikke, at pointgivningen i Bridge er umulig i hånden. Det er, at
 rækken af doblede stik i minus og zoneskiftet er præcis den slags regler, der bliver brugt efter

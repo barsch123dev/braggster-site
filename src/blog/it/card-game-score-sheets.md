@@ -1,11 +1,11 @@
 ---
-title: "Punteggio a Briscola, Scopa e altri 34 giochi di carte"
+title: "Punteggio a Briscola, Scopa e altri 37 giochi di carte"
 slug: card-game-score-sheets
 locale: it
 type: pillar
 category: card
-meta_title: "Punteggio a Briscola, Scopa e altri 34 giochi di carte"
-meta_description: "Regole di punteggio e segnapunti digitali per 34 giochi di carte, da Briscola e Scopa a Canasta, Klaverjassen e Bridge. Nessun account richiesto."
+meta_title: "Punteggio a Briscola, Scopa e altri 37 giochi di carte"
+meta_description: "Regole di punteggio e segnapunti digitali per 37 giochi di carte, da Briscola e Scopa a Canasta, Klaverjassen e Bridge. Nessun account richiesto."
 primary_keyword: "punteggio a briscola"
 secondary_keywords:
   - "come si gioca a scopa"
@@ -15,7 +15,7 @@ secondary_keywords:
   - "regole dei giochi di carte italiani"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -33,7 +33,7 @@ internal_links:
 trademark_note: "Uno, Uno Flip e Beverbende sono marchi dei rispettivi editori. Braggster non è affiliata a loro né da loro approvata, e ogni nome è usato solo a scopo referenziale."
 ---
 
-# Punteggio a Briscola, Scopa e altri 34 giochi di carte
+# Punteggio a Briscola, Scopa e altri 37 giochi di carte
 
 Quasi ogni gioco di carte che vale la pena giocare due volte ha bisogno di un segnapunti, e quasi
 ogni famiglia lo tiene allo stesso modo: un foglio strappato, una penna sparita e una discussione su
@@ -42,7 +42,7 @@ calcola per te, costruito sul gioco specifico che stai facendo, così il totale 
 costruzione e non per aritmetica a mano.
 
 Questa guida spiega come funziona davvero il punteggio nelle principali famiglie di giochi di carte,
-e quali dei 34 giochi di carte in Braggster rientrano in ciascuna.
+e quali dei 37 giochi di carte in Braggster rientrano in ciascuna.
 
 ## Cosa deve fare un segnapunti per le carte
 
@@ -61,7 +61,7 @@ vero segnapunti deve sapere:
   carte.
 
 I segnapunti di Braggster codificano tutti e quattro questi punti per ogni gioco, ed è per questo che
-ce ne sono 34 e non un unico foglio di calcolo.
+ce ne sono 37 e non un unico foglio di calcolo.
 
 ## Giochi di prese
 
@@ -71,7 +71,7 @@ e il punteggio arriva dalle carte catturate o dalle prese vinte.
 **Cattura punti.** Il mazzo porta un numero fisso di punti carta che si dividono a ogni mano.
 Klaverjassen divide 162 punti più il roem tra due squadre. [Jass](/games/) fa lo stesso su 36 carte
 con i Weis e un moltiplicatore di briscola. Belote, Briscola, Scopa, Skat, Doppelkopf, Schnapsen,
-Koenigrufen e Cuarenta funzionano tutti secondo lo stesso principio, con mazzi e obiettivi diversi.
+Tarot e Cuarenta funzionano tutti secondo lo stesso principio, con mazzi e obiettivi diversi.
 
 **Conteggio delle prese.** Le carte non hanno un valore individuale: si segna per il numero di prese.
 Whist segna ogni presa oltre la base di sei. Twenty-Five da cinque punti a presa e corre fino a 25.
@@ -128,9 +128,9 @@ blackjack vale 3, una vittoria vale 2, un pareggio vale 1, una sconfitta vale 0.
 Questa scelta è deliberata. Braggster registra i risultati, mai gli importi. Non c'è nulla, in
 nessuna parte dell'app, che rappresenti del denaro.
 
-Blackjack si gioca anche davvero dentro l'app: distribuisce le mani contro il banco, chiedi carta o
-stai, e il risultato entra nel tuo record attraverso lo stesso percorso di una mano inserita da
-tastiera.
+Blackjack si gioca anche davvero dentro l'app, nelle varianti Classico ed Europeo: distribuisce le
+mani contro il banco, chiedi carta o stai, e il risultato entra nel tuo record attraverso lo stesso
+percorso di una mano inserita da tastiera. Atlantic City e Spanish 21 si segnano a mano.
 
 ## Giochi di carte in solitaria
 
@@ -142,7 +142,7 @@ Approfondimento: [punteggio Solitaire e il tabellone Klondike](/blog/how-to-scor
 
 ## Giochi di carte regionali in un'unica app
 
-Parte del senso di un catalogo di 34 giochi di carte è che il gioco che gioca la tua famiglia c'è
+Parte del senso di un catalogo di 37 giochi di carte è che il gioco che gioca la tua famiglia c'è
 quasi sicuramente, anche se nessun altro fuori dal tuo paese ne ha mai sentito parlare. Braggster
 etichetta ogni gioco con i paesi dove è un classico, così il catalogo può pre-filtrare in base alla
 tua regione:
@@ -150,8 +150,8 @@ tua regione:
 | Regione | Giochi di carte coperti |
 |---|---|
 | Paesi Bassi, Belgio | Klaverjassen, Pesten, Toepen, Jokeren, Bollen, Beverbende, Whist |
-| Germania, Austria, Svizzera | Skat, Doppelkopf, Schnapsen, Koenigrufen, Jass |
-| Francia, Monaco | Belote, Bridge, Koenigrufen |
+| Germania, Austria, Svizzera | Skat, Doppelkopf, Schnapsen, Tarot (Königrufen), Jass |
+| Francia, Monaco | Belote, Bridge, Tarot (Tarot francese) |
 | Italia, San Marino | Briscola, Scopa, Canasta |
 | Spagna | Mus, Briscola, Scopa |
 | Brasile, Argentina, Cile | Truco, Canasta, Briscola, Scopa |

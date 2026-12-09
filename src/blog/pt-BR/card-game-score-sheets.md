@@ -1,11 +1,11 @@
 ---
-title: "Fichas de Pontuação para Jogos de Cartas: Como Marcar Pontos em 34 Jogos"
+title: "Fichas de Pontuação para Jogos de Cartas: Como Marcar Pontos em 37 Jogos"
 slug: card-game-score-sheets
 locale: pt-BR
 type: pillar
 category: card
-meta_title: "Fichas de Pontuação para 34 Jogos de Cartas"
-meta_description: "Regras de pontuação e fichas digitais para 34 jogos de cartas, de Truco e Buraco a Klaverjassen, Bridge e Hearts. Fichas que calculam sozinhas, sem cadastro."
+meta_title: "Fichas de Pontuação para 37 Jogos de Cartas"
+meta_description: "Regras de pontuação e fichas digitais para 37 jogos de cartas, de Truco e Buraco a Klaverjassen, Bridge e Hearts. Fichas que calculam sozinhas, sem cadastro."
 primary_keyword: "ficha de pontuação jogo de cartas"
 secondary_keywords:
   - "regras do truco"
@@ -15,7 +15,7 @@ secondary_keywords:
   - "planilha de pontos cartas"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -33,7 +33,7 @@ internal_links:
 trademark_note: "Uno, Uno Flip e Beverbende são marcas registradas de seus respectivos editores. O Braggster não tem vínculo com eles nem apoio ou licença deles, e cada nome é usado apenas de forma referencial."
 ---
 
-# Fichas de Pontuação para Jogos de Cartas: Como Marcar Pontos em 34 Jogos
+# Fichas de Pontuação para Jogos de Cartas: Como Marcar Pontos em 37 Jogos
 
 Quase todo jogo de cartas que vale a pena jogar duas vezes precisa de uma ficha de pontuação, e
 quase toda casa marca os pontos do mesmo jeito: uma folha arrancada de um caderno, uma caneta que
@@ -42,7 +42,7 @@ uma ficha que calcula sozinha, feita para o jogo específico que você está jog
 está certo por construção, não por conta de cabeça.
 
 Este guia mostra como a pontuação funciona de verdade nas principais famílias de jogos de cartas,
-e quais dos 34 jogos de cartas do Braggster entram em cada uma.
+e quais dos 37 jogos de cartas do Braggster entram em cada uma.
 
 ## O que uma ficha de pontuação de cartas precisa fazer
 
@@ -60,7 +60,7 @@ de verdade precisa saber:
 - **Quando o jogo termina.** Corrida até 500, corrida até 11, dezesseis rodadas, ou quem ficar sem
   cartas primeiro.
 
-As fichas do Braggster codificam essas quatro coisas para cada jogo, e é por isso que existem 34
+As fichas do Braggster codificam essas quatro coisas para cada jogo, e é por isso que existem 37
 fichas em vez de uma planilha genérica.
 
 ## Jogos de vazas
@@ -71,7 +71,7 @@ pontuação vem das cartas capturadas ou das vazas ganhas.
 **Captura de pontos.** O baralho carrega um número fixo de pontos de carta que se dividem em cada
 mão. Klaverjassen divide 162 pontos mais roem entre duas duplas. Jass faz o mesmo com 36 cartas,
 com combinações Weis e um multiplicador de trunfo. Belote, Briscola, Scopa, Skat, Doppelkopf,
-Schnapsen, Königrufen e Cuarenta seguem esse princípio, cada um com seu baralho e sua meta.
+Schnapsen, Tarot e Cuarenta seguem esse princípio, cada um com seu baralho e sua meta.
 
 **Contagem de vazas.** As cartas não têm valor individual: você pontua pelo número de vazas. Whist
 pontua cada vaza acima da base de seis. Twenty-Five dá cinco pontos por vaza e corre até 25.
@@ -129,8 +129,9 @@ vitória vale 2, um empate vale 1, uma derrota vale 0.
 Esse desenho é proposital. O Braggster registra resultados, nunca valores. Não existe nada em
 lugar nenhum do app que represente dinheiro.
 
-Blackjack também é jogável de verdade dentro do app: ele distribui mãos contra o carteador, pedir
-carta e parar, e pontua o resultado pelo mesmo caminho de uma rodada digitada manualmente.
+Blackjack também é jogável de verdade dentro do app, nas variantes Clássico e Europeu: ele distribui
+mãos contra o carteador, pedir carta e parar, e pontua o resultado pelo mesmo caminho de uma rodada
+digitada manualmente. Atlantic City e Espanhol 21 são pontuados à mão.
 
 ## Jogos de cartas solo
 
@@ -142,7 +143,7 @@ Aprofunde-se: [pontuação de Solitaire e o tabuleiro Klondike](/blog/how-to-sco
 
 ## Jogos de cartas regionais em um só app
 
-Parte da graça de um catálogo com 34 jogos de cartas é que o jogo da sua família provavelmente
+Parte da graça de um catálogo com 37 jogos de cartas é que o jogo da sua família provavelmente
 está nele, mesmo que ninguém fora do seu país já tenha ouvido falar dele. O Braggster marca cada
 jogo com os países onde ele é tradicional, então o catálogo pode filtrar automaticamente para a
 sua região:
@@ -150,8 +151,8 @@ sua região:
 | Região | Jogos de cartas |
 |---|---|
 | Holanda, Bélgica | Klaverjassen, Pesten, Toepen, Jokeren, Bollen, Beverbende, Whist |
-| Alemanha, Áustria, Suíça | Skat, Doppelkopf, Schnapsen, Königrufen, Jass |
-| França, Mônaco | Belote, Bridge, Königrufen |
+| Alemanha, Áustria, Suíça | Skat, Doppelkopf, Schnapsen, Tarot (Königrufen), Jass |
+| França, Mônaco | Belote, Bridge, Tarot (Tarot francês) |
 | Itália, San Marino | Briscola, Scopa, Canasta |
 | Espanha | Mus, Briscola, Scopa |
 | Brasil, Argentina, Chile | Truco, Canasta, Briscola, Scopa |

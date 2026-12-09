@@ -16,7 +16,7 @@ secondary_keywords:
 search_intent: informational
 priority: 1
 published: 2026-09-28
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -31,6 +31,7 @@ internal_links:
   - /games/backgammon/
   - /games/reversi/
   - /games/memory/
+  - /games/freestyle/
   - /blog/how-to-score-yahtzee/
   - /blog/how-to-play-memory/
   - /blog/how-to-score-backgammon/
@@ -109,6 +110,8 @@ Kummassakin tapauksessa tiliä, käyttäjätunnusta tai kaverilistaa ei tarvitse
 - **[Memory](/games/memory/)**, enintään kuudelle pelaajalle. Vain isännän puhelin pitää asettelun,
   ja jokainen muu puhelin näkee kuvapuoli ylöspäin olevat kortit eikä enempää, joten kukaan ei voi
   kurkistaa. Katso [Näin pelataan Memorya](/blog/how-to-play-memory/).
+- **[Freestyle](/games/freestyle/)**, ilmainen kortti- ja noppapöytä, jossa jokainen pelaaja näkee
+  vain oman kätensä.
 
 ![Yatzy-pistelista pelaajille Alex, Sam, Mia ja Lee, jonka alla Alexin digitaalisten noppien heitto ja se, mitä heitto tuottaisi kussakin luokassa](shot:yahtzee "Yatzy digitaalisin nopin koko pöydälle.")
 ![Shakkilauta alkuasemassa, Alexin vuoro Samia vastaan, valkoinen ratsu valittuna ja sen kaksi mahdollista siirtoa merkittyinä](shot:chess "Shakki, jossa jokainen sääntöjenmukainen siirto valvotaan.")
@@ -163,7 +166,7 @@ netissä kutsulinkillä. Molemmat pelaajat näkevät laudan ajantasaisena ja sii
 **Voimmeko pelata netissä kavereiden kanssa, jotka eivät ole samassa huoneessa?**
 Kyllä. Aloita pöytä, napauta **Lähetä kutsu** ja lähetä linkki WhatsAppissa tai millä tahansa muulla
 sovelluksella, tai lue 8 merkin koodi ääneen. Se toimii Yatzyssa, Memoryssa, Shakissa, Checkersissä,
-Kansainvälisessä tammessa, Backgammonissa ja Othellossa. Tiliä ei tarvitse luoda, liittyminen on
+Kansainvälisessä tammessa, Backgammonissa, Othellossa ja Freestylessä. Tiliä ei tarvitse luoda, liittyminen on
 ilmaista, ja ottelu on salattu päästä päähän, joten palvelin vain välittää sen eikä voi lukea sitä.
 
 **Tarvitsemmeko nettiyhteyden?**
@@ -178,6 +181,7 @@ netissä olevat pelaajat voivat jakaa yhden pöydän.
 **Kuinka monta pelaajaa voi liittyä pöytään?**
 Yatzy ja Memory sallivat enintään kuusi pelaajaa, kullakin oma puhelin. Shakki, Checkers, Kansainvälinen
 tammi, Backgammon ja Othello ovat kahden pelaajan pelejä, joten kaksi puhelinta.
+Freestyle sallii enintään kahdeksan pelaajaa, kullakin oma puhelin.
 
 **Tarvitseeko jokaisen ostaa peli?**
 Ei. Vain isäntä tarvitsee pelin. Pöytään liittyminen on ilmaista, sekä Wi-Fissä että netissä.

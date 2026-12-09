@@ -15,7 +15,7 @@ secondary_keywords:
   - "rätselspiele ohne werbung"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -159,7 +159,9 @@ Fehlerrückmeldung.** Trägst du eine falsche Ziffer ein, blinkt die App nicht r
 still gezählt und in der Lösungszusammenfassung am Ende angezeigt. Ein Rätsel, das dir sofort sagt,
 wenn du falsch liegst, ist eigentlich kein Logikrätsel mehr, sondern ein Ratespiel mit Validator.
 
-Hilfen sind je nach Rätsel nur Notizen und Hinweise.
+Hilfen sind je nach Rätsel Notizen, Hinweise und Rückgängig. Bei den Zahlenrätseln markiert
+**Falsche Felder zeigen** die falschen Felder für den Preis eines Hinweises, sobald jedes Feld
+ausgefüllt, das Rätsel aber nicht gelöst ist.
 
 ## Warum eindeutige Lösungen wichtig sind
 

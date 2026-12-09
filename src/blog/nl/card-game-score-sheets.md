@@ -1,11 +1,11 @@
 ---
-title: "Kaartspel Scoreformulieren: Score Bijhouden voor 34 Kaartspellen"
+title: "Kaartspel Scoreformulieren: Score Bijhouden voor 37 Kaartspellen"
 slug: card-game-score-sheets
 locale: nl
 type: pillar
 category: card
-meta_title: "Kaartspel Scoreformulieren voor 34 Kaartspellen"
-meta_description: "Telregels en digitale scoreformulieren voor 34 kaartspellen: Klaverjassen, Bridge, Hearts, Canasta en meer. Rekenende formulieren, geen account nodig."
+meta_title: "Kaartspel Scoreformulieren voor 37 Kaartspellen"
+meta_description: "Telregels en digitale scoreformulieren voor 37 kaartspellen: Klaverjassen, Bridge, Hearts, Canasta en meer. Rekenende formulieren, geen account nodig."
 primary_keyword: "kaartspel scoreformulier"
 secondary_keywords:
   - "hoe hou je de score bij kaartspellen"
@@ -15,7 +15,7 @@ secondary_keywords:
   - "digitaal scoreformulier kaarten"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -33,7 +33,7 @@ internal_links:
 trademark_note: "Uno, Uno Flip en Beverbende zijn handelsmerken van hun respectievelijke uitgevers. Braggster is niet aan hen verbonden en wordt niet door hen goedgekeurd, en elke naam wordt uitsluitend beschrijvend gebruikt."
 ---
 
-# Kaartspel Scoreformulieren: Score Bijhouden voor 34 Kaartspellen
+# Kaartspel Scoreformulieren: Score Bijhouden voor 37 Kaartspellen
 
 Bijna elk kaartspel dat het waard is om twee keer te spelen heeft een scoreformulier nodig, en bijna
 elk huishouden houdt de score op dezelfde manier bij: een afgescheurd papiertje, een pen die spoorloos
@@ -41,7 +41,7 @@ is, en ruzie over wie de 40 in de verkeerde kolom heeft gezet. Braggster vervang
 een rekenend scoreformulier dat gebouwd is voor het specifieke spel dat je speelt, zodat het totaal
 klopt door constructie in plaats van door rekenwerk.
 
-Deze gids laat zien hoe scoren in de grote kaartspelfamilies echt werkt, en welke van de 34
+Deze gids laat zien hoe scoren in de grote kaartspelfamilies echt werkt, en welke van de 37
 kaartspellen in Braggster bij elke familie horen.
 
 ## Wat een kaartspel-scoreformulier moet kunnen
@@ -60,7 +60,7 @@ scoreformulier moet weten:
 - **Wanneer het spel afgelopen is.** Race naar 500, race naar 11, zestien ronden, of als eerste door
   je kaarten heen.
 
-De scoreformulieren van Braggster leggen al deze vier zaken per spel vast, en dat is waarom er 34
+De scoreformulieren van Braggster leggen al deze vier zaken per spel vast, en dat is waarom er 37
 formulieren zijn in plaats van één spreadsheet.
 
 ## Slagenspellen
@@ -71,7 +71,7 @@ uit de gevangen kaarten of de gewonnen slagen.
 **Puntenvangst.** Het spel bevat een vast aantal kaartpunten die elke hand verdeeld worden.
 Klaverjassen verdeelt 162 punten plus roem tussen twee teams. [Jass](/games/) doet hetzelfde over 36
 kaarten met Weis-combinaties en een troefvermenigvuldiger. Belote, Briscola, Scopa, Skat, Doppelkopf,
-Schnapsen, Königrufen en Cuarenta werken allemaal volgens dit principe, met een ander kaartspel en een
+Schnapsen, Tarot en Cuarenta werken allemaal volgens dit principe, met een ander kaartspel en een
 ander streefgetal.
 
 **Slagen tellen.** De kaarten hebben geen eigen waarde: je scoort op het aantal slagen. Whist scoort
@@ -129,8 +129,9 @@ winst is 2, een gelijkspel is 1, een verlies is 0.
 Dat ontwerp is bewust. Braggster registreert resultaten, nooit bedragen. Er staat nergens in de app
 iets dat geld vertegenwoordigt.
 
-Blackjack is ook echt speelbaar in de app: het deelt handen tegen de dealer, hit en stand, en scoort
-het resultaat via hetzelfde rondepad als een handmatig ingevoerde hand.
+Blackjack is ook echt speelbaar in de app, in de varianten Klassiek en Europees: het deelt handen
+tegen de dealer, hit en stand, en scoort het resultaat via hetzelfde rondepad als een handmatig
+ingevoerde hand. Atlantic City en Spaans 21 scoor je met de hand.
 
 ## Kaartspellen voor één speler
 
@@ -142,15 +143,15 @@ Verdieping: [Solitaire scoren en het Klondike-bord](/blog/how-to-score-solitaire
 
 ## Regionale kaartspellen in één app
 
-Een deel van het punt van een catalogus met 34 kaartspellen is dat het spel dat jouw familie speelt er
+Een deel van het punt van een catalogus met 37 kaartspellen is dat het spel dat jouw familie speelt er
 waarschijnlijk bij zit, ook als niemand buiten je land ervan gehoord heeft. Braggster labelt elk spel
 met de landen waar het gangbaar is, zodat de catalogus voor te filteren is op jouw regio:
 
 | Regio | Kaartspellen |
 |---|---|
 | Nederland, België | Klaverjassen, Pesten, Toepen, Jokeren, Bollen, Beverbende, Whist |
-| Duitsland, Oostenrijk, Zwitserland | Skat, Doppelkopf, Schnapsen, Königrufen, Jass |
-| Frankrijk, Monaco | Belote, Bridge, Königrufen |
+| Duitsland, Oostenrijk, Zwitserland | Skat, Doppelkopf, Schnapsen, Tarot (Koningroepen), Jass |
+| Frankrijk, Monaco | Belote, Bridge, Tarot (Frans Tarot) |
 | Italië, San Marino | Briscola, Scopa, Canasta |
 | Spanje | Mus, Briscola, Scopa |
 | Brazilië, Argentinië, Chili | Truco, Canasta, Briscola, Scopa |

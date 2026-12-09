@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Pestenin säännöt ja pisteytys: hollantilainen Mau-Mau
@@ -83,8 +83,10 @@ Vaihtoehto, yksinkertaisempi ja yleisempi perhepöydissä, on pisteyttää **voi
 korteistaan päässyt pelaaja ottaa kierroksen, ja pelataan sovittuun lukuun asti.
 
 Braggsterin Mau-Mau-pistelomake noudattaa rangaistuspisteiden laskemista: jokaisen jaon jälkeen
-syötät rangaistuspisteet, jotka kullekin pelaajalle jäivät käteen, voittaja syöttää 0, ja lomake pitää
-juoksevat summat, pienin johtaa. Erillistä voitettujen kierrosten tilaa ei ole. Syy käyttää
+napautat voittajaa, syötät rangaistuspisteet, jotka kullekin muulle pelaajalle jäivät käteen, ja lomake
+pitää juoksevat summat, pienin johtaa. Ottelun alussa voit asettaa 100 pisteen rajan. Voitettuja
+kierroksia laskeville pöydille Vain voitot -pelimuoto kirjaa vain sen, kuka pääsi ulos, ja järjestää
+voitettujen jakojen mukaan. Syy käyttää
 pistelomaketta näin yksinkertaiseen peliin ei ole laskeminen vaan ennätys: Pestenin ilta on kymmenen
 tai viisitoista kierrosta, ja lopuksi kysytään, kuka illan oikeasti voitti.
 

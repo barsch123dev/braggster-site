@@ -5,19 +5,19 @@
   },
   "jass": {
     "lead": "Jass er Sveits' nasjonale kortspill: to lag med to, 36 kort og et kappløp til 2500 med Weis-kombinasjoner og trumfmultiplikatorer underveis.",
-    "scoring": "Hver runde legger du inn kortpoengene, eventuell Weis og multiplikatoren bordet ble enig om for den kontrakten, enten det er en farge, Obenabe eller Undenufe. Blokka fører løpende sum mot 2500. Schieber er standard, og i varianten Coiffeur spilles hver av de seks kontrakttypene nøyaktig én gang."
+    "scoring": "Hver runde legger du inn kortpoengene av de 157 i en deling, eller slår på Match når ett lag tar alle ni stikkene for 257, pluss beste Weis, eventuell Stöck og multiplikatoren bordet ble enig om for den kontrakten, enten det er en farge, Obenabe eller Undenufe. Blokka fører løpende sum mot 2500, eller målet du velger. Schieber er standard, og i varianten Coiffeur spilles hver av de seks kontrakttypene nøyaktig én gang."
   },
   "belote": {
     "lead": "Belote er det franske stikkspillet for to lag med to: melding av trumf, fang de 162 poengene som er i spill, og meld belote-rebelote.",
-    "scoring": "Hver gang scorer blokka kontrakten mot hverandre. Laget som ba om trumf, beholder poengene bare hvis det tar flere enn det andre laget. Ellers er given dans, og forsvarerne tar alle 162 pluss belote-bonusene. Capot gir 90 ekstra, og varianten Coinche dobler eller firedobler resultatet. Spill til summen dere blir enige om, vanligvis 501 eller 1000."
+    "scoring": "I Klassisk scorer blokka hver giv mot hverandre: laget som ba om trumf, beholder poengene bare hvis det tar flere enn det andre laget. Ellers er given dans, og forsvarerne tar alle 162 pluss belote-bonusene. Capot gir 90 ekstra. Coinche noterer kontrakten, 80 til 160 eller capot: klart får angriperne poengene sine pluss kontrakten; ikke klart får forsvaret 160 pluss kontrakten. Coinche og surcoinche dobler bare kontrakten. Spill til summen dere blir enige om, vanligvis 501 eller 1000."
   },
   "whist": {
     "lead": "Whist er det klassiske stikkspillet for makkerpar: to lag med to, de seks første stikkene er grunnstikkene, og hvert stikk over det gir ett poeng.",
-    "scoring": "Legg inn stikkene hver side vant, så teller blokka bare dem over de seks grunnstikkene, så en side som tar åtte stikk, får to poeng. Første side til fem poeng vinner partiet. Varianten Wiezen legger til melding av en kontrakt og trumf fra det høyeste budet."
+    "scoring": "Legg inn stikkene den ene siden vant, så fyller blokka inn den andre sidens og teller bare dem over de seks grunnstikkene, så en side som tar åtte stikk, får to poeng. Første side til fem poeng vinner partiet, eller til sju hvis du velger det når kampen starter."
   },
   "bridge": {
     "lead": "Bridge er det store makkerspillet: meld en kontrakt med makkeren, gjennomfør den med dummyen åpen på bordet, og før poeng over og under streken.",
-    "scoring": "Legg inn kontrakten, hvem som spilte den, dobling og stikkene som ble tatt, så regner poengblokka ut resten: budverdien under streken, overstikk og bonuser for game, slem og robbert over streken, og straffepoeng til forsvarerne når en kontrakt feiler. Robbert følger sonen underveis, mens Duplicate setter den ut fra hvert brett."
+    "scoring": "Legg inn kontrakten, hvem som spilte den, dobling, om den siden er i sone, og stikkene som ble tatt, så regner poengblokka ut resten: budverdien under streken, overstikk, bonus for game eller delkontrakt og slembonuser over streken, og straffepoeng til forsvarerne når en kontrakt feiler. Hver deling telles for seg, i Chicagos omganger på fire delinger eller brett for brett i Duplicate."
   },
   "euchre": {
     "lead": "Euchre er det raske spillet med trumfmelding for to lag med to, spilt med fem kort hver og en kort kortstokk, og første lag til ti poeng vinner.",
@@ -33,15 +33,15 @@
   },
   "cuarenta": {
     "lead": "Cuarenta er Ecuadors nasjonale kortspill: fang kort fra bordet i par og rekker, gjennomfør caídas og limpias, og løp til 40 med laget ditt.",
-    "scoring": "Hver runde legger du inn hvor mange av de 40 kortene laget ditt fanget, pluss caídas og limpias hver side gjorde. Caídas og limpias er verdt 2 poeng hver, og fangede kort over 19 gir ett poeng hver, opptil 6. Summene legges sammen, og første side til 40 vinner."
+    "scoring": "Hver runde legger du inn hvor mange av de 40 kortene laget ditt fanget, pluss caídas og limpias hver side gjorde. Caídas og limpias er verdt 2 poeng hver. Tjue fangede kort gir 6, og hvert kort over 20 gir ett til, rundet opp til et partall; ved 20 hver får bare siden som ikke ga, poeng. Summene legges sammen, og første side til 40 vinner."
   },
   "mus": {
     "lead": "Mus er det spanske bløffespillet for to par med en kortstokk på 40 kort, der hver hånd bys gjennom fire faser: grande, chica, pares og juego.",
-    "scoring": "For hver hånd legger du inn hvilket par som tok grande, chica, pares og juego, og alt som ble hevet i budrunden. Grande, chica og pares gir en grunnverdi på 1, juego gir 2, og en fase ingen har, hoppes over. Første par til 40 vinner, eller til 30 i det korte spillet."
+    "scoring": "For hver hånd legger du inn hvilket par som tok grande, chica, pares og juego, eller punto når ingen har juego, og alt som ble hevet i budrunden. Grande, chica og punto gir 1 pluss budet. I pares og juego går budet til den som vant budrunden, og paret med de beste hendene får i tillegg verdien av dem. En akseptert órdago avslutter kampen. Første par til 40 vinner, eller til 30 i det korte spillet."
   },
   "hearts": {
     "lead": "Hearts er stikkspillet du vinner ved å unngå stikk: hvert hjerter koster ett poeng, spar dame koster 13, og å skyte månen snur alt på hodet.",
-    "scoring": "Legg inn straffepoengene hver spiller tok i en runde, som til sammen blir 26. En egen kontroll snur runden når én spiller tar alle hjertene og spar dame (å skyte månen). Spillet slutter når noen når 100, og laveste sum vinner. Omnibus, Spot og Cancellation er bygd inn, og du kan spille et helt parti i appen mot tre datamaskinmotstandere."
+    "scoring": "Legg inn straffepoengene hver spiller tok i en runde, som til sammen blir 26, og blokka foreslår den siste spillerens andel. En egen kontroll snur runden når én spiller tar alle hjertene og spar dame (å skyte månen). Spillet slutter når noen når 100, eller grensen du velger, og laveste sum vinner. Omnibus, Spot og Cancellation er bygd inn, Cancellation for 6 til 11 spillere, og du kan spille et helt parti i appen mot tre datamaskinmotstandere."
   },
   "poker": {
     "lead": "Poker dekker Texas Hold'em, Omaha, Seven card stud og Five card draw. Braggster teller hvem som endte hvor i hver runde, aldri hva noen la inn.",
@@ -49,7 +49,7 @@
   },
   "blackjack": {
     "lead": "Blackjack er kappløpet til 21 mot giveren. I braggster spiller du hender mot en ekte giver på skjermen, eller fører poeng for et spill med fysisk kortstokk.",
-    "scoring": "Hver hånd gir poeng etter resultatet: blackjack gir 3, seier 2, uavgjort 1 og tap 0, og høyeste sum vinner. Ved bordet i appen gir giveren kort og spiller sin hånd, og resultatet telles for deg. Reglene Classic, European, Atlantic City og Spanish 21 er alle med."
+    "scoring": "Hver hånd gir poeng etter resultatet: blackjack gir 3, seier 2, uavgjort 1 og tap 0, og høyeste sum vinner. Ved bordet i appen, i variantene Klassisk (Vegas) og Europeisk, gir giveren kort og spiller sin hånd, og resultatet telles for deg. Atlantic City og Spansk 21 føres for hånd, for et spill med en fysisk kortstokk."
   },
   "solitaire": {
     "lead": "Kabal, også kalt Patience, er én spiller mot kortstokken. Spill Klondike rett i appen, eller før poeng for en gang du la ut med ekte kort.",
@@ -61,19 +61,19 @@
   },
   "canasta": {
     "lead": "Canasta er kombinasjonsspillet med to kortstokker der sju like blir canastaer, jokere og toere er wilds, og et parti går helt til 5000 poeng.",
-    "scoring": "Poengblokka er et rutenett for hver hånd: verdien av nedlagte kort, 500 for en ren canasta, 300 for en blandet, 100 for å gå ut, minus det som er igjen på hånden. Den følger også med på det stigende minimumet for første nedlegging etter hvert som poengene dine stiger. Varianten Buraco bruker samme motor med egne canasta-regler."
+    "scoring": "Poengblokka er et rutenett for hver hånd: verdien av nedlagte kort, 500 for en ren canasta, 300 for en blandet, 100 for å gå ut, minus det som er igjen på hånden. Klassisk teller også røde treere og å gå skjult ut, og følger med på det stigende minimumet for første nedlegging etter hvert som poengene dine stiger. Varianten Buraco bruker samme motor med egne canasta-regler."
   },
   "jokeren": {
     "lead": "Jokeren er det nederlandske rummy-spillet med to kortstokker og jokere: legg ned rekker og grupper, gå ut først og hold straffepoengene lave.",
-    "scoring": "Når noen går ut, legger alle de andre inn straffeverdien av kortene de har igjen på hånden, og vinneren legger inn 0. Bordet bestemmer hva en joker er verdt. Etter noen giver vinner laveste sum, og stillingen rangerer det slik."
+    "scoring": "Når noen går ut, trykker du på dem som vinner, og alle de andre legger inn straffeverdien av kortene de har igjen på hånden. Bordet bestemmer hva en joker er verdt. Etter noen giver vinner laveste sum, og stillingen rangerer det slik."
   },
   "pesten": {
     "lead": "Vri åtter er det nederlandske kortspillet i Crazy Eights-familien, fullt av kort som får neste spiller til å trekke, stå over eller bytte farge.",
-    "scoring": "Når én spiller går tom for kort, legger alle de andre inn straffepoengene de har igjen på hånden, og vinneren legger inn 0. Summene legges sammen hånd etter hånd, og laveste sum vinner. Regelskjermen viser de spesialkortene de fleste bord bruker, for husreglene varierer fra sted til sted."
+    "scoring": "Når én spiller går tom for kort, trykker du på dem som vinner, og alle de andre legger inn straffepoengene de har igjen på hånden. Summene legges sammen hånd etter hånd, og laveste sum vinner, og du kan sette en grense på 100 ved starten. Varianten Bare seire hopper over straffepoengene og teller vunne hender. Regelskjermen viser de spesialkortene de fleste bord bruker, for husreglene varierer fra sted til sted."
   },
   "toepen": {
     "lead": "Toepen er det nederlandske utslagsspillet med fire kort og mye mot: bank for å heve det en hånd er verdt, og siste spiller igjen vinner.",
-    "scoring": "Den som taper en hånd, får straffepoeng lik det den var verdt etter hver toep, og en spiller som la seg, får den lavere verdien fra før. Blokka følger hver spiller mot grensen og slår dem ut ved 15, eller ved 10 i den kortere varianten. Siste spiller som står igjen, vinner."
+    "scoring": "Velg hvem som vant det siste stikket og hva hånden var verdt etter hver toep, så får hver av de andre spillerne som fortsatt er med, så mange straffepoeng; en spiller som la seg tidligere, får den lavere verdien fra før. Blokka følger hver spiller mot grensen og slår dem ut ved 15, eller ved 10 i den kortere varianten. Siste spiller som står igjen, vinner."
   },
   "bollen": {
     "lead": "Bollen er det nederlandske spådomsspillet: si hvor mange stikk du tar, og et feil tips gir deg en bol mens antall kort stiger og faller.",
@@ -93,7 +93,7 @@
   },
   "briscola": {
     "lead": "Briscola er Italias favoritt blant stikkspillene, spilt med 40 kort: fang ess og treere, hold øye med trumfen og nå 61 av de 120 poengene.",
-    "scoring": "Etter hver hånd legger hver spiller inn kortpoengene de fanget, som til sammen blir 120: ess 11, tre 10, konge 4, kavaler 3 og knekt 2. Summene legges sammen over så mange hender dere blir enige om. Varianten Cinque carte deler ut fem kort og ingen trekk."
+    "scoring": "Etter hver hånd legger hver spiller inn kortpoengene de fanget, som til sammen blir 120: ess 11, tre 10, konge 4, kavaler 3 og knekt 2. Spill alene eller i par, og velg et mål ved starten eller spill videre så lenge dere vil. Varianten Cinque carte deler ut fem kort og ingen trekk, og Vunne spill teller hender i stedet for poeng, best av tre eller fem."
   },
   "scopa": {
     "lead": "Scopa er det italienske fangstspillet der du tar kort fra bordet ved å matche verdien deres og rydder hele bordet for en sweep, første til 11 poeng.",
@@ -105,27 +105,27 @@
   },
   "skat": {
     "lead": "Skat er Tysklands klassiker for tre spillere: by for å bli spiller, ta opp skaten og slå de to andre med minst 61 av de 120 poengene.",
-    "scoring": "Poengblokka er en ekte Skatliste. Legg inn spillet, matadorene, kortpoengene og eventuell schneider eller schwarz, så regner den ut spillverdien, legger den til ved seier og trekker fra det dobbelte ved tap. Null-spill får sin faste verdi, og varianten Bock dobler neste hånd."
+    "scoring": "Poengblokka er en ekte Skatliste. Legg inn spillet, matadorene, kortpoengene og eventuell schneider eller schwarz, så regner den ut spillverdien, legger den til ved seier og trekker fra det dobbelte ved tap. Kontra dobler en hånd, og Re dobler den igjen. Null-spill får sin faste verdi, og varianten Bock dobler neste hånd."
   },
   "doppelkopf": {
     "lead": "Doppelkopf er det tyske spillet for fire med en dobbel kortstokk på 48 kort, der den som har kløverdamene, i hemmelighet danner Re-laget.",
-    "scoring": "Legg inn hvem som spilte Re og kortpoengene de tok av de 240 i spill. Blokka teller seieren mot grensene 90, 60 og 30 og schwarz, legger til ekstrapoenget for å slå kløverdamene, og gir en solospiller tre ganger det hver motstander vinner eller taper. Hver hånd går opp i null over bordet. Hochzeit er sin egen variant."
+    "scoring": "Legg inn hvem som spilte Re, kortpoengene de tok av de 240 i spill, og eventuelle meldinger fra Re og Kontra ned til schwarz. Blokka teller seieren mot grensene 90, 60 og 30 og schwarz, legger til meldingspoengene og ekstrapoenget for å slå kløverdamene, og gir en solospiller tre ganger det hver motstander vinner eller taper. Hver hånd går opp i null over bordet. Hochzeit er sin egen variant."
   },
   "schnapsen": {
     "lead": "Schnapsen er det østerrikske kappløpet for to spillere til 66 kortpoeng med 20 kort, ekteskap verdt 20 eller 40, og muligheten til å stenge kortbunken.",
-    "scoring": "Hver hånd noterer du hvem som vant den og hvor mange spillpoeng den ga, fra 1 til 3 etter hvor langt bak taperen lå, eller 2 når den som stengte, mislykkes. Første spiller til sju spillpoeng vinner partiet. Varianten Bela legger til sitt ekstrapoeng, og reglene viser kortene."
+    "scoring": "Hver hånd noterer du hvem som vant den og hvor mange spillpoeng den ga, fra 1 til 3 etter hvor langt bak taperen lå. En spiller som stenger bunken og mislykkes, gir den andre 2, eller 3 hvis den andre ikke hadde noe stikk ennå da bunken ble stengt. Første spiller til sju spillpoeng vinner partiet, og reglene viser kortene."
   },
   "tarot": {
-    "lead": "Königrufen er det østerrikske tarokkspillet for fire spillere: spilleren kaller en konge, og den som har den, blir hemmelig makker.",
-    "scoring": "Legg inn kontrakten, spilleren og makkeren, og kortpoengene laget som spilte, fanget. Poengblokka måler marginen over 36, legger til et fast poeng, dobler det for en solo og fører det for spillerlaget og mot forsvarerne. En forenklet variant spiller hver hånd som solo."
+    "lead": "Tarot spilles i Frankrike og Østerrike: Fransk tarot for tre til fem spillere som standard, eller Königrufen for fire, der spilleføreren kaller en konge.",
+    "scoring": "Fransk tarot er standard: legg inn kontrakten, spilleføreren, bouts og angrepets kortpoeng, pluss en eventuell petit au bout, poignée eller chelem, så gir blokka poeng til hver spiller, med makkeren med den kalte kongen ved fem. Königrufen gir hver kontrakt sin faste verdi, med Kontra, bonuser som Trull og Pagat ultimo, og Trischaken når alle melder pass. En enkel variant beholder bare Rufer, Solo, Dreier og Trischaken."
   },
   "twentyfive": {
     "lead": "Twenty-Five er det irske stikkspillet der trumffemmeren slår alt, hvert stikk er verdt 5, og første til 25 vinner.",
-    "scoring": "Etter hver hånd legger du inn hvor mange stikk hver spiller tok og hvem som spilte det høyeste trumfkortet. Hvert stikk gir 5, og høyeste trumf gir 5 til. Blokka går til 25, eller til 45 for makkerpar i Forty-Five, eller til 110 i den lengre varianten."
+    "scoring": "Etter hver hånd trykker du på hvor mange stikk hver spiller tok og hvem som spilte det høyeste trumfkortet. Hvert stikk gir 5, og høyeste trumf gir 5 til. Blokka går til 25, eller til 45 i Forty-Five, alene eller i makkerpar, eller til 110 i den lengre varianten, som også noterer budgiveren og budet: en budgiver som ikke når budet, mister det."
   },
   "allfours": {
     "lead": "All Fours er det gamle stikkspillet som fortsatt er elsket i Karibia, der hver hånd tilbyr fire poeng: High, Low, Jack og Game, første til 14.",
-    "scoring": "Legg inn hver spillers poeng for hånden: High for den høyeste trumfen som ble delt ut, Low for den laveste, Jack for å vinne trumfknekten og Game for flest kortpoeng i stikk. Første til 14 vinner, eller til 7 i Seven Up. En karibisk variant legger til jokeren."
+    "scoring": "Trykk på hvem som tok High, Low, Jack og Game for hånden, og legg til eventuelle ekstrapoeng: kicket for det snudde trumfkortet, et gitt tiggerpoeng og 3 for å henge knekten i det karibiske spillet. Første til 14 vinner, eller til 7 i Seven Up, med mindre du velger et annet mål ved starten. En karibisk variant legger til jokeren."
   },
   "burro": {
     "lead": "Burro er det latinamerikanske fartsspillet der kort sendes rundt til noen har fire like, og den som er tregest til å merke det, får en bokstav i BURRO.",
@@ -173,7 +173,7 @@
   },
   "killersudoku": {
     "lead": "Killer Sudoku legger bur på 9x9-rutenettet: sifrene i hvert bur summerer seg til den påførte summen og gjentas aldri, i tillegg til de vanlige Sudoku-reglene.",
-    "scoring": "Hver oppgave lages ny og bekreftes entydig under Sudoku- og burreglene samlet, over fem vanskelighetsgrader. Summen i et bur blir til penn når sifrene er riktige. Poengsummen er løsetid pluss tillegg for feil og hint, laveste vinner."
+    "scoring": "Hver oppgave lages ny og bekreftes entydig under Sudoku- og burreglene samlet, over fem vanskelighetsgrader. Summen i et bur blir til penn når buret er fullt, gir summen sin og ikke gjentar noe siffer. Poengsummen er løsetid pluss tillegg for feil og hint, laveste vinner."
   },
   "kakuro": {
     "lead": "Kakuro er kryssumgåten: fyll hver rekke med hvite ruter med ulike sifre fra 1 til 9 som summerer seg til ledetråden i begynnelsen.",
@@ -197,7 +197,7 @@
   },
   "nonogram": {
     "lead": "Nonogram er bildelogikk: tallene ved siden av hver rad og over hver kolonne gir rekkene av fylte ruter, og det løste rutenettet avslører et bilde.",
-    "scoring": "Rutenettene går fra 5x5 til 15x15, hentet fra en samling håndlagde bilder som hver er kontrollert for å ha én eneste løsning. Trykk for å fylle en rute og hold for å krysse den ut. Løsetid pluss tillegg for feil og hint blir poengsummen din, og lavere er bedre."
+    "scoring": "Rutenettene går fra 5x5 til 15x15, hentet fra en samling håndlagde bilder som hver er kontrollert for å ha én eneste løsning. Velg Fyll eller Kryss, og trykk så på en rute eller dra langs en rad eller kolonne; hold på en rute for den andre markeringen, og Angre tar tilbake et strøk. Løsetid pluss tillegg for feil og hint blir poengsummen din, og lavere er bedre."
   },
   "minesweeper": {
     "lead": "Minesveiper uten gjetting: hvert felt er bevist løsbart med ren logikk før du ser det, fra 9x9 med 10 miner opp til 16x30 med 99.",
@@ -249,7 +249,7 @@
   },
   "rummikub": {
     "lead": "Rummikub er rummy med brikker: legg rekker og grupper, åpne med 30 poeng og bli først med å tømme stativet.",
-    "scoring": "Når en runde er slutt, legger hver av de andre spillerne inn verdien av brikkene som er igjen på stativet, der en joker teller 30. Vinneren får alt, og alle de andre går i minus med sin egen sum. Etter noen runder vinner høyeste sum."
+    "scoring": "Når en runde er slutt, legger hver av de andre spillerne inn verdien av brikkene som er igjen på stativet, der en joker teller 30. Vinneren får alt, og alle de andre går i minus med sin egen sum. En bryter markerer en blokkert runde, der det laveste stativet vinner. Etter noen runder vinner høyeste sum."
   },
   "cluedo": {
     "lead": "Cluedo er det klassiske brettspillet med mordgåte. Braggster gir deg en privat detektivblokk på din egen telefon, så ingen kikker på arket ditt.",
@@ -257,7 +257,7 @@
   },
   "darts": {
     "lead": "Dart fra 501 eller 301: tell ned med tre piler per tur, treff nøyaktig null for å vinne og gå bust hvis du overskyter.",
-    "scoring": "Legg inn hvert kast på en dartskive på skjermen, eller skriv inn turens sum, så trekker blokka den fra poengene du har igjen. En tur som ville tatt deg under null, er bust og teller ikke. Første spiller som treffer nøyaktig null, vinner leggen."
+    "scoring": "Legg inn hvert kast på en dartskive på skjermen, eller skriv inn turens sum, så trekker blokka den fra poengene du har igjen. En tur som ville tatt deg under null, er bust og teller ikke. Første spiller som treffer nøyaktig null, vinner leggen, og i 501 dobbel ut må den siste pilen lande på en dobbel eller bull."
   },
   "bowling": {
     "lead": "Ti-kjeglers bowling, ført som papirarket i banen: ti omganger, strike tar med de to neste kulene, spare tar med den neste.",

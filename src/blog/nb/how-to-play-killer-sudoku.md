@@ -16,7 +16,7 @@ secondary_keywords:
   - "sum sudoku slik spiller du"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -119,8 +119,9 @@ Killer-brettet bruker samme rutenett som Sudoku og legger et burlag oppå: fem f
 burkanter og en sum i hjørnet. Fem toner er nok til at naboburene alltid skiller seg fra hverandre,
 uten at rutenettet blir et fargekart.
 
-Hjelpemidlene er blyantnotater og hint. Braggster gir aldri tilbakemelding på feil svar mens du spiller
-puslespillene, så feil telles i det stille og vises i oppsummeringen etter løsningen. Poengsummen er
+Hjelpemidlene er blyantnotater, hint og Angre. Braggster gir aldri tilbakemelding på feil svar mens du spiller
+puslespillene, så feil telles i det stille og vises i oppsummeringen etter løsningen. Når alle rutene er
+fylt ut, men oppgaven ikke er løst, markerer Vis feil ruter de feil sifrene for prisen av ett hint. Poengsummen er
 løsningstid pluss et tillegg for hver feil og hvert hint, og lavest vinner.
 
 ## Vanlige spørsmål

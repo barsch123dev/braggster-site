@@ -5,19 +5,19 @@
   },
   "jass": {
     "lead": "Jass is het nationale kaartspel van Zwitserland: twee koppels van twee, 36 kaarten, en een race naar 2500 met Weis en troefvermenigvuldigers.",
-    "scoring": "Elke ronde voer je de kaartpunten in, eventuele Weis en de vermenigvuldiger die je tafel afsprak voor dat contract, of het nu een kleur, Obenabe of Undenufe is. Het formulier houdt de lopende totalen naar 2500 bij. Schieber is de standaardvariant, en bij Coiffeur speelt elk van de zes contracttypes precies één keer."
+    "scoring": "Elke ronde voer je de kaartpunten in van de 157 in een spel, of zet je Match aan als één team alle negen slagen haalt voor 257, plus de beste Weis, eventuele Stöck en de vermenigvuldiger die je tafel afsprak voor dat contract, of het nu een kleur, Obenabe of Undenufe is. Het formulier houdt de lopende totalen naar 2500 bij, of naar het doel dat je instelt. Schieber is de standaardvariant, en bij Coiffeur speelt elk van de zes contracttypes precies één keer."
   },
   "belote": {
     "lead": "Belote is het Franse kaartspel voor twee koppels van twee: bied op troef, verover de 162 punten die in het spel zitten, en meld belote-rebelote.",
-    "scoring": "Elke gift scoort het formulier het contract rechtstreeks tegen elkaar. Het koppel dat troef aanwees houdt zijn punten alleen als het meer haalt dan de tegenpartij; anders is de gift dans en krijgt de tegenpartij alle 162 plus de belote-bonus. Capot levert er 90 extra op, en bij de Coinche-variant wordt het resultaat verdubbeld of verviervoudigd. Spelen tot het afgesproken totaal, meestal 501 of 1000."
+    "scoring": "Bij Klassiek scoort het formulier elke gift rechtstreeks tegen elkaar: het koppel dat troef aanwees houdt zijn punten alleen als het meer haalt dan de tegenpartij; anders is de gift dans en krijgt de tegenpartij alle 162 plus de belote-bonus. Capot levert er 90 extra op. Coinche legt het contract vast, 80 tot 160 of capot: gehaald, dan krijgt de biedende partij haar punten plus het contract; niet gehaald, dan krijgt de tegenpartij 160 plus het contract. Coinche en surcoinche verdubbelen alleen het contract. Spelen tot het afgesproken totaal, meestal 501 of 1000."
   },
   "whist": {
     "lead": "Whist is het klassieke koppelspel met slagen: twee koppels van twee, de eerste zes slagen zijn het boek, en elke slag daarboven levert een punt op.",
-    "scoring": "Voer de slagen in die elke kant haalde en het formulier telt alleen wat boven het boek van zes uitkomt, dus een kant met acht slagen scoort er twee. De eerste kant met vijf punten wint het spel. Bij de Wiezen-variant wordt er geboden op een contract en troef bepaald door het hoogste bod."
+    "scoring": "Voer de slagen in die één kant haalde en het formulier vult die van de andere kant in, en telt dan alleen wat boven het boek van zes uitkomt, dus een kant met acht slagen scoort er twee. De eerste kant met vijf punten wint het spel, of met zeven als je dat bij de start van de partij instelt."
   },
   "bridge": {
     "lead": "Bridge is het grote koppelkaartspel: bied een contract met je partner, maak het met de dummy open op tafel, en scoor boven en onder de streep.",
-    "scoring": "Voer het contract in, wie het speelde, of er gedoubleerd werd en de gehaalde slagen, en het scoreformulier rekent de rest uit: de biedwaarde onder de streep, overslagen en het spel, slem- en robberbonussen erboven, en strafpunten voor de tegenpartij bij een misgelopen contract. Robber houdt de kwetsbaarheid bij tijdens het spel; Duplicate legt die per bord vast."
+    "scoring": "Voer het contract in, wie het speelde, of er gedoubleerd werd, of die partij kwetsbaar is en de gehaalde slagen, en het scoreformulier rekent de rest uit: de biedwaarde onder de streep, overslagen, de bonus voor een manche of deelscore en slembonussen erboven, en strafpunten voor de tegenpartij bij een misgelopen contract. Elk spel wordt apart gescoord, in blokken van vier spellen bij Chicago of bord voor bord bij Duplicate."
   },
   "euchre": {
     "lead": "Euchre is het snelle troefspel voor twee koppels van twee, met vijf kaarten per speler uit een klein pakket, waarbij het eerste koppel met tien punten wint.",
@@ -33,15 +33,15 @@
   },
   "cuarenta": {
     "lead": "Cuarenta is het nationale kaartspel van Ecuador: verover kaarten van tafel in paren en reeksen, haal caidas en limpias binnen, en race met je kant naar 40.",
-    "scoring": "Elke ronde voer je in hoeveel van de 40 kaarten jouw kant veroverde, plus de caidas en limpias die elke kant maakte. Caidas en limpias zijn elk 2 punten waard, en veroverde kaarten boven de 19 leveren elk 1 punt op, tot maximaal 6. De totalen tellen op en de eerste kant met 40 punten wint."
+    "scoring": "Elke ronde voer je in hoeveel van de 40 kaarten jouw kant veroverde, plus de caidas en limpias die elke kant maakte. Caidas en limpias zijn elk 2 punten waard. Twintig veroverde kaarten leveren 6 punten op, en elke kaart boven de 20 telt er een bij, naar boven afgerond op een even getal; bij 20 elk scoort alleen de kant die niet gaf. De totalen tellen op en de eerste kant met 40 punten wint."
   },
   "mus": {
     "lead": "Mus is het Spaanse blufspel voor twee koppels met een pakket van 40 kaarten, waarbij elke hand door vier fases wordt geboden: grande, chica, pares en juego.",
-    "scoring": "Voor elke hand voer je in welk koppel grande, chica, pares en juego haalde, plus alles wat tijdens het bieden werd opgehoogd. Grande, chica en pares leveren een basis van 1 punt op, juego levert 2 op, en een fase die niemand heeft wordt overgeslagen. Het eerste koppel met 40 punten wint, of met 30 in het korte spel."
+    "scoring": "Voor elke hand voer je in welk koppel grande, chica, pares en juego haalde, of de punto als niemand juego heeft, plus alles wat tijdens het bieden werd opgehoogd. Grande, chica en punto leveren 1 punt op plus het bod. Bij pares en juego gaat het bod naar wie het bieden won, en het koppel met de beste kaarten scoort daarnaast hun waarde. Een aangenomen órdago beslist de partij. Het eerste koppel met 40 punten wint, of met 30 in het korte spel."
   },
   "hearts": {
     "lead": "Hartenjagen is het slagenspel dat je wint door slagen te vermijden: elk hart kost een punt, de schoppenvrouw kost 13, en de maan schieten draait alles om.",
-    "scoring": "Voer per ronde de strafpunten in die elke speler pakte, die samen optellen tot 26. Bij het schieten van de maan, waarbij één speler alle harten en de schoppenvrouw pakt, draait de ronde helemaal om. Het spel eindigt zodra iemand 100 punten bereikt en het laagste totaal wint. Omnibus, Spot en Cancellation zijn ingebouwd, en je speelt een volledig spel in de app tegen drie computertegenstanders."
+    "scoring": "Voer per ronde de strafpunten in die elke speler pakte, die samen optellen tot 26, en het formulier stelt het deel van de laatste speler voor. Bij het schieten van de maan, waarbij één speler alle harten en de schoppenvrouw pakt, draait de ronde helemaal om. Het spel eindigt zodra iemand 100 punten bereikt, of de limiet die je instelt, en het laagste totaal wint. Omnibus, Spot en Cancellation zijn ingebouwd, Cancellation voor 6 tot 11 spelers, en je speelt een volledig spel in de app tegen drie computertegenstanders."
   },
   "poker": {
     "lead": "Poker omvat Texas Hold'em, Omaha, Seven card stud en Five card draw. Braggster scoort wie waar eindigde bij elke sessie, nooit wat iemand inlegde.",
@@ -49,7 +49,7 @@
   },
   "blackjack": {
     "lead": "Eenentwintig is de race naar 21 tegen de dealer. Speel handen tegen een dealer op het scherm, of houd de score bij met een fysiek pakket kaarten.",
-    "scoring": "Elke hand scoort zijn resultaat: een blackjack is 3 punten, een winst 2, een push 1 en een verlies 0, en het hoogste totaal wint. Aan de tafel in de app deelt de dealer zelf en speelt hij zijn hand, en het resultaat wordt automatisch gescoord. Classic, European, Atlantic City en Spanish 21 zitten er allemaal in."
+    "scoring": "Elke hand scoort zijn resultaat: een blackjack is 3 punten, een winst 2, een push 1 en een verlies 0, en het hoogste totaal wint. Aan de tafel in de app, in de varianten Klassiek en Europees, deelt de dealer zelf en speelt hij zijn hand, en het resultaat wordt automatisch gescoord. Atlantic City en Spaans 21 scoor je met de hand, voor een spel met een echt kaartspel."
   },
   "solitaire": {
     "lead": "Patience, ook solitaire genoemd, is één speler tegen de deling. Speel Klondike in de app, of scoor een deling die je met echte kaarten legde.",
@@ -61,19 +61,19 @@
   },
   "canasta": {
     "lead": "Canasta is het legspel met twee pakketten kaarten: zeven gelijke kaarten vormen een canasta, jokers en tweeën zijn wild, en een spel loopt door tot 5000 punten.",
-    "scoring": "Het scoreformulier is een telraster per hand: waarde van de gelegde kaarten, 500 voor een natuurlijke canasta, 300 voor een gemengde, 100 voor uitgaan, min wat er nog in je hand ligt. Het houdt ook het stijgende minimum voor een eerste leg bij naarmate je score oploopt. De Buraco-variant deelt dezelfde motor met zijn eigen canastaregels."
+    "scoring": "Het scoreformulier is een telraster per hand: waarde van de gelegde kaarten, 500 voor een natuurlijke canasta, 300 voor een gemengde, 100 voor uitgaan, min wat er nog in je hand ligt. Klassiek telt ook rode drieën en gesloten uitgaan, en houdt het stijgende minimum voor een eerste leg bij naarmate je score oploopt. De Buraco-variant deelt dezelfde motor met zijn eigen canastaregels."
   },
   "jokeren": {
     "lead": "Jokeren is het Nederlandse rummyspel met twee pakketten en jokers: leg reeksen en groepen neer, ga als eerste uit, en houd je strafpunten laag.",
-    "scoring": "Zodra iemand uitgaat, voert elke andere speler de strafwaarde in van de kaarten die nog in zijn hand liggen, en de winnaar voert 0 in. Jullie tafel spreekt af hoeveel een joker waard is. Na een aantal gifts wint het laagste totaal, en de stand houdt daar rekening mee."
+    "scoring": "Zodra iemand uitgaat, tik je die aan als winnaar en voert elke andere speler de strafwaarde in van de kaarten die nog in zijn hand liggen. Jullie tafel spreekt af hoeveel een joker waard is. Na een aantal gifts wint het laagste totaal, en de stand houdt daar rekening mee."
   },
   "pesten": {
     "lead": "Pesten is het Nederlandse afleg-spel uit de Crazy Eights-familie, vol kaarten die de volgende speler laten pakken, een beurt overslaan of de kleur veranderen.",
-    "scoring": "Zodra één speler zonder kaarten zit, voert iedereen de strafpunten in die nog in zijn hand liggen, en de winnaar voert 0 in. De totalen tellen op, gift na gift, en het laagste totaal wint. Het regelscherm noemt de speciale kaarten die de meeste tafels gebruiken, want huisregels verschillen per streek."
+    "scoring": "Zodra één speler zonder kaarten zit, tik je die aan als winnaar en voert iedereen anders de strafpunten in die nog in zijn hand liggen. De totalen tellen op, gift na gift, en het laagste totaal wint, en bij de start kun je een limiet van 100 instellen. De variant Alleen winsten slaat de strafpunten over en telt gewonnen handen. Het regelscherm noemt de speciale kaarten die de meeste tafels gebruiken, want huisregels verschillen per streek."
   },
   "toepen": {
     "lead": "Toepen is het Nederlandse afgangspel met vier kaarten en veel lef: toep om te verhogen wat een hand waard is, en wie als laatste overblijft wint.",
-    "scoring": "Wie een hand verliest, krijgt strafpunten gelijk aan de waarde na elke toep, en een speler die paste krijgt de lagere waarde van daarvoor. Het formulier houdt elke speler bij tot de limiet en laat hem afvallen bij 15, of bij 10 in de kortere variant. De laatste speler die overblijft wint."
+    "scoring": "Kies wie de laatste slag won en wat de hand na elke toep waard was, en elke andere speler die nog meedoet krijgt zoveel strafpunten; een speler die eerder paste krijgt de lagere waarde van daarvoor. Het formulier houdt elke speler bij tot de limiet en laat hem afvallen bij 15, of bij 10 in de kortere variant. De laatste speler die overblijft wint."
   },
   "bollen": {
     "lead": "Bollen is het Nederlandse voorspellingsspel: zeg hoeveel slagen je haalt, een misser levert een bol op, en het aantal kaarten loopt op en weer af.",
@@ -93,7 +93,7 @@
   },
   "briscola": {
     "lead": "Briscola is het favoriete kaartspel van Italië, gespeeld met 40 kaarten: verover azen en drieën, houd troef in de gaten, en haal 61 van de 120 punten.",
-    "scoring": "Na elke hand voert elke speler de kaartpunten in die hij veroverde, die samen optellen tot 120: aas 11, drie 10, koning 4, cavalier 3 en boer 2. De totalen tellen op over zoveel handen als jullie afspreken. De Cinque carte-variant deelt vijf kaarten uit zonder trekken."
+    "scoring": "Na elke hand voert elke speler de kaartpunten in die hij veroverde, die samen optellen tot 120: aas 11, drie 10, koning 4, cavalier 3 en boer 2. Speel alleen of in koppels, en stel bij de start een doel in of speel zo lang als jullie willen. De Cinque carte-variant deelt vijf kaarten uit zonder trekken, en Gewonnen handen telt handen in plaats van punten, best of three of best of five."
   },
   "scopa": {
     "lead": "Scopa is het Italiaanse verzamelspel waarbij je tafelkaarten pakt door hun waarde te matchen en de hele tafel leeg veegt voor een scopa, eerste bij 11 punten.",
@@ -105,27 +105,27 @@
   },
   "skat": {
     "lead": "Skat is het Duitse klassieke spel voor drie spelers: bied om solospeler te worden, neem de skat op, en versla de andere twee met minstens 61 van de 120 punten.",
-    "scoring": "Het scoreformulier is een echte Skatliste. Voer het spel, de matadors, de kaartpunten en een eventuele schneider of schwarz in, en het berekent de spelwaarde, telt die op bij winst en trekt het dubbele af bij verlies. Null-spellen scoren hun vaste waarde, en de Bock-variant verdubbelt de volgende hand."
+    "scoring": "Het scoreformulier is een echte Skatliste. Voer het spel, de matadors, de kaartpunten en een eventuele schneider of schwarz in, en het berekent de spelwaarde, telt die op bij winst en trekt het dubbele af bij verlies. Kontra verdubbelt een hand en Re verdubbelt die nog eens. Null-spellen scoren hun vaste waarde, en de Bock-variant verdubbelt de volgende hand."
   },
   "doppelkopf": {
     "lead": "Doppelkopf is het Duitse spel voor vier spelers met een dubbel pakket van 48 kaarten, waarbij wie de klaverenvrouwen heeft in het geheim het Re-team vormt.",
-    "scoring": "Voer in wie Re speelde en de kaartpunten die dat team haalde van de 240 in het spel. Het formulier scoort de winst tegen de drempels van 90, 60 en 30 en schwarz, telt het extra punt op voor het verslaan van de klaverenvrouwen, en boekt een soloist drie keer wat elke tegenstander wint of verliest. Elke hand telt op tot nul over de hele tafel. Hochzeit is een eigen variant."
+    "scoring": "Voer in wie Re speelde, de kaartpunten die dat team haalde van de 240 in het spel, en eventuele aankondigingen van Re en Kontra tot schwarz. Het formulier scoort de winst tegen de drempels van 90, 60 en 30 en schwarz, telt de aankondigingspunten en het extra punt op voor het verslaan van de klaverenvrouwen, en boekt een soloist drie keer wat elke tegenstander wint of verliest. Elke hand telt op tot nul over de hele tafel. Hochzeit is een eigen variant."
   },
   "schnapsen": {
     "lead": "Schnapsen is de Oostenrijkse race voor twee spelers naar 66 kaartpunten met 20 kaarten, huwelijken waard 20 of 40, en de optie de stok te sluiten.",
-    "scoring": "Elke hand noteer je wie hem won en hoeveel spelpunten dat opleverde, van 1 tot 3 afhankelijk van hoe ver de verliezer achterliep, of 2 als de sluiter het niet haalt. De eerste speler met zeven spelpunten wint de partij. De Bela-variant voegt zijn extra punt toe, en het regelscherm toont de kaarten."
+    "scoring": "Elke hand noteer je wie hem won en hoeveel spelpunten dat opleverde, van 1 tot 3 afhankelijk van hoe ver de verliezer achterliep. Wie de talon sluit en het niet haalt, geeft de ander 2 punten, of 3 als die bij het sluiten nog geen slag had. De eerste speler met zeven spelpunten wint de partij, en het regelscherm toont de kaarten."
   },
   "tarot": {
-    "lead": "Königrufen is het Oostenrijkse tarockspel voor vier spelers: de aanzegger roept een koning, en wie die heeft wordt in het geheim zijn partner.",
-    "scoring": "Voer het contract in, de aanzegger en de partner, en de kaartpunten die het spelende team veroverde. Het formulier meet de marge boven 36, telt er een vast punt bij op, verdubbelt dat bij een solo, en boekt het voor het spelende team en tegen de tegenpartij. Een vereenvoudigde variant speelt elke hand als solo."
+    "lead": "Tarot speel je in Frankrijk en Oostenrijk: standaard Frans Tarot voor drie tot vijf spelers, of Koningroepen voor vier, waarin de aanvaller een koning roept.",
+    "scoring": "Frans Tarot is de standaard: voer het contract in, de nemer, de bouts en de kaartpunten van de aanval, plus een eventuele petit au bout, poignée of chelem, en het formulier scoort elke speler, met de maat van de geroepen koning bij vijf spelers. Koningroepen scoort elk contract op zijn vaste waarde, met Kontra, bonussen zoals de Trull en Pagat ultimo, en Trischaken als iedereen past. Een eenvoudige variant houdt alleen Rufer, Solo, Dreier en Trischaken over."
   },
   "twentyfive": {
     "lead": "Twenty-Five is het Ierse slagenspel waarbij de vijf van troef alles overtreft, elke slag 5 punten waard is, en de eerste bij 25 wint.",
-    "scoring": "Na elke hand voer je in hoeveel slagen elke speler haalde en wie de hoogste troef speelde. Elke slag scoort 5 en de hoogste troef levert nog eens 5 op. Het formulier loopt tot 25, of tot 45 voor koppels bij Forty-Five, of tot 110 in de langere variant."
+    "scoring": "Na elke hand tik je aan hoeveel slagen elke speler haalde en wie de hoogste troef speelde. Elke slag scoort 5 en de hoogste troef levert nog eens 5 op. Het formulier loopt tot 25, of tot 45 bij Forty-Five, alleen of in koppels, of tot 110 in de langere variant, die ook de bieder en het bod vastlegt: een bieder die het bod niet haalt, verliest het bod."
   },
   "allfours": {
     "lead": "All Fours is het oude slagenspel, nog altijd geliefd in het Caribisch gebied: elke hand levert vier punten op (High, Low, Jack, Game), eerste bij 14.",
-    "scoring": "Voer de punten van elke speler per hand in: High voor de hoogste gedeelde troef, Low voor de laagste, Jack voor het winnen van de troefboer, en Game voor de meeste kaartpunten in slagen. De eerste bij 14 wint, of bij 7 in Seven Up. Een Caribische variant voegt de joker toe."
+    "scoring": "Tik aan wie High, Low, Jack en Game haalde in de hand, en voeg eventuele extra punten toe: de kick voor de omgedraaide troef, een gegeven punt na een vraag om troef, en 3 voor het ophangen van de boer in het Caribische spel. De eerste bij 14 wint, of bij 7 in Seven Up, tenzij je bij de start een ander doel instelt. Een Caribische variant voegt de joker toe."
   },
   "burro": {
     "lead": "Burro is het Latijns-Amerikaanse snelheidsspel: geef kaarten door tot iemand vier gelijke heeft, en wie het laatst doorheeft krijgt een letter van BURRO.",
@@ -173,7 +173,7 @@
   },
   "killersudoku": {
     "lead": "Killer Sudoku voegt kooien toe aan het 9x9-rooster: de cijfers in elke kooi tellen op tot de afgedrukte som en komen nooit dubbel voor.",
-    "scoring": "Elke puzzel wordt vers gegenereerd en gecontroleerd op uniciteit onder de Sudoku- en kooiregels samen, over vijf moeilijkheidsniveaus. De som van een kooi wordt pen zodra de cijfers kloppen. Je score is oplostijd plus strafpunten voor fouten en hints, laagste wint."
+    "scoring": "Elke puzzel wordt vers gegenereerd en gecontroleerd op uniciteit onder de Sudoku- en kooiregels samen, over vijf moeilijkheidsniveaus. De som van een kooi wordt pen zodra de kooi vol is, optelt tot de som en geen cijfer herhaalt. Je score is oplostijd plus strafpunten voor fouten en hints, laagste wint."
   },
   "kakuro": {
     "lead": "Kakuro is de sompuzzel: vul elke reeks witte vakjes met unieke cijfers van 1 tot 9 die optellen tot de aanwijzing aan het begin.",
@@ -197,7 +197,7 @@
   },
   "nonogram": {
     "lead": "Nonogram is beeldlogica: de cijfers naast elke rij en boven elke kolom geven de reeksen gevulde vakjes aan, en het opgeloste rooster onthult een plaatje.",
-    "scoring": "Roosters lopen van 5x5 tot 15x15, uit een bank handgemaakte plaatjes die elk zijn geverifieerd op één oplossing. Tik om een vakje te vullen en houd vast om er een door te strepen. Oplostijd plus strafpunten voor fouten en hints vormen je score, lager is beter."
+    "scoring": "Roosters lopen van 5x5 tot 15x15, uit een bank handgemaakte plaatjes die elk zijn geverifieerd op één oplossing. Kies Vullen of Kruisje, tik dan op een vakje of sleep langs een rij of kolom; houd een vakje vast voor de andere markering, en Ongedaan maken neemt een streek terug. Oplostijd plus strafpunten voor fouten en hints vormen je score, lager is beter."
   },
   "minesweeper": {
     "lead": "Mijnenveger zonder giswerk: elk veld is bewezen op te lossen met pure logica voordat je het ziet, van 9x9 met 10 mijnen tot 16x30 met 99.",
@@ -249,7 +249,7 @@
   },
   "rummikub": {
     "lead": "Rummikub is het steenrummyspel: leg reeksen en groepen neer, open met 30 punten, en wees als eerste je rekje leeg.",
-    "scoring": "Als een ronde eindigt, voert elke andere speler de waarde in van de stenen die nog op zijn rekje liggen, met een joker op 30. De winnaar scoort dat totaal en iedereen krijgt zijn eigen totaal als minpunten. Na een paar rondes wint het hoogste totaal."
+    "scoring": "Als een ronde eindigt, voert elke andere speler de waarde in van de stenen die nog op zijn rekje liggen, met een joker op 30. De winnaar scoort dat totaal en iedereen krijgt zijn eigen totaal als minpunten. Een schakelaar markeert een vastgelopen ronde, waarin het laagste rekje wint. Na een paar rondes wint het hoogste totaal."
   },
   "cluedo": {
     "lead": "Cluedo is het klassieke moordmysterie-bordspel. Braggster geeft je een privé-detectiveblok op je eigen telefoon, zodat niemand op je formulier kan meekijken.",
@@ -257,7 +257,7 @@
   },
   "darts": {
     "lead": "Darts vanaf 501 of 301: tel af met drie pijlen per beurt, kom precies op nul om te winnen, en bust als je eroverheen schiet.",
-    "scoring": "Voer elke worp in op een dartbord op het scherm, of typ het beurttotaal, en het formulier trekt het af van je resterende score. Een beurt die je onder nul zou brengen is een bust en telt niet mee. De eerste speler die precies op nul komt wint de leg."
+    "scoring": "Voer elke worp in op een dartbord op het scherm, of typ het beurttotaal, en het formulier trekt het af van je resterende score. Een beurt die je onder nul zou brengen is een bust en telt niet mee. De eerste speler die precies op nul komt wint de leg, en bij 501 dubbel uit moet de laatste pijl een dubbel of de bull zijn."
   },
   "bowling": {
     "lead": "Tienpins bowlen gescoord als het papieren formulier op de baan: tien frames, strikes tellen de volgende twee ballen mee, spares de volgende ene.",

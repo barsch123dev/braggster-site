@@ -15,7 +15,7 @@ secondary_keywords:
   - "como melhorar no sudoku"
   - "anotações a lápis sudoku"
 search_intent: informational
-updated: 2026-10-21
+updated: 2026-12-09
 priority: 1
 schema:
   - Article
@@ -113,7 +113,9 @@ certeza de verdade.
 Os erros são contados silenciosamente e revelados no resumo da solução, no final, então você
 descobre o quanto sua solução foi limpa sem ser vigiado o tempo todo.
 
-Ajudas disponíveis: **anotações a lápis e dicas.** Nada além disso.
+Ajudas disponíveis: **anotações a lápis, dicas e Desfazer.** Quando todas as casas estão preenchidas
+mas o quebra-cabeça não está resolvido, o app avisa, e **Mostrar casas erradas** marca os dígitos
+errados ao custo de uma dica. Nada além disso.
 
 ## Como uma solução é pontuada
 
@@ -135,7 +137,8 @@ Não enquanto você joga. Os erros são contados silenciosamente e aparecem no r
 Isso é proposital em todo quebra-cabeça do app.
 
 **Dá para usar anotações a lápis?**
-Sim. Anotações a lápis e dicas são as duas ajudas disponíveis.
+Sim. As anotações a lápis são uma das ajudas, junto com as dicas, Desfazer e Mostrar casas erradas
+com a grade cheia.
 
 **Os quebra-cabeças se repetem?**
 Não. São gerados na hora, sob demanda, a partir de um gerador semeado, em vez de tirados de um

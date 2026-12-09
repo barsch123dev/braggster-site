@@ -15,7 +15,7 @@ secondary_keywords:
   - "how to get better at sudoku"
   - "sudoku pencil marks"
 search_intent: informational
-updated: 2026-10-21
+updated: 2026-12-09
 priority: 1
 schema:
   - Article
@@ -108,7 +108,9 @@ because the app will tell you if you are wrong. Take that away and you have to a
 Mistakes are counted silently and revealed in the solve summary at the end, so you find out how clean
 your solve was without being nannied through it.
 
-Assists available: **pencil notes and hints.** Nothing else.
+Assists available: **pencil notes, hints and Undo.** Once every cell is filled but the puzzle is not
+solved, the app says so, and **Show wrong cells** marks the wrong digits for the price of one hint.
+Nothing else.
 
 ## How a solve is scored
 
@@ -130,7 +132,7 @@ Not while you play. Mistakes are counted silently and shown in the solve summary
 across every puzzle in the app.
 
 **Can I use pencil marks?**
-Yes. Pencil notes and hints are the two assists.
+Yes. Pencil notes are one of the assists, along with hints, Undo and Show wrong cells on a full grid.
 
 **Do the puzzles ever repeat?**
 No. They are generated fresh on demand from a seeded generator rather than drawn from a shipped bank,

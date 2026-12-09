@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Puntuación de Bridge Explicada: Contratos, Vulnerabilidad y Rubbers
@@ -118,12 +118,14 @@ El marcador sigue el bloc de papel: una columna por pareja, con una línea que c
 En cada mano anotas quién jugó el contrato, el nivel de la licitación, el palo de triunfo, si
 hubo doble o redoble, si ese bando es vulnerable y cuántas bazas ganó. Braggster escribe los puntos
 del contrato bajo la línea, en la columna del bando que lo juega, y los bonos encima, o, si el
-contrato cae, la penalización sobre la línea para los defensores, y lleva un total por bando. Rubber
-y duplicado están los dos.
+contrato cae, la penalización sobre la línea para los defensores, y lleva un total por bando. Chicago
+y Duplicado están los dos.
 
-Puntúa cada mano por separado, así que activas lo de vulnerable tú mismo cuando un bando gana su
-primera manga. Da el bono de manga cuando el contrato de una mano llega a 100, pero no arrastra los
-parciales ni suma el bono de rubber ni los honores, así que añádelos tú si vuestra mesa los juega.
+Puntúa cada mano por separado, que es como funciona el Chicago: cuatro manos por ciclo, con la
+vulnerabilidad fija para cada mano, y activas lo de vulnerable en cada mano en que el bando que juega
+el contrato es vulnerable. Da el bono de manga cuando el contrato de una mano llega a 100 y un bono de
+parcial de 50 en los demás casos, pero no arrastra los parciales ni suma un bono de rubber ni los
+honores, así que añádelos tú si vuestra mesa los juega.
 
 La gracia de una hoja digital aquí no es que la puntuación de Bridge sea imposible a mano. Es que
 la secuencia de bajas dobladas y el cambio de vulnerabilidad son exactamente el tipo de regla que se

@@ -1,11 +1,11 @@
 ---
-title: "Feuilles de score pour jeux de cartes : compter les points de 34 jeux"
+title: "Feuilles de score pour jeux de cartes : compter les points de 37 jeux"
 slug: card-game-score-sheets
 locale: fr
 type: pillar
 category: card
-meta_title: "Feuilles de score pour 34 jeux de cartes"
-meta_description: "Règles et feuilles de score numériques pour 34 jeux de cartes, du Klaverjassen au Bridge, en passant par le Hearts et le Canasta. Sans compte requis."
+meta_title: "Feuilles de score pour 37 jeux de cartes"
+meta_description: "Règles et feuilles de score numériques pour 37 jeux de cartes, du Klaverjassen au Bridge, en passant par le Hearts et le Canasta. Sans compte requis."
 primary_keyword: "feuille de score jeux de cartes"
 secondary_keywords:
   - "belote comptage des points"
@@ -15,7 +15,7 @@ secondary_keywords:
   - "feuille de score numerique cartes"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -33,7 +33,7 @@ internal_links:
 trademark_note: "Uno, Uno Flip et Beverbende sont des marques de leurs éditeurs respectifs. Braggster n'est ni affiliée à eux ni approuvée par eux, et chaque nom est utilisé à titre de référence uniquement."
 ---
 
-# Feuilles de score pour jeux de cartes : compter les points de 34 jeux
+# Feuilles de score pour jeux de cartes : compter les points de 37 jeux
 
 Presque tous les jeux de cartes qui valent la peine d'être rejoués ont besoin d'une feuille de
 score, et presque tous les foyers comptent les points de la même façon : une page arrachée, un
@@ -42,7 +42,7 @@ remplace cette page par une feuille de score qui calcule, conçue pour le jeu pr
 joues, pour que le total soit juste par construction plutôt que par calcul mental.
 
 Ce guide explique comment fonctionne réellement le score dans les grandes familles de jeux de
-cartes, et quels sont, parmi les 34 jeux de cartes de Braggster, ceux qui appartiennent à chacune.
+cartes, et quels sont, parmi les 37 jeux de cartes de Braggster, ceux qui appartiennent à chacune.
 
 ## Ce qu'une feuille de score de jeu de cartes doit savoir faire
 
@@ -61,7 +61,7 @@ vraie feuille de score doit savoir :
   avoir de cartes.
 
 Les feuilles de score de Braggster encodent ces quatre éléments pour chaque jeu, ce qui explique
-qu'il y en ait 34 plutôt qu'un seul tableur générique.
+qu'il y en ait 37 plutôt qu'un seul tableur générique.
 
 ## Les jeux de plis
 
@@ -71,7 +71,7 @@ forte remporte le pli, et le score vient des cartes capturées ou des plis rempo
 **La capture de points.** Le jeu de cartes contient un nombre fixe de points qui se répartissent à
 chaque donne. Klaverjassen répartit 162 points plus le roem entre deux équipes. Le
 [Jass](/games/) fait de même sur 36 cartes, avec des annonces (Weis) et un multiplicateur d'atout.
-Belote, Briscola, Scopa, Skat, Doppelkopf, Schnapsen, Königrufen et Cuarenta fonctionnent tous sur
+Belote, Briscola, Scopa, Skat, Doppelkopf, Schnapsen, Tarot et Cuarenta fonctionnent tous sur
 ce principe, avec des jeux de cartes et des objectifs différents.
 
 **Le comptage des plis.** Les cartes n'ont pas de valeur individuelle : le score vient du nombre de
@@ -131,8 +131,9 @@ une victoire 2, une égalité 1, une défaite 0.
 Ce choix est volontaire. Braggster enregistre des résultats, jamais des montants. Rien dans l'app
 ne représente de l'argent.
 
-Le Blackjack se joue aussi pour de vrai dans l'app : il distribue des mains contre le croupier,
-tire ou reste, et enregistre le résultat par le même circuit qu'une main saisie au clavier.
+Le Blackjack se joue aussi pour de vrai dans l'app, dans ses variantes Classique et Européen : il
+distribue des mains contre le croupier, tire ou reste, et enregistre le résultat par le même circuit
+qu'une main saisie au clavier. Atlantic City et 21 espagnol se notent à la main.
 
 ## Les jeux de cartes solo
 
@@ -144,7 +145,7 @@ Pour aller plus loin : [le score du Solitaire et le plateau Klondike](/blog/how-
 
 ## Des jeux de cartes régionaux dans une seule app
 
-Tout l'intérêt d'un catalogue de 34 jeux de cartes, c'est que le jeu auquel joue ta famille y
+Tout l'intérêt d'un catalogue de 37 jeux de cartes, c'est que le jeu auquel joue ta famille y
 figure probablement, même si personne en dehors de ton pays n'en a jamais entendu parler. Braggster
 associe chaque jeu aux pays où il est incontournable, pour que le catalogue puisse se filtrer selon
 ta région :
@@ -152,8 +153,8 @@ ta région :
 | Région | Jeux de cartes couverts |
 |---|---|
 | Pays-Bas, Belgique | Klaverjassen, Pesten, Toepen, Jokeren, Bollen, Beverbende, Whist |
-| Allemagne, Autriche, Suisse | Skat, Doppelkopf, Schnapsen, Königrufen, Jass |
-| France, Monaco | Belote, Bridge, Königrufen |
+| Allemagne, Autriche, Suisse | Skat, Doppelkopf, Schnapsen, Tarot (Königrufen), Jass |
+| France, Monaco | Belote, Bridge, Tarot (Tarot français) |
 | Italie, Saint-Marin | Briscola, Scopa, Canasta |
 | Espagne | Mus, Briscola, Scopa |
 | Brésil, Argentine, Chili | Truco, Canasta, Briscola, Scopa |

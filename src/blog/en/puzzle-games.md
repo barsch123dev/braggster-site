@@ -15,7 +15,7 @@ secondary_keywords:
   - "puzzle games no ads"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -149,7 +149,9 @@ Put a wrong digit in and the app will not flash it red at you. Mistakes are coun
 revealed in the solve summary at the end. A puzzle that tells you immediately when you are wrong is
 not really a logic puzzle any more, it is a guessing game with a validator.
 
-Assists are pencil notes and hints only, depending on the puzzle.
+Assists are pencil notes, hints and Undo, depending on the puzzle. On the number grids, once every
+cell is filled but the puzzle is not solved, **Show wrong cells** marks the wrong ones for the price
+of one hint.
 
 ## Why unique solutions matter
 

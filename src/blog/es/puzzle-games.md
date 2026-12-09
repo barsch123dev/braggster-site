@@ -15,7 +15,7 @@ secondary_keywords:
   - "juegos de logica sin anuncios"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -158,7 +158,9 @@ errores.** Metes una cifra equivocada y la app no la pone en rojo. Los errores s
 silencio y se revelan en el resumen final. Un puzle que te avisa al instante cuando te equivocas ya
 no es de verdad un puzle de lógica, es un juego de adivinar con validador.
 
-Las ayudas son solo notas a lápiz y pistas, según el puzle.
+Las ayudas son notas a lápiz, pistas y Deshacer, según el puzle. En las cuadrículas de números,
+cuando todas las casillas están llenas pero el puzle no está resuelto,
+**Mostrar casillas incorrectas** marca las erróneas a cambio de una pista.
 
 ## Por qué importan las soluciones únicas
 

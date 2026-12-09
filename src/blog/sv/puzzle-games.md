@@ -15,7 +15,7 @@ secondary_keywords:
   - "pusselspel utan reklam"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -148,7 +148,9 @@ Skriver du in en felaktig siffra blinkar appen inte rött åt dig. Felen räknas
 sammanfattningen när du är klar. Ett pussel som säger till direkt när du har fel är egentligen inte ett
 logikpussel längre, det är ett gissningsspel med en kontrollant.
 
-Hjälpmedlen är bara pennanteckningar och tips, beroende på pusslet.
+Hjälpmedlen är pennanteckningar, tips och Ångra, beroende på pusslet. På sifferrutnäten markerar
+**Visa fel rutor** de felaktiga rutorna för priset av ett tips, när alla rutor är ifyllda men pusslet
+inte är löst.
 
 ## Därför spelar unika lösningar roll
 

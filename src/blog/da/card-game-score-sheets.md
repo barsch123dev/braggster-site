@@ -1,11 +1,11 @@
 ---
-title: "Pointblok til kortspil: sådan holder du point i 34 kortspil"
+title: "Pointblok til kortspil: sådan holder du point i 37 kortspil"
 slug: card-game-score-sheets
 locale: da
 type: pillar
 category: card
-meta_title: "Pointblok til kortspil: hold point i 34 spil"
-meta_description: "Pointregler og digitale pointblokke til 34 kortspil, fra Klaverjassen og Bridge til Hjerterfri, Canasta og Spades. Regnende pointblokke, ingen konto."
+meta_title: "Pointblok til kortspil: hold point i 37 spil"
+meta_description: "Pointregler og digitale pointblokke til 37 kortspil, fra Klaverjassen og Bridge til Hjerterfri, Canasta og Spades. Regnende pointblokke, ingen konto."
 primary_keyword: "pointblok kortspil"
 secondary_keywords:
   - "pointtælling kortspil"
@@ -15,7 +15,7 @@ secondary_keywords:
   - "digital pointblok kort"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -33,7 +33,7 @@ internal_links:
 trademark_note: "Uno, Uno Flip and Beverbende are the trademarks of their respective publishers. Braggster is not affiliated with or endorsed by them and each name is used referentially only."
 ---
 
-# Pointblok til kortspil: sådan holder du point i 34 kortspil
+# Pointblok til kortspil: sådan holder du point i 37 kortspil
 
 Næsten alle kortspil, der er værd at spille to gange, kræver et pointblok, og næsten alle hjem holder
 point på samme måde: en afrevet side, en kuglepen, der er forsvundet, og en diskussion om, hvem der
@@ -41,7 +41,7 @@ skrev de 40 i den forkerte kolonne. Braggster erstatter den side med et regnende
 det spil, du spiller, så totalen er rigtig af konstruktion og ikke af hovedregning.
 
 Denne guide gennemgår, hvordan pointgivningen egentlig fungerer på tværs af de store kortspilsfamilier,
-og hvilke af de 34 kortspil i Braggster der hører til hver.
+og hvilke af de 37 kortspil i Braggster der hører til hver.
 
 ## Hvad et pointblok til kortspil skal kunne
 
@@ -58,7 +58,7 @@ vide:
 - **Hvornår spillet slutter.** Kapløb til 500, kapløb til 11, seksten runder eller først til at løbe tør
   for kort.
 
-Braggsters pointblokke har alle fire indbygget pr. spil, og derfor er der 34 af dem og ikke ét
+Braggsters pointblokke har alle fire indbygget pr. spil, og derfor er der 37 af dem og ikke ét
 regneark.
 
 ## Stikspil
@@ -68,7 +68,7 @@ de fangede kort eller de vundne stik.
 
 **Pointfangst.** Spillet har et fast antal kortpoint, der deles ud hver hånd. Klaverjassen deler 162 point
 plus roem mellem to hold. [Jass](/games/) gør det samme over 36 kort med Weis-meldinger og en
-trumfmultiplikator. Belote, Briscola, Scopa, Skat, Doppelkopf, Schnapsen, Königrufen og Cuarenta bygger
+trumfmultiplikator. Belote, Briscola, Scopa, Skat, Doppelkopf, Schnapsen, Tarot og Cuarenta bygger
 alle på dette princip med forskellige spil og forskellige mål.
 
 **Stiktælling.** Kortene har ingen værdi hver for sig: du scorer for antallet af stik. Whist scorer hvert
@@ -122,8 +122,9 @@ håndens resultat: en blackjack er 3, en sejr er 2, uafgjort er 1, et tab er 0.
 Det er med vilje. Braggster registrerer resultater, aldrig beløb. Der er intet nogen steder i appen, der
 står for penge.
 
-Blackjack kan også spilles i appen: den giver hænder mod giveren, hit og stand, og scorer resultatet
-gennem samme rundesti som en hånd, der er indtastet på tastaturet.
+Blackjack kan også spilles i appen, i varianterne Klassisk og Europæisk: den giver hænder mod giveren,
+hit og stand, og scorer resultatet gennem samme rundesti som en hånd, der er indtastet på tastaturet.
+Atlantic City og Spansk 21 scores i hånden.
 
 ## Kortspil for én
 
@@ -135,15 +136,15 @@ Dybdegående guide: [pointgivning i Kabale og Klondike-brættet](/blog/how-to-sc
 
 ## Regionale kortspil i én app
 
-En del af pointen med et kortkatalog på 34 spil er, at det spil, din familie spiller, sandsynligvis er
+En del af pointen med et kortkatalog på 37 spil er, at det spil, din familie spiller, sandsynligvis er
 med, selv om ingen uden for dit land har hørt om det. Braggster mærker hvert spil med de lande, hvor det
 er en fast del af kulturen, så kataloget kan forfiltrere til din region:
 
 | Region | Kortspil, der dækkes |
 |---|---|
 | Holland, Belgien | Klaverjassen, Olsen, Toepen, Joker-rummy, Bollen, Beverbende, Whist |
-| Tyskland, Østrig, Schweiz | Skat, Doppelkopf, Schnapsen, Königrufen, Jass |
-| Frankrig, Monaco | Belote, Bridge, Königrufen |
+| Tyskland, Østrig, Schweiz | Skat, Doppelkopf, Schnapsen, Tarot (Königrufen), Jass |
+| Frankrig, Monaco | Belote, Bridge, Tarot (Fransk tarot) |
 | Italien, San Marino | Briscola, Scopa, Canasta |
 | Spanien | Mus, Briscola, Scopa |
 | Brasilien, Argentina, Chile | Truco, Canasta, Briscola, Scopa |

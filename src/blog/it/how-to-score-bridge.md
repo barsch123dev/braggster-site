@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Punteggio a Bridge spiegato: contratti, vulnerabilità e rubber
@@ -118,12 +118,13 @@ ogni mano inserisci chi ha giocato il contratto, il livello della dichiarazione,
 briscola, l'eventuale raddoppio o ricontro, se quella parte è vulnerabile e quante prese ha fatto.
 Braggster scrive i punti del contratto sotto la linea, nella colonna della parte dichiarante, e i
 bonus sopra, oppure, se il contratto cade, la penalità sopra la linea per i difensori, e tiene un
-totale per parte. Rubber e duplicato ci sono entrambi.
+totale per parte. Chicago e duplicato ci sono entrambi.
 
-Segna ogni mano a sé, quindi attivi tu la vulnerabilità appena una parte vince la sua prima partita.
-Assegna il bonus di partita quando il contratto di una mano arriva a 100, ma non riporta avanti i
-punteggi parziali e non aggiunge il bonus di rubber né gli onori, quindi sommali tu se il vostro
-tavolo li gioca.
+Segna ogni mano a sé, come funziona il Chicago: quattro mani per ciclo, con la vulnerabilità fissata
+per ogni mano, e attivi tu la vulnerabilità per ogni mano in cui la parte dichiarante è vulnerabile.
+Assegna il bonus di partita quando il contratto di una mano arriva a 100 e un bonus di parziale di 50
+punti altrimenti, ma non riporta avanti i punteggi parziali e non aggiunge un bonus di rubber né gli
+onori, quindi sommali tu se il vostro tavolo li gioca.
 
 Il punto di un foglio digitale qui non è che il punteggio del bridge sia impossibile a mano. È che la
 sequenza delle prese in meno raddoppiate e il cambio di vulnerabilità sono esattamente il tipo di

@@ -5,19 +5,19 @@
   },
   "jass": {
     "lead": "Jass is Switzerland's national card game: two teams of two, 36 cards, and a race to 2500 with Weis melds and trump multipliers along the way.",
-    "scoring": "Each round you enter the card points, any Weis and the multiplier your table agreed for that contract, whether a suit, Obenabe or Undenufe. The sheet keeps the running totals toward 2500. Schieber is the default, and the Coiffeur variant plays each of the six contract types exactly once."
+    "scoring": "Each round you enter the card points out of the 157 in a deal, or switch on Match when one team takes all nine tricks for 257, plus the best Weis, any Stöck and the multiplier your table agreed for that contract, whether a suit, Obenabe or Undenufe. The sheet keeps the running totals toward 2500, or the target you set. Schieber is the default, and the Coiffeur variant plays each of the six contract types exactly once."
   },
   "belote": {
     "lead": "Belote is the French trick-taking game for two teams of two: bid for trump, capture the 162 points in play, and announce belote-rebelote.",
-    "scoring": "Each deal the sheet scores the contract head to head. The team that named trump keeps its points only if it takes more than the other team; otherwise the deal is dans and the defenders take all 162 plus the belote bonuses. Capot adds 90, and the Coinche variant doubles or quadruples the result. Play to the total you agree, usually 501 or 1000."
+    "scoring": "In Classic the sheet scores each deal head to head: the team that named trump keeps its points only if it takes more than the other team; otherwise the deal is dans and the defenders take all 162 plus the belote bonuses. Capot adds 90. Coinche records the contract, 80 to 160 or capot: made, the attackers score their points plus the contract; failed, the defence scores 160 plus the contract. Coinche and surcoinche double only the contract. Play to the total you agree, usually 501 or 1000."
   },
   "whist": {
     "lead": "Whist is the classic partnership trick-taking game: two teams of two, the first six tricks are the book, and every trick above it scores a point.",
-    "scoring": "Enter the tricks each side won and the sheet counts only those above the book of six, so a side taking eight tricks scores two. The first side to five points wins the game. The Wiezen variant adds bidding for a contract and names trump from the highest bid."
+    "scoring": "Enter the tricks one side won and the sheet fills in the other side's, then counts only the tricks above the book of six, so a side taking eight tricks scores two. The first side to five points wins the game, or to seven if you set that when the match starts."
   },
   "bridge": {
     "lead": "Bridge is the great partnership card game: bid a contract with your partner, make it with the dummy face up on the table, and score above and below the line.",
-    "scoring": "Enter the contract, who played it, doubling and the tricks taken, and the scorecard works out the rest: the bid value below the line, overtricks and game, slam and rubber bonuses above it, and penalty points for the defenders when a contract fails. Rubber tracks vulnerability as you play; Duplicate presets it per board."
+    "scoring": "Enter the contract, who played it, doubling, whether that side is vulnerable and the tricks taken, and the scorecard works out the rest: the bid value below the line, overtricks, the game or partscore bonus and slam bonuses above it, and penalty points for the defenders when a contract fails. Every deal is scored on its own, in Chicago's cycles of four deals or board by board in Duplicate."
   },
   "euchre": {
     "lead": "Euchre is the fast trump-calling game for two teams of two, played with five cards each and a short deck, and the first team to ten points wins.",
@@ -33,15 +33,15 @@
   },
   "cuarenta": {
     "lead": "Cuarenta is Ecuador's national card game: capture cards from the table in pairs and runs, pull off caidas and limpias, and race your side to 40.",
-    "scoring": "Each round you enter how many of the 40 cards your side captured, plus the caidas and limpias each side made. Caidas and limpias are worth 2 points each, and captured cards above 19 score one point each, up to 6. Totals add up and the first side to 40 wins."
+    "scoring": "Each round you enter how many of the 40 cards your side captured, plus the caidas and limpias each side made. Caidas and limpias are worth 2 points each. Twenty captured cards score 6, and every card above 20 adds one, rounded up to an even number; at 20 each, only the side that did not deal scores. Totals add up and the first side to 40 wins."
   },
   "mus": {
     "lead": "Mus is the Spanish bluffing game for two pairs with a 40-card deck, where each hand is bid through four phases: grande, chica, pares and juego.",
-    "scoring": "For every hand you enter which pair took grande, chica, pares and juego, and anything raised in the bidding. Grande, chica and pares pay a base of 1, juego pays 2, and a phase nobody holds is skipped. The first pair to 40 wins, or to 30 in the short game."
+    "scoring": "For every hand you enter which pair took grande, chica, pares and juego, or punto when nobody has juego, and anything raised in the bidding. Grande, chica and punto pay 1 plus the bid. In pares and juego the bid goes to whoever won the bidding, and the pair with the best hands also scores their value. An accepted órdago ends the match. The first pair to 40 wins, or to 30 in the short game."
   },
   "hearts": {
     "lead": "Hearts is the trick-taking game you win by avoiding tricks: every heart costs a point, the queen of spades costs 13, and shooting the moon turns it all around.",
-    "scoring": "Enter the penalty points each player took in a round, which add up to 26. A moonshot control flips the round when one player takes every heart and the queen of spades. The game ends when someone reaches 100 and the lowest total wins. Omnibus, Spot and Cancellation are built in, and you can play a full game in the app against three computer opponents."
+    "scoring": "Enter the penalty points each player took in a round, which add up to 26, and the sheet suggests the last player's share. A moonshot control flips the round when one player takes every heart and the queen of spades. The game ends when someone reaches 100, or the limit you set, and the lowest total wins. Omnibus, Spot and Cancellation are built in, Cancellation for 6 to 11 players, and you can play a full game in the app against three computer opponents."
   },
   "poker": {
     "lead": "Poker covers Texas Hold'em, Omaha, Seven card stud and Five card draw. Braggster scores who finished where in each sit-down, never what anyone put in.",
@@ -49,7 +49,7 @@
   },
   "blackjack": {
     "lead": "Blackjack is the race to 21 against the dealer. In braggster you play hands against a real dealer on screen, or keep score for a game with a physical deck.",
-    "scoring": "Every hand scores its result: a blackjack is 3 points, a win 2, a push 1 and a loss 0, and the highest total wins. On the in-app table the dealer deals and plays its hand and the result is scored for you. Classic, European, Atlantic City and Spanish 21 rules are all included."
+    "scoring": "Every hand scores its result: a blackjack is 3 points, a win 2, a push 1 and a loss 0, and the highest total wins. On the in-app table, in the Classic and European variants, the dealer deals and plays its hand and the result is scored for you. Atlantic City and Spanish 21 are scored by hand, for a game with a physical deck."
   },
   "solitaire": {
     "lead": "Solitaire, also called Patience, is one player against the deal. Play Klondike right in the app, or score a deal you laid out with real cards.",
@@ -61,19 +61,19 @@
   },
   "canasta": {
     "lead": "Canasta is the two-deck melding game where sevens of a kind become canastas, jokers and twos run wild, and a game runs all the way to 5000 points.",
-    "scoring": "The scorecard is a tally grid for each hand: melded card values, 500 for a natural canasta, 300 for a mixed one, 100 for going out, minus whatever is left in your hand. It also tracks the rising minimum for a first meld as your score climbs. The Buraco variant shares the engine with its own canasta rules."
+    "scoring": "The scorecard is a tally grid for each hand: melded card values, 500 for a natural canasta, 300 for a mixed one, 100 for going out, minus whatever is left in your hand. Classic also counts red threes and going out concealed, and tracks the rising minimum for a first meld as your score climbs. The Buraco variant shares the engine with its own canasta rules."
   },
   "jokeren": {
     "lead": "Jokeren is the Dutch rummy game with two decks and jokers: lay down runs and groups, go out first, and keep your penalty points low.",
-    "scoring": "When someone goes out, every other player enters the penalty value of the cards left in their hand and the winner enters 0. Your table sets what a joker is worth. After a few deals the lowest total wins, and the standings rank it that way."
+    "scoring": "When someone goes out, tap them as the winner and every other player enters the penalty value of the cards left in their hand. Your table sets what a joker is worth. After a few deals the lowest total wins, and the standings rank it that way."
   },
   "pesten": {
     "lead": "Pesten is the Dutch shedding game in the Crazy Eights family, full of cards that make the next player draw, skip a turn or change the suit.",
-    "scoring": "When one player runs out of cards, everyone else enters the penalty points still in their hand and the winner enters 0. Totals add up hand after hand and the lowest total wins. The rules screen lists the special cards most tables use, because house rules vary by region."
+    "scoring": "When one player runs out of cards, tap them as the winner and everyone else enters the penalty points still in their hand. Totals add up hand after hand and the lowest total wins, and you can set a limit of 100 at the start. The Wins only variant skips the penalties and counts hands won. The rules screen lists the special cards most tables use, because house rules vary by region."
   },
   "toepen": {
     "lead": "Toepen is the Dutch knockout card game of four cards and a lot of nerve: knock to raise what a hand is worth, and the last player left in wins.",
-    "scoring": "Whoever loses a hand takes penalty points equal to what it was worth after every toep, and a player who folded takes the lower value from before. The sheet tracks each player toward the limit and drops them out at 15, or at 10 in the shorter variant. The last player standing wins."
+    "scoring": "Pick who won the last trick and what the hand was worth after every toep, and every other player still in takes that many penalty points; a player who folded earlier takes the lower value from before. The sheet tracks each player toward the limit and drops them out at 15, or at 10 in the shorter variant. The last player standing wins."
   },
   "bollen": {
     "lead": "Bollen is the Dutch prediction game: say how many tricks you will take, and a wrong guess earns you a bol while the card count climbs and falls.",
@@ -93,7 +93,7 @@
   },
   "briscola": {
     "lead": "Briscola is Italy's favorite trick-taking game, played with a 40-card deck: capture aces and threes, keep an eye on the trump, and reach 61 of the 120 points.",
-    "scoring": "After each hand every player enters the card points they captured, which together add up to 120: ace 11, three 10, king 4, cavalier 3 and jack 2. Totals add up over as many hands as you agree. The Cinque carte variant deals five cards and no draws."
+    "scoring": "After each hand every player enters the card points they captured, which together add up to 120: ace 11, three 10, king 4, cavalier 3 and jack 2. Play solo or in pairs, and set a target at the start or play on as long as you like. The Cinque carte variant deals five cards and no draws, and Hands won counts hands instead of points, best of three or five."
   },
   "scopa": {
     "lead": "Scopa is the Italian capturing game where you take table cards by matching their value and clear the whole table for a sweep, first to 11 points.",
@@ -105,27 +105,27 @@
   },
   "skat": {
     "lead": "Skat is Germany's three-player classic: bid to become the soloist, pick up the skat, and beat the other two players with at least 61 of the 120 points.",
-    "scoring": "The scorecard is a real Skatliste. Enter the game, the matadors, the card points and any schneider or schwarz, and it computes the game value, adding it on a win and subtracting double on a loss. Null games score their fixed value, and the Bock variant doubles the next hand."
+    "scoring": "The scorecard is a real Skatliste. Enter the game, the matadors, the card points and any schneider or schwarz, and it computes the game value, adding it on a win and subtracting double on a loss. Kontra doubles a hand and Re doubles it again. Null games score their fixed value, and the Bock variant doubles the next hand."
   },
   "doppelkopf": {
     "lead": "Doppelkopf is the German four-player game with a doubled 48-card deck, where whoever holds the queens of clubs forms the Re team, secretly.",
-    "scoring": "Enter who played Re and the card points they took from the 240 in play. The sheet scores the win against the 90, 60 and 30 thresholds and schwarz, adds the extra point for beating the queens of clubs, and books a solo player three times what each opponent wins or loses. Every hand adds up to zero across the table. Hochzeit is its own variant."
+    "scoring": "Enter who played Re, the card points they took from the 240 in play, and any announcements from Re and Kontra down to schwarz. The sheet scores the win against the 90, 60 and 30 thresholds and schwarz, adds the announcement points and the extra point for beating the queens of clubs, and books a solo player three times what each opponent wins or loses. Every hand adds up to zero across the table. Hochzeit is its own variant."
   },
   "schnapsen": {
     "lead": "Schnapsen is the Austrian two-player race to 66 card points with a 20-card deck, marriages worth 20 or 40, and the option to close the stock.",
-    "scoring": "Each hand you record who won it and how many game points it earned, from 1 to 3 depending on how far behind the loser was, or 2 when the closer fails. The first player to seven game points wins the match. The Bela variant adds its extra point, and the rules show the cards."
+    "scoring": "Each hand you record who won it and how many game points it earned, from 1 to 3 depending on how far behind the loser was. A player who closes the stock and fails gives the other 2, or 3 if the other had no trick yet at the close. The first player to seven game points wins the match, and the rules show the cards."
   },
   "tarot": {
-    "lead": "Königrufen is the Austrian tarock game for four players: the declarer calls a king, and whoever holds it becomes their secret partner.",
-    "scoring": "Enter the contract, the declarer and partner, and the card points the declaring side captured. The scorecard measures the margin over 36, adds a flat point, doubles it for a solo, and books it for the declaring side and against the defenders. A simplified variant plays every hand as a solo."
+    "lead": "Tarot is played in France and Austria: French Tarot for three to five players by default, or Königrufen for four, where the declarer calls a king.",
+    "scoring": "French Tarot is the default: enter the contract, the taker, the bouts and the attack's card points, plus any petit au bout, poignée or chelem, and the sheet scores every player, with the called king's partner at five. Königrufen scores each contract at its flat value, with Kontra, bonuses such as the Trull and Pagat ultimo, and Trischaken when everyone passes. A simple variant keeps only Rufer, Solo, Dreier and Trischaken."
   },
   "twentyfive": {
     "lead": "Twenty-Five is the Irish trick-taking game where the five of trumps outranks everything, every trick is worth 5, and the first to 25 wins.",
-    "scoring": "After each hand you enter how many tricks every player took and who played the highest trump. Each trick scores 5 and the highest trump earns 5 more. The sheet runs to 25, or to 45 for partnerships in Forty-Five, or to 110 in the longer variant."
+    "scoring": "After each hand you tap how many tricks every player took and who played the highest trump. Each trick scores 5 and the highest trump earns 5 more. The sheet runs to 25, or to 45 in Forty-Five, solo or in partnerships, or to 110 in the longer variant, which also records the bidder and the bid: a bidder who falls short loses the bid."
   },
   "allfours": {
     "lead": "All Fours is the old trick-taking game still loved in the Caribbean, where each hand offers four points: High, Low, Jack and Game, first to 14.",
-    "scoring": "Enter each player's points for the hand: High for the highest trump dealt, Low for the lowest, Jack for winning the jack of trumps, and Game for the most card points in tricks. The first to 14 wins, or to 7 in Seven Up. A Caribbean variant adds the joker."
+    "scoring": "Tap who took High, Low, Jack and Game for the hand, and add any extras: the kick for the turned-up trump, a given beg, and 3 for hanging the jack in the Caribbean game. The first to 14 wins, or to 7 in Seven Up, unless you set another target at the start. A Caribbean variant adds the joker."
   },
   "burro": {
     "lead": "Burro is the Latin American speed game of passing cards around until someone has four of a kind, and the slowest to notice earns a letter of BURRO.",
@@ -173,7 +173,7 @@
   },
   "killersudoku": {
     "lead": "Killer Sudoku adds cages to the 9x9 grid: the digits in each cage add up to its printed sum and never repeat, on top of the usual Sudoku rules.",
-    "scoring": "Each puzzle is generated fresh and verified unique under the Sudoku and cage rules together, across five difficulty tiers. A cage's sum turns to pen once its digits are right. Your score is solve time plus penalties for mistakes and hints, lowest wins."
+    "scoring": "Each puzzle is generated fresh and verified unique under the Sudoku and cage rules together, across five difficulty tiers. A cage's sum turns to pen once the cage is full, adds up to its sum and repeats no digit. Your score is solve time plus penalties for mistakes and hints, lowest wins."
   },
   "kakuro": {
     "lead": "Kakuro is the cross sum puzzle: fill each run of white cells with distinct digits from 1 to 9 that add up to the clue at its head.",
@@ -197,7 +197,7 @@
   },
   "nonogram": {
     "lead": "Nonogram is picture logic: the numbers beside each row and above each column give the runs of filled cells, and the solved grid reveals a picture.",
-    "scoring": "Grids run from 5x5 to 15x15, drawn from a bank of hand-made pictures that are each verified to have a single solution. Tap to fill a cell and hold to cross one out. Solve time plus penalties for mistakes and hints makes your score, lower is better."
+    "scoring": "Grids run from 5x5 to 15x15, drawn from a bank of hand-made pictures that are each verified to have a single solution. Pick Fill or Cross, then tap a cell or drag along a row or column; hold a cell for the other mark, and Undo takes back a stroke. Solve time plus penalties for mistakes and hints makes your score, lower is better."
   },
   "minesweeper": {
     "lead": "Minesweeper without the guessing: every field is proven solvable by pure logic before you see it, from 9x9 with 10 mines up to 16x30 with 99.",
@@ -249,7 +249,7 @@
   },
   "rummikub": {
     "lead": "Rummikub is the tile rummy game: lay runs and groups, open with 30 points, and be the first to empty your rack.",
-    "scoring": "When a round ends, each other player enters the value of the tiles left on their rack, with a joker counting 30. The winner scores the lot and everyone else goes minus their own total. After a few rounds the highest total wins."
+    "scoring": "When a round ends, each other player enters the value of the tiles left on their rack, with a joker counting 30. The winner scores the lot and everyone else goes minus their own total. A switch marks a blocked round, where the lowest rack wins. After a few rounds the highest total wins."
   },
   "cluedo": {
     "lead": "Cluedo is the classic murder mystery board game. Braggster gives you a private detective notepad on your own phone, so no one peeks at your sheet.",
@@ -257,7 +257,7 @@
   },
   "darts": {
     "lead": "Darts from 501 or 301: count down with three darts a turn, land on exactly zero to win, and go bust if you overshoot.",
-    "scoring": "Enter each throw on an on-screen dartboard, or type the turn total, and the sheet subtracts it from your remaining score. A turn that would take you below zero is a bust and does not count. The first player to land on exactly zero wins the leg."
+    "scoring": "Enter each throw on an on-screen dartboard, or type the turn total, and the sheet subtracts it from your remaining score. A turn that would take you below zero is a bust and does not count. The first player to land on exactly zero wins the leg, and in 501 double out the last dart must be a double or the bull."
   },
   "bowling": {
     "lead": "Ten-pin bowling scored like the paper sheet at the lanes: ten frames, strikes carry the next two balls, spares carry the next one.",

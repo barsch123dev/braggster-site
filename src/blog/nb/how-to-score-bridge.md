@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Bridge-poeng forklart: Kontrakter, sone og robbert
@@ -111,12 +111,13 @@ Poengarket følger papirblokken: én kolonne per par, med en strek over midten. 
 legger du inn hvem som spilte kontrakten, budnivået, trumffargen, eventuell dobling eller
 redobling, om paret er i sone og hvor mange stikk de tok. Braggster skriver kontraktpoengene under
 streken i kolonnen til spillerparet og bonusene over den, eller straffen over streken for forsvarerne
-hvis kontrakten går ned, og fører en sum for hvert par. Både Robbert og Duplicate finnes.
+hvis kontrakten går ned, og fører en sum for hvert par. Både Chicago og Duplicate finnes.
 
-Hver utdeling poengberegnes for seg, så du slår på sone selv når et par har vunnet sin første
-utgang. Utgangsbonusen legges til når en utdelings kontrakt når 100, men delscorer føres ikke videre,
-og verken robbertbonus eller honnører legges til, så legg dem til selv hvis bordet deres spiller
-med dem.
+Hver utdeling poengberegnes for seg, slik Chicago fungerer: fire utdelinger i en omgang, med sonen
+fastlagt for hver utdeling, og du slår på sone for hver utdeling der spillerparet er i sone.
+Utgangsbonusen legges til når en utdelings kontrakt når 100, og ellers en delkontraktbonus på 50 poeng,
+men delscorer føres ikke videre, og verken robbertbonus eller honnører legges til, så legg dem til
+selv hvis bordet deres spiller med dem.
 
 Poenget med et digitalt ark her er ikke at bridgepoeng er umulig å regne for hånd. Det er at
 sekvensen for doblede understikk og sonebryteren er akkurat den typen regler som anvendes etter

@@ -16,7 +16,7 @@ secondary_keywords:
   - "summasudoku miten pelataan"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -122,9 +122,10 @@ Killer-lauta käyttää uudelleen sudokun ruudukon rakennetta ja lisää häkkik
 katkoviivahäkkireunat ja kulmassa summa. Viisi sävyä riittää siihen, että vierekkäiset häkit
 eroavat aina toisistaan, ilman että ruudukosta tulee värikarttaa.
 
-Apuvälineet ovat kynämuistiinpanot ja vihjeet. Braggsterin pulmissa ei ole missään jatkuvaa
+Apuvälineet ovat kynämuistiinpanot, vihjeet ja Kumoa. Braggsterin pulmissa ei ole missään jatkuvaa
 palautetta väärästä merkinnästä, joten virheet lasketaan äänettömästi ja paljastetaan
-ratkaisuyhteenvedossa. Pisteytys on ratkaisuaika plus rangaistus jokaisesta virheestä ja vihjeestä,
+ratkaisuyhteenvedossa. Kun jokainen ruutu on täytetty mutta pulmaa ei ole ratkaistu, Näytä väärät
+ruudut merkitsee väärät numerot yhden vihjeen hinnalla. Pisteytys on ratkaisuaika plus rangaistus jokaisesta virheestä ja vihjeestä,
 pienin tulos voittaa.
 
 ## Usein kysytyt kysymykset

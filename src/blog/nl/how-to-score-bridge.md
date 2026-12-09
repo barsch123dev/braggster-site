@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Bridge Scoren Uitgelegd: Contracten, Kwetsbaarheid en Robbers
@@ -118,12 +118,13 @@ Voor elke ronde vul je in wie het contract speelde, het biedniveau, de troefkleu
 dubbel of redubbel, of die partij kwetsbaar is en hoeveel slagen ze won. Braggster zet de
 contractpunten onder de streep in de kolom van de spelende partij en de bonussen erboven, of, als
 het contract mislukt, de straf boven de streep voor de verdedigers, en houdt een totaal per partij
-bij. Robber en Duplicate zijn allebei beschikbaar.
+bij. Chicago en Duplicate zijn allebei beschikbaar.
 
-Het scoort elke ronde apart, dus je zet kwetsbaar zelf aan zodra een partij haar eerste spel heeft
-gewonnen. De spelbonus komt als het contract van een ronde 100 of meer waard is, maar deelscores
-worden niet doorgeschoven en de robberbonus en honneurs worden niet bijgeteld, dus tel die er zelf
-bij op als jullie tafel ze speelt.
+Het scoort elke ronde apart, en zo werkt Chicago ook: vier spellen per blok, met de kwetsbaarheid
+vast per spel, en je zet Kwetsbaar aan voor elk spel waarin de spelende partij kwetsbaar is. De
+spelbonus komt als het contract van een ronde 100 of meer waard is en anders een deelscorebonus van
+50, maar deelscores worden niet doorgeschoven en een robberbonus en honneurs worden niet bijgeteld,
+dus tel die er zelf bij op als jullie tafel ze speelt.
 
 Het punt van een digitaal formulier hier is niet dat bridge scoren met de hand onmogelijk is. Het is
 dat de reeks gedubbelde ondergaan-slagen en de kwetsbaarheidswissel precies het soort regel is dat
