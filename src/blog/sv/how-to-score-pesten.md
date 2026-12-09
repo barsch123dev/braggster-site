@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Pesten: regler och poängräkning i den holländska vändåttan
@@ -80,9 +80,10 @@ värde för straffkorten, med jokern tyngst av alla. Lägst total över serien v
 Alternativet, enklare och vanligare vid familjebord, är att räkna **vunna omgångar**: den som går ut tar
 omgången, och ni spelar till ett överenskommet antal.
 
-Braggsters poängblock för Pesten följer minuspoängräkningen: efter varje giv skriver du in minuspoängen
-som varje spelare sitter med, vinnaren skriver 0, och blocket håller de löpande summorna med lägst
-poäng i ledningen. Det finns inget separat läge för vunna omgångar. Skälet att ha ett poängblock för ett
+Braggsters poängblock för Pesten följer minuspoängräkningen: efter varje giv trycker du på vinnaren,
+skriver in minuspoängen som varje annan spelare sitter med, och blocket håller de löpande summorna med
+lägst poäng i ledningen. Du kan välja en gräns på 100 när matchen startar. För bord som räknar vunna
+omgångar noterar varianten Bara vinster bara vem som gick ut och rankar efter vunna givar. Skälet att ha ett poängblock för ett
 så enkelt spel är inte räkningen, det är historiken: en kväll med Pesten är tio eller femton omgångar,
 och frågan i slutet är vem som faktiskt vann kvällen.
 

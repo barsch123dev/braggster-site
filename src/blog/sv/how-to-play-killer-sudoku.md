@@ -16,7 +16,7 @@ secondary_keywords:
   - "summa sudoku hur man spelar"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -119,8 +119,9 @@ Killer-planen återanvänder sudokurutnätets uppbyggnad och lägger till ett bu
 streckade burkanter och en summa i hörnet. Fem nyanser räcker för att närliggande burar alltid ska
 skilja sig åt utan att rutnätet förvandlas till ett färgdiagram.
 
-Hjälpmedlen är anteckningar och tips. Ingenstans i Braggsters pussel får du direkt besked om fel
-inmatning, så misstag räknas i tysthet och visas i sammanfattningen när du är klar. Poängen är
+Hjälpmedlen är anteckningar, tips och Ångra. Ingenstans i Braggsters pussel får du direkt besked om fel
+inmatning, så misstag räknas i tysthet och visas i sammanfattningen när du är klar. När alla rutor är
+ifyllda men pusslet inte är löst markerar Visa fel rutor de felaktiga siffrorna för priset av ett tips. Poängen är
 lösningstiden plus en påföljd för varje misstag och varje tips, och lägst vinner.
 
 ## Vanliga frågor

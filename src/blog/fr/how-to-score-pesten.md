@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Règles et points du Pesten : le Crazy Eights néerlandais
@@ -84,9 +84,10 @@ gagnées** : le joueur qui termine sa main remporte la manche, et vous jouez jus
 convenu.
 
 La feuille de score du Pesten de Braggster suit le comptage de pénalité : après chaque main, tu
-entres les points de pénalité qui restent à chaque joueur, le gagnant inscrit 0, et la feuille tient
-les totaux courants avec le plus bas en tête. Il n'y a pas de mode distinct pour les manches gagnées.
-La raison d'utiliser une feuille de score pour
+touches le gagnant, tu entres les points de pénalité qui restent à chaque autre joueur, et la feuille
+tient les totaux courants avec le plus bas en tête. Tu peux fixer une limite de 100 au début de la
+partie. Pour les tables qui comptent les manches gagnées, la variante Victoires seulement note
+seulement qui est sorti et classe par mains gagnées. La raison d'utiliser une feuille de score pour
 un jeu aussi simple n'est pas le calcul, c'est la trace : une soirée de Pesten compte dix ou quinze
 manches, et la question à la fin est de savoir qui a vraiment gagné la soirée.
 

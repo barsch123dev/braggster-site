@@ -5,19 +5,19 @@
   },
   "jass": {
     "lead": "El jass es el juego de cartas nacional de Suiza: dos parejas, 36 cartas y una carrera a 2500 puntos con combinaciones Weis y multiplicadores de triunfo.",
-    "scoring": "Cada ronda anotas los puntos de las cartas, cualquier Weis y el multiplicador que haya acordado tu mesa para ese contrato, ya sea un palo, Obenabe o Undenufe. La hoja lleva el total acumulado hacia 2500. Schieber es la variante por defecto, y la variante Coiffeur juega cada uno de los seis tipos de contrato exactamente una vez."
+    "scoring": "Cada ronda anotas los puntos de cartas sobre los 157 de una mano, o activas Match cuando un equipo gana las nueve bazas por 257, además del mejor Weis, el Stöck si lo hay y el multiplicador que haya acordado tu mesa para ese contrato, ya sea un palo, Obenabe o Undenufe. La hoja lleva el total acumulado hacia 2500, o hacia el objetivo que fijes. Schieber es la variante por defecto, y la variante Coiffeur juega cada uno de los seis tipos de contrato exactamente una vez."
   },
   "belote": {
     "lead": "La belote es el juego de bazas francés para dos parejas: puja por el triunfo, captura los 162 puntos en juego y anuncia belote-rebelote.",
-    "scoring": "En cada mano la hoja puntúa el contrato cara a cara. El equipo que nombró el triunfo se queda sus puntos solo si suma más que el otro equipo; si no, la mano queda en dans y la defensa se lleva los 162 puntos más los bonus de belote. El capot suma 90, y la variante Coinche dobla o cuadruplica el resultado. Se juega hasta el total que acordéis, normalmente 501 o 1000."
+    "scoring": "En Clásico la hoja puntúa cada mano cara a cara: el equipo que nombró el triunfo se queda sus puntos solo si suma más que el otro equipo; si no, la mano queda en dans y la defensa se lleva los 162 puntos más los bonus de belote. El capot suma 90. Coinche anota el contrato, de 80 a 160 o capot: si se cumple, los atacantes suman sus puntos más el contrato; si falla, la defensa suma 160 más el contrato. La coinche y la surcoinche doblan solo el contrato. Se juega hasta el total que acordéis, normalmente 501 o 1000."
   },
   "whist": {
     "lead": "El whist es el clásico juego de bazas por parejas: dos equipos de dos, las seis primeras bazas son la base y cada baza extra vale un punto.",
-    "scoring": "Anota las bazas que ha ganado cada bando y la hoja solo cuenta las que superan la base de seis, así que un bando que gana ocho bazas anota dos. El primer bando en llegar a cinco puntos gana la partida. La variante Wiezen añade pujas para un contrato y nombra el triunfo a partir de la puja más alta."
+    "scoring": "Anota las bazas que ganó un bando y la hoja completa las del otro, y luego solo cuenta las que superan la base de seis, así que un bando que gana ocho bazas anota dos. El primer bando en llegar a cinco puntos gana la partida, o a siete si lo fijas al empezar."
   },
   "bridge": {
     "lead": "El bridge es el gran juego de cartas por parejas: puja un contrato con tu compañero, cúmplelo con el muerto boca arriba y puntúa sobre y bajo la línea.",
-    "scoring": "Anota el contrato, quién lo jugó, los dobles y las bazas conseguidas, y la hoja calcula el resto: el valor de la puja bajo la línea, las bazas extra y la partida, los bonus de slam y de rubber sobre ella, y los puntos de penalización para la defensa cuando el contrato falla. La modalidad Rubber sigue la vulnerabilidad conforme juegas; en Duplicate viene fijada por tablero."
+    "scoring": "Anota el contrato, quién lo jugó, los dobles, si ese bando es vulnerable y las bazas conseguidas, y la hoja calcula el resto: el valor de la puja bajo la línea, las bazas extra, la bonificación de partida o de parcial y los bonus de slam sobre ella, y los puntos de penalización para la defensa cuando el contrato falla. Cada reparto se puntúa por separado, en los ciclos de cuatro repartos del Chicago o tablero a tablero en Duplicado."
   },
   "euchre": {
     "lead": "El euchre es el rápido juego de nombrar triunfo para dos parejas, con cinco cartas cada uno y una baraja corta; el primer equipo en llegar a diez gana.",
@@ -33,15 +33,15 @@
   },
   "cuarenta": {
     "lead": "El cuarenta es el juego de cartas nacional de Ecuador: captura cartas de la mesa en parejas y escaleras, logra caídas y limpias y llega a 40.",
-    "scoring": "En cada ronda anotas cuántas de las 40 cartas capturó tu bando, además de las caídas y limpias que hizo cada uno. Cada caída y cada limpia vale 2 puntos, y las cartas capturadas por encima de 19 valen un punto cada una, hasta 6. Los totales se suman y el primer bando en llegar a 40 gana."
+    "scoring": "En cada ronda anotas cuántas de las 40 cartas capturó tu bando, además de las caídas y limpias que hizo cada uno. Cada caída y cada limpia vale 2 puntos. Veinte cartas capturadas valen 6, y cada carta por encima de 20 suma uno más, redondeado hacia arriba a un número par; si cada bando tiene 20, solo puntúa el bando que no repartió. Los totales se suman y el primer bando en llegar a 40 gana."
   },
   "mus": {
     "lead": "El mus es el juego de faroles español para dos parejas con baraja de 40 cartas, donde cada mano se envida en cuatro fases: grande, chica, pares y juego.",
-    "scoring": "En cada mano anotas qué pareja se llevó grande, chica, pares y juego, y lo que se haya subido en los envites. Grande, chica y pares valen 1 punto de base, juego vale 2, y una fase que nadie tiene se salta. La primera pareja en llegar a 40 gana, o a 30 en la partida corta."
+    "scoring": "En cada mano anotas qué pareja se llevó grande, chica, pares y juego, o el punto cuando nadie tiene juego, y lo que se haya subido en los envites. Grande, chica y punto valen 1 más lo envidado. En pares y juego lo envidado va a quien ganó el envite, y la pareja con las mejores jugadas cobra además lo que valen. Un órdago aceptado termina la partida. La primera pareja en llegar a 40 gana, o a 30 en la partida corta."
   },
   "hearts": {
     "lead": "En corazones ganas evitando bazas: cada corazón cuesta un punto, la reina de picas cuesta 13, y hacerte con la luna le da la vuelta a todo.",
-    "scoring": "Anota los puntos de penalización que se lleva cada jugador en una ronda, que suman 26 en total. Un control de luna invierte la ronda cuando un jugador se lleva todos los corazones y la reina de picas. La partida termina cuando alguien llega a 100 y gana el total más bajo. Omnibus, Spot y Cancellation están incluidas, y puedes jugar una partida completa en la app contra tres rivales controlados por la máquina."
+    "scoring": "Anota los puntos de penalización que se lleva cada jugador en una ronda, que suman 26 en total, y la hoja sugiere la parte del último jugador. Un control de luna invierte la ronda cuando un jugador se lleva todos los corazones y la reina de picas. La partida termina cuando alguien llega a 100, o al límite que fijes, y gana el total más bajo. Omnibus, Spot y Cancellation están incluidas, Cancellation para 6 a 11 jugadores, y puedes jugar una partida completa en la app contra tres rivales controlados por la máquina."
   },
   "poker": {
     "lead": "El póker incluye Texas Hold'em, Omaha, Seven card stud y Five card draw. Braggster anota la posición de cada uno en la sesión, nunca lo que se pone en juego.",
@@ -49,7 +49,7 @@
   },
   "blackjack": {
     "lead": "El veintiuno, o blackjack, es la carrera al 21 contra la banca. En braggster juegas manos contra una banca en pantalla, o anotas una partida con baraja física.",
-    "scoring": "Cada mano anota su resultado: un blackjack vale 3 puntos, una victoria 2, un empate 1 y una derrota 0, y gana el total más alto. En la mesa dentro de la app la banca reparte y juega su mano y el resultado se anota solo. Las reglas Classic, European, Atlantic City y Spanish 21 están todas incluidas."
+    "scoring": "Cada mano anota su resultado: un blackjack vale 3 puntos, una victoria 2, un empate 1 y una derrota 0, y gana el total más alto. En la mesa dentro de la app, en las variantes Clásico y Europeo, la banca reparte y juega su mano y el resultado se anota solo. Atlantic City y Spanish 21 se anotan a mano, para una partida con baraja física."
   },
   "solitaire": {
     "lead": "El solitario, también llamado Patience, es un jugador contra el reparto. Juega al Klondike en la app o anota una partida montada con cartas reales.",
@@ -61,19 +61,19 @@
   },
   "canasta": {
     "lead": "El canasta es el juego de combinar con dos barajas: siete cartas iguales forman una canasta, comodines y doses son libres, y se llega a 5000 puntos.",
-    "scoring": "La hoja es una tabla de recuento para cada mano: el valor de los grupos bajados, 500 por una canasta limpia, 300 por una mixta, 100 por cerrar la mano, menos lo que te quede en la mano. También controla el mínimo creciente para el primer grupo a medida que sube tu puntuación. La variante Buraco comparte el motor con sus propias reglas de canasta."
+    "scoring": "La hoja es una tabla de recuento para cada mano: el valor de los grupos bajados, 500 por una canasta limpia, 300 por una mixta, 100 por cerrar la mano, menos lo que te quede en la mano. La clásica cuenta además los treses rojos y el cierre de mano oculto, y controla el mínimo creciente para el primer grupo a medida que sube tu puntuación. La variante Buraco comparte el motor con sus propias reglas de canasta."
   },
   "jokeren": {
     "lead": "El jokeren es el rummy neerlandés con dos barajas y comodines: baja escaleras y grupos, cierra primero y mantén bajos tus puntos de penalización.",
-    "scoring": "Cuando alguien cierra, el resto de jugadores anota el valor de penalización de las cartas que le quedan en la mano, y quien gana anota 0. Vuestra mesa decide cuánto vale un comodín. Tras unas cuantas manos gana el total más bajo, y así clasifica la tabla."
+    "scoring": "Cuando alguien cierra, márcalo como ganador y el resto de jugadores anota el valor de penalización de las cartas que le quedan en la mano. Vuestra mesa decide cuánto vale un comodín. Tras unas cuantas manos gana el total más bajo, y así clasifica la tabla."
   },
   "pesten": {
     "lead": "El pesten es el juego neerlandés de deshacerse de cartas, de la familia del Crazy Eights, lleno de cartas que hacen robar, saltar turno o cambiar de palo.",
-    "scoring": "Cuando un jugador se queda sin cartas, el resto anota los puntos de penalización que aún tiene en la mano, y quien gana anota 0. Los totales se suman mano a mano y gana el más bajo. La pantalla de reglas lista las cartas especiales que usa la mayoría de mesas, porque las reglas de la casa varían según la región."
+    "scoring": "Cuando un jugador se queda sin cartas, márcalo como ganador y el resto anota los puntos de penalización que aún tiene en la mano. Los totales se suman mano a mano y gana el más bajo, y puedes fijar un límite de 100 al empezar. La variante Solo victorias deja de lado las penalizaciones y cuenta las manos ganadas. La pantalla de reglas lista las cartas especiales que usa la mayoría de mesas, porque las reglas de la casa varían según la región."
   },
   "toepen": {
     "lead": "El toepen es el juego de cartas neerlandés de eliminación con cuatro cartas y mucho aplomo: toca para subir el valor de la mano, y gana quien resiste.",
-    "scoring": "Quien pierde una mano se lleva puntos de penalización iguales a lo que valía tras cada toep, y quien se retira se lleva el valor anterior, más bajo. La hoja controla a cada jugador hacia el límite y lo elimina al llegar a 15, o a 10 en la variante corta. Gana el último jugador en pie."
+    "scoring": "Elige quién ganó la última baza y cuánto valía la mano tras cada toep, y cada uno de los demás jugadores que sigue en juego se lleva esos puntos de penalización; quien se retiró antes se lleva el valor anterior, más bajo. La hoja controla a cada jugador hacia el límite y lo elimina al llegar a 15, o a 10 en la variante corta. Gana el último jugador en pie."
   },
   "bollen": {
     "lead": "El bollen es el juego neerlandés de predicción: di cuántas bazas vas a ganar, y una predicción fallida te da un bol mientras el número de cartas sube y baja.",
@@ -93,7 +93,7 @@
   },
   "briscola": {
     "lead": "La briscola es el juego de bazas favorito de Italia, con baraja de 40 cartas: captura ases y treses, vigila el triunfo y llega a 61 de los 120 puntos.",
-    "scoring": "Al terminar cada mano, cada jugador anota los puntos de cartas que ha capturado, que suman 120 en total: as 11, tres 10, rey 4, caballo 3 y sota 2. Los totales se suman a lo largo de las manos que acordéis. La variante Cinque carte reparte cinco cartas y no hay robo."
+    "scoring": "Al terminar cada mano, cada jugador anota los puntos de cartas que ha capturado, que suman 120 en total: as 11, tres 10, rey 4, caballo 3 y sota 2. Jugad individual o por parejas, y fijad un objetivo al empezar o seguid tanto como queráis. La variante Cinque carte reparte cinco cartas y no hay robo, y Manos ganadas cuenta manos en lugar de puntos, al mejor de tres o de cinco."
   },
   "scopa": {
     "lead": "El scopa es el juego italiano de capturas: llévate cartas de la mesa igualando su valor y limpia toda la mesa para una escoba; el primero en llegar a 11 gana.",
@@ -105,27 +105,27 @@
   },
   "skat": {
     "lead": "El skat es el clásico alemán a tres jugadores: puja para ser el solista, recoge el skat y supera a los otros dos con al menos 61 de los 120 puntos.",
-    "scoring": "La hoja es una auténtica Skatliste. Anota el juego, los matadores, los puntos de cartas y cualquier schneider o schwarz, y calcula el valor del juego, sumándolo si ganas y restándolo doble si pierdes. Los juegos Null anotan su valor fijo, y la variante Bock dobla la siguiente mano."
+    "scoring": "La hoja es una auténtica Skatliste. Anota el juego, los matadores, los puntos de cartas y cualquier schneider o schwarz, y calcula el valor del juego, sumándolo si ganas y restándolo doble si pierdes. Kontra dobla una mano y Re la dobla otra vez. Los juegos Null anotan su valor fijo, y la variante Bock dobla la siguiente mano."
   },
   "doppelkopf": {
     "lead": "El doppelkopf es el juego alemán a cuatro con una baraja doble de 48 cartas, donde quien tiene las reinas de tréboles forma el equipo Re, en secreto.",
-    "scoring": "Anota quién jugó de Re y los puntos de cartas que se llevó de los 240 en juego. La hoja puntúa la victoria frente a los umbrales de 90, 60 y 30 y el schwarz, suma el punto extra por vencer a las reinas de tréboles, y anota al jugador en solitario el triple de lo que gana o pierde cada rival. Cada mano suma cero en toda la mesa. Hochzeit es su propia variante."
+    "scoring": "Anota quién jugó de Re, los puntos de cartas que se llevó de los 240 en juego y los anuncios, desde Re y Kontra hasta schwarz. La hoja puntúa la victoria frente a los umbrales de 90, 60 y 30 y el schwarz, suma los puntos de los anuncios y el punto extra por vencer a las reinas de tréboles, y anota al jugador en solitario el triple de lo que gana o pierde cada rival. Cada mano suma cero en toda la mesa. Hochzeit es su propia variante."
   },
   "schnapsen": {
     "lead": "El schnapsen es la carrera austriaca a dos a 66 puntos de cartas, baraja de 20 cartas, matrimonios que valen 20 o 40, y la opción de cerrar el mazo.",
-    "scoring": "En cada mano anotas quién la ganó y cuántos puntos de partida obtuvo, de 1 a 3 según lo lejos que se quedara quien perdió, o 2 cuando falla quien cierra. El primer jugador en llegar a siete puntos de partida gana. La variante Bela añade su punto extra, y las reglas muestran las cartas."
+    "scoring": "En cada mano anotas quién la ganó y cuántos puntos de partida obtuvo, de 1 a 3 según lo lejos que se quedara quien perdió. Quien cierra el talón y falla le da 2 al rival, o 3 si el rival aún no tenía ninguna baza al cerrar. El primer jugador en llegar a siete puntos de partida gana, y las reglas muestran las cartas."
   },
   "tarot": {
-    "lead": "El Königrufen es el tarock austriaco para cuatro jugadores: quien declara llama a un rey, y quien lo tiene se convierte en su compañero secreto.",
-    "scoring": "Anota el contrato, quién declara y su compañero, y los puntos de cartas que capturó el bando declarante. La hoja mide el margen sobre 36, suma un punto fijo, lo dobla en solitario, y lo anota a favor del bando declarante y en contra de la defensa. Una variante simplificada juega cada mano en solitario."
+    "lead": "El Tarot se juega en Francia y Austria: Tarot francés para tres a cinco jugadores por defecto, o Königrufen para cuatro, donde quien declara llama a un rey.",
+    "scoring": "El Tarot francés es la variante por defecto: anota el contrato, quién toma, los bouts y los puntos de cartas del ataque, más un petit au bout, una poignée o un chelem si los hubo, y la hoja puntúa a cada jugador, con el compañero del rey llamado cuando sois cinco. El Königrufen puntúa cada contrato por su valor fijo, con Kontra, primas como el Trull y el Pagat ultimo, y Trischaken cuando todos pasan. Una variante sencilla deja solo Rufer, Solo, Dreier y Trischaken."
   },
   "twentyfive": {
     "lead": "El Twenty-Five es el juego irlandés de bazas donde el cinco de triunfo supera a todo, cada baza vale 5 y el primero en llegar a 25 gana.",
-    "scoring": "Al terminar cada mano anotas cuántas bazas ganó cada jugador y quién jugó el triunfo más alto. Cada baza vale 5 y el triunfo más alto suma 5 más. La hoja llega hasta 25, o hasta 45 por parejas en el Forty-Five, o hasta 110 en la variante larga."
+    "scoring": "Al terminar cada mano tocas cuántas bazas ganó cada jugador y quién jugó el triunfo más alto. Cada baza vale 5 y el triunfo más alto suma 5 más. La hoja llega hasta 25, o hasta 45 en el Forty-Five, individual o por parejas, o hasta 110 en la variante larga, que además anota quién declara y la declaración: quien se queda corto pierde lo declarado."
   },
   "allfours": {
     "lead": "El All Fours es el viejo juego de bazas que aún se disfruta en el Caribe: cada mano ofrece High, Low, Jack y Game; el primero en llegar a 14 gana.",
-    "scoring": "Anota los puntos de cada jugador en la mano: High por el triunfo más alto repartido, Low por el más bajo, Jack por ganar la sota de triunfo, y Game por más puntos de cartas en bazas. El primero en llegar a 14 gana, o a 7 en el Seven Up. Una variante caribeña añade el comodín."
+    "scoring": "Toca quién se llevó High, Low, Jack y Game en la mano, y suma los extras: el kick por el triunfo que se vuelve, un pedido concedido y 3 por colgar la jota en el juego caribeño. El primero en llegar a 14 gana, o a 7 en el Seven Up, salvo que fijes otro objetivo al empezar. Una variante caribeña añade el comodín."
   },
   "burro": {
     "lead": "El burro es el juego latinoamericano de pasar cartas hasta que alguien tiene cuatro iguales, y el más lento gana una letra de BURRO.",
@@ -173,7 +173,7 @@
   },
   "killersudoku": {
     "lead": "El Killer Sudoku añade jaulas a la cuadrícula de 9x9: las cifras de cada jaula suman su total impreso y nunca se repiten, sobre las reglas del sudoku.",
-    "scoring": "Cada puzle se genera nuevo y se verifica único bajo las reglas del sudoku y de las jaulas juntas, en cinco niveles de dificultad. La suma de una jaula pasa a tinta en cuanto sus cifras son correctas. Tu puntuación es el tiempo de resolución más las penalizaciones por errores y pistas, y gana la más baja."
+    "scoring": "Cada puzle se genera nuevo y se verifica único bajo las reglas del sudoku y de las jaulas juntas, en cinco niveles de dificultad. La suma de una jaula pasa a tinta en cuanto la jaula está llena, suma su total y no repite ninguna cifra. Tu puntuación es el tiempo de resolución más las penalizaciones por errores y pistas, y gana la más baja."
   },
   "kakuro": {
     "lead": "El kakuro es el puzle de sumas cruzadas: rellena cada tira de celdas blancas con cifras distintas del 1 al 9 que sumen la pista de su cabecera.",
@@ -197,7 +197,7 @@
   },
   "nonogram": {
     "lead": "El nonograma es lógica de imágenes: los números junto a cada fila y columna indican las tiras de celdas rellenas, y la cuadrícula resuelta revela un dibujo.",
-    "scoring": "Las cuadrículas van de 5x5 a 15x15, tomadas de un banco de dibujos hechos a mano y verificados con una sola solución cada uno. Toca para rellenar una celda y mantén pulsado para tacharla. El tiempo de resolución más las penalizaciones por errores y pistas forma tu puntuación, cuanto más baja mejor."
+    "scoring": "Las cuadrículas van de 5x5 a 15x15, tomadas de un banco de dibujos hechos a mano y verificados con una sola solución cada uno. Elige Rellenar o Cruz, luego toca una casilla o desliza a lo largo de una fila o columna; mantén pulsada una casilla para la otra marca, y Deshacer quita un trazo. El tiempo de resolución más las penalizaciones por errores y pistas forma tu puntuación, cuanto más baja mejor."
   },
   "minesweeper": {
     "lead": "Buscaminas sin adivinar: cada campo se demuestra resoluble por pura lógica antes de que lo veas, de 9x9 con 10 minas hasta 16x30 con 99.",
@@ -249,7 +249,7 @@
   },
   "rummikub": {
     "lead": "El Rummikub es el rummy de fichas: baja escaleras y grupos, abre con 30 puntos, y sé el primero en vaciar tu atril.",
-    "scoring": "Cuando termina una ronda, cada otro jugador anota el valor de las fichas que le quedan en el atril, y un comodín cuenta 30. Quien gana anota todo eso, y el resto va en negativo su propio total. Tras unas cuantas rondas gana el total más alto."
+    "scoring": "Cuando termina una ronda, cada otro jugador anota el valor de las fichas que le quedan en el atril, y un comodín cuenta 30. Quien gana anota todo eso, y el resto va en negativo su propio total. Un interruptor marca una ronda bloqueada, en la que gana el atril más bajo. Tras unas cuantas rondas gana el total más alto."
   },
   "cluedo": {
     "lead": "Cluedo es el clásico juego de mesa de misterio y asesinato. Braggster te da un cuaderno de detective privado en tu propio teléfono, para que nadie vea tu hoja.",
@@ -257,7 +257,7 @@
   },
   "darts": {
     "lead": "Dardos desde 501 o 301: cuenta hacia atrás con tres dardos por turno, llega exactamente a cero para ganar, y te pasas si te excedes.",
-    "scoring": "Anota cada tiro en una diana en pantalla, o escribe el total del turno, y la hoja lo resta de lo que te queda. Un turno que te llevaría por debajo de cero se pasa y no cuenta. El primer jugador en llegar exactamente a cero gana el set."
+    "scoring": "Anota cada tiro en una diana en pantalla, o escribe el total del turno, y la hoja lo resta de lo que te queda. Un turno que te llevaría por debajo de cero se pasa y no cuenta. El primer jugador en llegar exactamente a cero gana el set, y en 501 doble salida el último dardo tiene que caer en un doble o en la diana."
   },
   "bowling": {
     "lead": "Bolos con puntuación como la hoja de papel de la bolera: diez frames, los strikes arrastran las dos siguientes bolas, los spares arrastran la siguiente.",

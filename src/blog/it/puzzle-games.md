@@ -15,7 +15,7 @@ secondary_keywords:
   - "giochi rompicapo senza pubblicità"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -154,7 +154,9 @@ C'è una scelta di design deliberata da segnalare. **Non c'è nessun riscontro i
 errori.** Metti una cifra sbagliata e l'app non lampeggerà in rosso. Gli errori vengono contati in
 silenzio e rivelati nel riepilogo finale. Un puzzle che ti dice subito quando sbagli non è più davvero un puzzle di logica, è un gioco di indovinelli con un validatore.
 
-Gli aiuti sono solo appunti a matita e suggerimenti, a seconda del puzzle.
+Gli aiuti sono appunti a matita, suggerimenti e Annulla, a seconda del puzzle. Sulle griglie
+numeriche, quando tutte le caselle sono piene ma il puzzle non è risolto, **Mostra caselle sbagliate**
+segna quelle sbagliate al prezzo di un suggerimento.
 
 ## Perché contano le soluzioni uniche
 

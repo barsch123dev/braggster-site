@@ -1,11 +1,11 @@
 ---
-title: "Card Game Score Sheets: How to Keep Score for 34 Card Games"
+title: "Card Game Score Sheets: How to Keep Score for 37 Card Games"
 slug: card-game-score-sheets
 locale: en
 type: pillar
 category: card
-meta_title: "Card Game Score Sheets: Keep Score for 34 Games"
-meta_description: "Scoring rules and digital score sheets for 34 card games, from Klaverjassen and Bridge to Hearts, Canasta and Spades. Calculating scorecards, no account needed."
+meta_title: "Card Game Score Sheets: Keep Score for 37 Games"
+meta_description: "Scoring rules and digital score sheets for 37 card games, from Klaverjassen and Bridge to Hearts, Canasta and Spades. Calculating scorecards, no account needed."
 primary_keyword: "card game score sheet"
 secondary_keywords:
   - "how to keep score in card games"
@@ -15,7 +15,7 @@ secondary_keywords:
   - "digital score sheet cards"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -33,14 +33,14 @@ internal_links:
 trademark_note: "Uno, Uno Flip and Beverbende are the trademarks of their respective publishers. Braggster is not affiliated with or endorsed by them and each name is used referentially only."
 ---
 
-# Card Game Score Sheets: How to Keep Score for 34 Card Games
+# Card Game Score Sheets: How to Keep Score for 37 Card Games
 
 Almost every card game worth playing twice needs a score sheet, and almost every household keeps
 score the same way: a torn-off page, a pen that has gone missing, and an argument about who wrote
 down the 40 in the wrong column. Braggster replaces that page with a calculating scorecard built for
 the specific game you are playing, so the total is right by construction rather than by arithmetic.
 
-This guide covers how scoring actually works across the main card game families, and which of the 34
+This guide covers how scoring actually works across the main card game families, and which of the 37
 card games in Braggster fit each one.
 
 ## What a card game score sheet has to do
@@ -55,7 +55,7 @@ A generic table of numbers is the wrong tool for most card games. A real score s
   Beverbende and every puzzle in the app are lowest wins, and a score sheet that gets this backwards ranks the loser first.
 - **When the game ends.** Race to 500, race to 11, sixteen rounds, or first to run out of cards.
 
-Braggster's scorecards encode all four per game, which is why there are 34 of them rather than one
+Braggster's scorecards encode all four per game, which is why there are 37 of them rather than one
 spreadsheet.
 
 ## Trick taking games
@@ -66,7 +66,7 @@ comes from the cards captured or the tricks won.
 **Point capture.** The deck carries a fixed number of card points that get divided each hand.
 Klaverjassen splits 162 points plus roem between two teams. [Jass](/games/) does the same across 36
 cards with Weis melds and a trump multiplier. Belote, Briscola, Scopa, Skat, Doppelkopf, Schnapsen,
-Königrufen and Cuarenta all work on this principle with different decks and different targets.
+Tarot and Cuarenta all work on this principle with different decks and different targets.
 
 **Trick counting.** The cards have no individual value: you score for the number of tricks.
 Whist scores every trick above the book of six. Twenty-Five gives five points a trick and races to
@@ -119,8 +119,9 @@ one. Blackjack scores the result of the hand: a blackjack is 3, a win is 2, a pu
 That design is deliberate. Braggster records results, never amounts. There is nothing anywhere in the
 app that stands in for money.
 
-Blackjack also plays for real inside the app: it deals hands against the dealer, hit and stand, and
-scores the result through the same round path as a hand entered by keyboard.
+Blackjack also plays for real inside the app, in its Classic and European variants: it deals hands
+against the dealer, hit and stand, and scores the result through the same round path as a hand entered
+by keyboard. Atlantic City and Spanish 21 are scored by hand.
 
 ## Solo card games
 
@@ -132,15 +133,15 @@ Deep dive: [Solitaire scoring and the Klondike board](/blog/how-to-score-solitai
 
 ## Regional card games in one app
 
-Part of the point of a 34 game card catalogue is that the game your family plays is probably in it
+Part of the point of a 37 game card catalogue is that the game your family plays is probably in it
 even if nobody outside your country has heard of it. Braggster tags each game with the countries
 where it is a staple, so the catalogue can pre-filter to your region:
 
 | Region | Card games covered |
 |---|---|
 | Netherlands, Belgium | Klaverjassen, Pesten, Toepen, Jokeren, Bollen, Beverbende, Whist |
-| Germany, Austria, Switzerland | Skat, Doppelkopf, Schnapsen, Königrufen, Jass |
-| France, Monaco | Belote, Bridge, Königrufen |
+| Germany, Austria, Switzerland | Skat, Doppelkopf, Schnapsen, Tarot (Königrufen), Jass |
+| France, Monaco | Belote, Bridge, Tarot (French Tarot) |
 | Italy, San Marino | Briscola, Scopa, Canasta |
 | Spain | Mus, Briscola, Scopa |
 | Brazil, Argentina, Chile | Truco, Canasta, Briscola, Scopa |

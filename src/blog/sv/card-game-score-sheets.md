@@ -1,11 +1,11 @@
 ---
-title: "Poängblock för kortspel: så räknar du poäng i 34 kortspel"
+title: "Poängblock för kortspel: så räknar du poäng i 37 kortspel"
 slug: card-game-score-sheets
 locale: sv
 type: pillar
 category: card
-meta_title: "Poängblock för kortspel: räkna poäng i 34 spel"
-meta_description: "Poängregler och digitala poängblock för 34 kortspel, från Klaverjassen och Bridge till Hearts, Canasta och Spades. Räknande poängblock, inget konto behövs."
+meta_title: "Poängblock för kortspel: räkna poäng i 37 spel"
+meta_description: "Poängregler och digitala poängblock för 37 kortspel, från Klaverjassen och Bridge till Hearts, Canasta och Spades. Räknande poängblock, inget konto behövs."
 primary_keyword: "poängblock kortspel"
 secondary_keywords:
   - "räkna poäng i kortspel"
@@ -15,7 +15,7 @@ secondary_keywords:
   - "digitalt poängblock kort"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -33,7 +33,7 @@ internal_links:
 trademark_note: "Uno, Uno Flip och Beverbende är varumärken som tillhör sina respektive utgivare. Braggster har ingen koppling till eller är godkänt av dem, och varje namn används bara för att hänvisa till spelet."
 ---
 
-# Poängblock för kortspel: så räknar du poäng i 34 kortspel
+# Poängblock för kortspel: så räknar du poäng i 37 kortspel
 
 Nästan varje kortspel som är värt att spela två gånger behöver ett poängblock, och nästan varje hushåll
 räknar poäng på samma sätt: ett avrivet papper, en penna som har försvunnit och en diskussion om vem som
@@ -41,7 +41,7 @@ skrev 40 i fel kolumn. Braggster ersätter det pappret med ett räknande poängb
 spelar, så att summan blir rätt av konstruktion och inte genom huvudräkning.
 
 Den här guiden går igenom hur poängräkningen faktiskt fungerar i de stora kortspelsfamiljerna, och vilka av de
-34 kortspelen i Braggster som hör hemma i var och en.
+37 kortspelen i Braggster som hör hemma i var och en.
 
 ## Vad ett poängblock för kortspel måste klara
 
@@ -55,7 +55,7 @@ En generell tabell med siffror är fel verktyg för de flesta kortspel. Ett rikt
   och varje pussel i appen är lägst-vinner, och ett poängblock som får det bakvänt rankar förloraren först.
 - **När spelet tar slut.** Race till 500, race till 11, sexton ronder eller första som får slut på kort.
 
-Braggsters poängblock bygger in alla fyra för varje spel, och därför finns det 34 av dem i stället för ett
+Braggsters poängblock bygger in alla fyra för varje spel, och därför finns det 37 av dem i stället för ett
 enda kalkylblad.
 
 ## Stickspel
@@ -65,7 +65,7 @@ de kort som tagits eller de stick som vunnits.
 
 **Poängtagning.** Kortleken har ett fast antal kortpoäng som delas upp varje hand. Klaverjassen delar 162
 poäng plus roem mellan två lag. [Jass](/games/) gör detsamma över 36 kort med Weis-kombinationer och en
-trumfmultiplikator. Belote, Briscola, Scopa, Skat, Doppelkopf, Schnapsen, Königrufen och Cuarenta bygger alla
+trumfmultiplikator. Belote, Briscola, Scopa, Skat, Doppelkopf, Schnapsen, Tarot och Cuarenta bygger alla
 på samma princip, med olika kortlekar och olika mål.
 
 **Stickräkning.** Korten har inget eget värde: du får poäng för antalet stick. Whist räknar varje stick över
@@ -118,8 +118,9 @@ Blackjack räknar resultatet av handen: en blackjack är 3, en vinst är 2, oavg
 Den designen är medveten. Braggster registrerar resultat, aldrig belopp. Det finns ingenting i appen som
 står för pengar.
 
-Blackjack går också att spela på riktigt i appen: den delar ut händer mot givaren, med hit och stand, och
-räknar resultatet genom samma rondväg som en hand som matats in för hand.
+Blackjack går också att spela på riktigt i appen, i varianterna Klassisk och Europeisk: den delar ut
+händer mot givaren, med hit och stand, och räknar resultatet genom samma rondväg som en hand som matats
+in för hand. Atlantic City och Spanish 21 räknas för hand.
 
 ## Patiens
 
@@ -131,15 +132,15 @@ Fördjupning: [Patiens-poäng och Klondike-brädet](/blog/how-to-score-solitaire
 
 ## Regionala kortspel i en app
 
-En del av poängen med en katalog på 34 kortspel är att spelet din familj spelar troligen finns med, även om
+En del av poängen med en katalog på 37 kortspel är att spelet din familj spelar troligen finns med, även om
 ingen utanför ditt land har hört talas om det. Braggster märker varje spel med de länder där det är ett
 stapelspel, så att katalogen kan förfiltreras till din region:
 
 | Region | Kortspel som ingår |
 |---|---|
 | Nederländerna, Belgien | Klaverjassen, Pesten, Toepen, Jokeren, Bollen, Beverbende, Whist |
-| Tyskland, Österrike, Schweiz | Skat, Doppelkopf, Schnapsen, Königrufen, Jass |
-| Frankrike, Monaco | Belote, Bridge, Königrufen |
+| Tyskland, Österrike, Schweiz | Skat, Doppelkopf, Schnapsen, Tarot (Königrufen), Jass |
+| Frankrike, Monaco | Belote, Bridge, Tarot (Fransk tarot) |
 | Italien, San Marino | Briscola, Scopa, Canasta |
 | Spanien | Mus, Briscola, Scopa |
 | Brasilien, Argentina, Chile | Truco, Canasta, Briscola, Scopa |

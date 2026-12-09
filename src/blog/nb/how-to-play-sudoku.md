@@ -15,7 +15,7 @@ secondary_keywords:
   - "bli bedre i sudoku"
   - "sudoku blyantnotater"
 search_intent: informational
-updated: 2026-10-21
+updated: 2026-12-09
 priority: 1
 schema:
   - Article
@@ -110,7 +110,9 @@ være sikker.
 Feil telles i det stille og vises i oppsummeringen etter løsningen, så du får vite hvor ren
 løsningen var uten å bli passet på underveis.
 
-Hjelpemidler som finnes: **blyantnotater og hint.** Ingenting annet.
+Hjelpemidler som finnes: **blyantnotater, hint og Angre.** Når alle rutene er fylt ut, men oppgaven
+ikke er løst, sier appen fra, og **Vis feil ruter** markerer de feil sifrene for prisen av ett hint.
+Ingenting annet.
 
 ## Slik beregnes poengsummen
 
@@ -132,7 +134,7 @@ Ikke mens du spiller. Feil telles i det stille og vises i oppsummeringen. Det er
 puslespillene i appen.
 
 **Kan jeg bruke blyantnotater?**
-Ja. Blyantnotater og hint er de to hjelpemidlene.
+Ja. Blyantnotater er ett av hjelpemidlene, sammen med hint, Angre og Vis feil ruter på et fullt rutenett.
 
 **Gjentar oppgavene seg noen gang?**
 Nei. De lages på nytt hver gang av en generator med frø i stedet for å hentes fra en ferdig bank,

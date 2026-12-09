@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Olsen (Pesten): Regler og point i det hollandske kortspil
@@ -78,9 +78,10 @@ straffekortene, med jokeren tungest. Laveste total over serien vinder.
 Alternativet, enklere og mere almindeligt ved familiebordet, er at score **vundne runder**: den, der går
 ud, tager runden, og I spiller til et aftalt tal.
 
-Braggsters pointark til Olsen følger strafoptællingen: efter hver hånd indtaster du de strafpoint, hver
-spiller sidder tilbage med, vinderen indtaster 0, og arket holder de løbende totaler med den laveste i
-spidsen. Der er ingen separat tilstand med vundne runder. Grunden til overhovedet at bruge et pointark til
+Braggsters pointark til Olsen følger strafoptællingen: efter hver hånd trykker du på vinderen, indtaster
+de strafpoint, hver af de andre spillere sidder tilbage med, og arket holder de løbende totaler med den
+laveste i spidsen. Du kan sætte en grænse på 100, når kampen starter. Til borde, der tæller vundne
+runder, noterer varianten Kun sejre kun, hvem der gik ud, og rangerer efter vundne hænder. Grunden til overhovedet at bruge et pointark til
 et så enkelt spil er ikke regnestykket, men optegnelsen: en Olsen-aften er ti eller femten runder, og
 spørgsmålet til sidst er, hvem der egentlig vandt aftenen.
 

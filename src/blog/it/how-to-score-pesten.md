@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Regole e punteggio a Pesten: l'Uno olandese
@@ -83,9 +83,11 @@ il totale più basso lungo la serie.
 L'alternativa, più semplice e più comune ai tavoli di famiglia, è segnare **i round vinti**: chi esce
 per primo prende il round, e si gioca fino a un numero concordato.
 
-Il segnapunti di Pesten in Braggster segue il conteggio di penalità: dopo ogni mano inserisci i punti
-di penalità che restano a ciascun giocatore, il vincitore inserisce 0, e il segnapunti tiene i
-totali progressivi con il più basso in testa. Non esiste una modalità separata per i round vinti. Il
+Il segnapunti di Pesten in Braggster segue il conteggio di penalità: dopo ogni mano tocchi il
+vincitore, inserisci i punti di penalità che restano a ciascun altro giocatore, e il segnapunti tiene i
+totali progressivi con il più basso in testa. Puoi fissare un limite di 100 all'inizio della partita.
+Per i tavoli che contano i round vinti, la variante Solo vittorie registra solo chi è uscito e
+classifica per mani vinte. Il
 motivo per usare un segnapunti anche
 per un gioco così semplice non è l'aritmetica, è il registro: una serata di Pesten sono dieci o
 quindici round, e la domanda alla fine è chi ha davvero vinto la serata.

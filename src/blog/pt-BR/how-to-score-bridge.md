@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Pontuação do Bridge Explicada: Contratos, Vulnerabilidade e Rubbers
@@ -116,12 +116,13 @@ A ficha segue o bloco de papel: uma coluna por dupla, com uma linha no meio. A c
 informa quem jogou o contrato, o nível do lance, o naipe de trunfo, uma eventual dobra ou redobra,
 se aquela dupla está vulnerável e quantas vazas fez. O Braggster escreve os pontos do contrato abaixo
 da linha, na coluna da dupla declarante, e os bônus acima, ou, se o contrato cai, a penalidade acima
-da linha para os defensores, e mantém um total por dupla. Rubber e duplicado estão os dois.
+da linha para os defensores, e mantém um total por dupla. Chicago e Duplicado estão os dois.
 
-Ele pontua cada mão separadamente, então você liga a vulnerabilidade por conta própria quando uma
-dupla ganha seu primeiro jogo. Dá o bônus de jogo quando o contrato de uma mão chega a 100, mas não
-leva os contratos parciais adiante nem soma o bônus de rubber e as honras, então some esses você
-mesmo se a sua mesa joga com eles.
+Ele pontua cada mão separadamente, que é como o Chicago funciona: quatro mãos por ciclo, com a
+vulnerabilidade fixa para cada mão, e você liga a vulnerabilidade em cada mão em que a dupla
+declarante estiver vulnerável. Dá o bônus de jogo quando o contrato de uma mão chega a 100 e um bônus
+de parcial de 50 nos outros casos, mas não leva os contratos parciais adiante nem soma um bônus de
+rubber ou as honras, então some esses você mesmo se a sua mesa joga com eles.
 
 O ponto de uma ficha digital aqui não é que a pontuação do Bridge seja impossível de fazer à mão.
 É que a sequência de vazas a menos dobradas e a troca de vulnerabilidade são exatamente o tipo de

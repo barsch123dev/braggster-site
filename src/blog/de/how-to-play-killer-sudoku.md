@@ -16,7 +16,7 @@ secondary_keywords:
   - "summen sudoku spielen"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -121,8 +121,10 @@ Das Killer Brett übernimmt Sudokus Gitteranatomie und fügt eine Käfig-Ebene h
 gestrichelte Käfigränder und eine Summenbeschriftung in der Ecke. Fünf Farbtöne reichen, damit
 benachbarte Käfige sich immer unterscheiden, ohne dass das Gitter zur Farbtabelle wird.
 
-Hilfen sind Notizen und Hinweise. Es gibt nirgendwo in Braggsters Rätseln sofortige Fehlerrückmeldung,
-Fehler werden also still gezählt und in der Lösungszusammenfassung gezeigt. Die Wertung ist
+Hilfen sind Notizen, Hinweise und Rückgängig. Es gibt nirgendwo in Braggsters Rätseln sofortige
+Fehlerrückmeldung, Fehler werden also still gezählt und in der Lösungszusammenfassung gezeigt. Sobald
+jedes Feld ausgefüllt, das Rätsel aber nicht gelöst ist, markiert Falsche Felder zeigen die falschen
+Ziffern für den Preis eines Hinweises. Die Wertung ist
 Lösungszeit plus eine Strafe pro Fehler und Hinweis, die niedrigste gewinnt.
 
 ## Häufige Fragen

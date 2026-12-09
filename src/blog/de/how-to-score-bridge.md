@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Bridge Punkte zählen: Kontrakte, Vulnerability und Rubbers
@@ -115,12 +115,13 @@ Mitte. Für jede Runde trägst du ein, wer den Kontrakt gespielt hat, die Reizst
 ein eventuelles Kontra oder Re-Kontra, ob diese Seite vulnerable ist und wie viele Stiche sie
 gewonnen hat. Braggster schreibt die Kontraktpunkte unter den Strich in die Spalte der spielenden
 Seite und die Boni darüber, oder bei einem gescheiterten Kontrakt die Strafpunkte über den Strich für
-die Verteidiger, und führt eine Summe pro Seite. Rubber und Turnierbridge sind beide dabei.
+die Verteidiger, und führt eine Summe pro Seite. Chicago und Turnierbridge sind beide dabei.
 
-Er wertet jede Runde für sich, also schaltest du Vulnerable selbst ein, sobald eine Seite ihr erstes
-Spiel gewonnen hat. Der Spielbonus kommt, wenn der Kontrakt einer Runde 100 erreicht, Teilgebote
-werden aber nicht weitergetragen, und Rubberbonus und Honneurs werden nicht dazugerechnet, also
-addiere sie selbst, wenn euer Tisch sie spielt.
+Er wertet jede Runde für sich, und so funktioniert Chicago: vier Runden pro Block, mit fester
+Vulnerability für jede Runde, und du schaltest In Gefahr für jede Runde ein, in der die spielende
+Seite vulnerable ist. Der Spielbonus kommt, wenn der Kontrakt einer Runde 100 erreicht, sonst ein
+Teilspielbonus von 50, Teilgebote werden aber nicht weitergetragen, und ein Rubberbonus und Honneurs
+werden nicht dazugerechnet, also addiere sie selbst, wenn euer Tisch sie spielt.
 
 Der Sinn eines digitalen Zettels liegt hier nicht darin, dass Bridge Wertung von Hand unmöglich wäre.
 Es liegt daran, dass die kontrierte Unterstich-Reihe und der Vulnerability-Wechsel genau die Art Regel

@@ -15,7 +15,7 @@ secondary_keywords:
   - "comment progresser au sudoku"
   - "notes au crayon sudoku"
 search_intent: informational
-updated: 2026-10-21
+updated: 2026-12-09
 priority: 1
 schema:
   - Article
@@ -115,7 +115,9 @@ de toi.
 Les erreurs sont comptées en silence et révélées dans le résumé de fin de partie, pour que tu
 découvres la propreté de ta résolution sans être materné pendant que tu joues.
 
-Les aides disponibles : **les notes au crayon et les indices.** Rien d'autre.
+Les aides disponibles : **les notes au crayon, les indices et Annuler.** Une fois toutes les cases
+remplies sans que la grille soit résolue, l'app le signale, et **Montrer les cases fausses** marque les
+chiffres faux au prix d'un indice. Rien d'autre.
 
 ## Comment le score est calculé
 
@@ -140,7 +142,8 @@ Pas pendant que tu joues. Les erreurs sont comptées en silence et affichées da
 partie. C'est voulu, sur tous les casse-têtes de l'app.
 
 **Puis-je utiliser des notes au crayon ?**
-Oui. Les notes au crayon et les indices sont les deux aides disponibles.
+Oui. Les notes au crayon sont l'une des aides, avec les indices, Annuler et Montrer les cases fausses
+sur une grille pleine.
 
 **Est-ce que les grilles se répètent ?**
 Non. Elles sont générées à la demande par un générateur à graine fixe plutôt que puisées dans un stock

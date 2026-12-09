@@ -16,7 +16,7 @@ secondary_keywords:
   - "sudoku tueur comment jouer"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -126,9 +126,10 @@ teintes, des bordures de cage en pointillés et une somme inscrite dans un coin.
 suffisent pour que deux cages voisines soient toujours différentes sans transformer la grille en
 nuancier.
 
-Les aides sont les notes au crayon et les indices. Il n'y a jamais de retour d'erreur en direct dans
-aucun casse-tête de Braggster, donc les erreurs sont comptées en silence et révélées dans le résumé de
-fin de partie. Le score est le temps de résolution plus une pénalité par erreur et par indice, et le
+Les aides sont les notes au crayon, les indices et Annuler. Il n'y a jamais de retour d'erreur en
+direct dans aucun casse-tête de Braggster, donc les erreurs sont comptées en silence et révélées dans
+le résumé de fin de partie. Une fois toutes les cases remplies sans que la grille soit résolue,
+Montrer les cases fausses marque les chiffres faux au prix d'un indice. Le score est le temps de résolution plus une pénalité par erreur et par indice, et le
 plus bas gagne.
 
 ## Questions fréquentes

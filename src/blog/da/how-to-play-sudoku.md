@@ -15,7 +15,7 @@ secondary_keywords:
   - "sådan bliver du bedre til sudoku"
   - "sudoku blyantsnoter"
 search_intent: informational
-updated: 2026-10-21
+updated: 2026-12-09
 priority: 1
 schema:
   - Article
@@ -105,7 +105,9 @@ fordi appen siger til, hvis du tager fejl. Tag det væk, og du er nødt til at v
 Fejl tælles i stilhed og vises i opsummeringen af løsningen til sidst, så du finder ud af, hvor ren din
 løsning var, uden at blive overvåget undervejs.
 
-Hjælpemidler: **blyantsnoter og hint.** Intet andet.
+Hjælpemidler: **blyantsnoter, hint og Fortryd.** Når alle felter er udfyldt, men gåden ikke er løst,
+siger appen det, og **Vis forkerte felter** markerer de forkerte cifre for prisen af ét hint. Intet
+andet.
 
 ## Sådan scores en løsning
 
@@ -127,7 +129,7 @@ Ikke mens du spiller. Fejl tælles i stilhed og vises i opsummeringen af løsnin
 appens gåder.
 
 **Kan jeg bruge blyantsnoter?**
-Ja. Blyantsnoter og hint er de to hjælpemidler.
+Ja. Blyantsnoter er et af hjælpemidlerne, sammen med hint, Fortryd og Vis forkerte felter på et fyldt gitter.
 
 **Gentager gåderne sig nogensinde?**
 Nej. De laves friske, når du beder om dem, fra en generator med frø, og hentes ikke fra et leveret

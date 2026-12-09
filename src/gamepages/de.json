@@ -5,19 +5,19 @@
   },
   "jass": {
     "lead": "Jass ist das Schweizer Nationalkartenspiel: zwei Zweierteams, 36 Karten, und ein Wettlauf bis 2500 mit Weis-Kombinationen und Trumpfmultiplikatoren.",
-    "scoring": "Jede Runde trägst du die Kartenpunkte, jeden Weis und den am Tisch vereinbarten Multiplikator für den Kontrakt ein, ob Trumpf, Obenabe oder Undenufe. Der Punktezettel führt die laufende Summe bis 2500. Schieber ist die Standardvariante, und bei Coiffeur wird jeder der sechs Kontrakttypen genau einmal gespielt."
+    "scoring": "Jede Runde trägst du die Kartenpunkte von den 157 eines Spiels ein, oder schaltest Match ein, wenn ein Team alle neun Stiche für 257 macht, dazu den besten Weis, einen Stöck und den am Tisch vereinbarten Multiplikator für den Kontrakt, ob Trumpf, Obenabe oder Undenufe. Der Punktezettel führt die laufende Summe bis 2500, oder bis zu dem Ziel, das du festlegst. Schieber ist die Standardvariante, und bei Coiffeur wird jeder der sechs Kontrakttypen genau einmal gespielt."
   },
   "belote": {
     "lead": "Belote ist das französische Stichspiel für zwei Zweierteams: Trumpf ersteigern, die 162 im Spiel befindlichen Punkte erobern und Belote-Rebelote ansagen.",
-    "scoring": "Nach jedem Blatt wertet der Punktezettel den Kontrakt direkt gegeneinander. Das Team, das Trumpf angesagt hat, behält seine Punkte nur, wenn es mehr Stiche macht als das andere Team; sonst ist das Blatt dans, und die Verteidiger bekommen alle 162 Punkte plus die Belote-Boni. Capot bringt 90 dazu, und die Coinche-Variante verdoppelt oder vervierfacht das Ergebnis. Gespielt wird bis zur vereinbarten Zielzahl, meist 501 oder 1000."
+    "scoring": "Bei Klassisch wertet der Punktezettel jedes Blatt direkt gegeneinander: Das Team, das Trumpf angesagt hat, behält seine Punkte nur, wenn es mehr macht als das andere Team; sonst ist das Blatt dans, und die Verteidiger bekommen alle 162 Punkte plus die Belote-Boni. Capot bringt 90 dazu. Coinche hält den Kontrakt fest, 80 bis 160 oder Capot: erfüllt, bekommen die Angreifer ihre Punkte plus den Kontrakt; nicht erfüllt, bekommen die Verteidiger 160 plus den Kontrakt. Coinche und Surcoinche verdoppeln nur den Kontrakt. Gespielt wird bis zur vereinbarten Zielzahl, meist 501 oder 1000."
   },
   "whist": {
     "lead": "Whist ist das klassische Partnerspiel mit Stichen: zwei Zweierteams, die ersten sechs Stiche sind das Buch, und jeder weitere Stich bringt einen Punkt.",
-    "scoring": "Trage ein, wie viele Stiche jede Seite gemacht hat; der Punktezettel zählt nur die Stiche über dem Buch von sechs, eine Seite mit acht Stichen bekommt also zwei Punkte. Die erste Seite mit fünf Punkten gewinnt die Partie. Die Wiezen-Variante ergänzt ein Bietverfahren um den Kontrakt und bestimmt Trumpf aus dem höchsten Gebot."
+    "scoring": "Trage ein, wie viele Stiche eine Seite gemacht hat; der Punktezettel ergänzt die der anderen Seite und zählt nur die Stiche über dem Buch von sechs, eine Seite mit acht Stichen bekommt also zwei Punkte. Die erste Seite mit fünf Punkten gewinnt die Partie, oder mit sieben, wenn du das beim Start der Partie einstellst."
   },
   "bridge": {
     "lead": "Bridge ist das große Partnerkartenspiel: biete mit deinem Partner einen Kontrakt, erfülle ihn mit offenem Dummy, und werte über und unter dem Strich.",
-    "scoring": "Trage den Kontrakt, wer ihn gespielt hat, die Verdopplung und die gemachten Stiche ein, den Rest übernimmt der Punktezettel: den Gebotswert unter dem Strich, Mehrstiche und Spiel sowie Schlemm- und Rubberboni darüber, dazu Strafpunkte für die Verteidiger bei einem gescheiterten Kontrakt. Rubber verfolgt die Vulnerabilität während des Spiels, Duplicate legt sie pro Board vorab fest."
+    "scoring": "Trage den Kontrakt, wer ihn gespielt hat, die Verdopplung, ob diese Seite in Gefahr ist, und die gemachten Stiche ein, den Rest übernimmt der Punktezettel: den Gebotswert unter dem Strich, Mehrstiche, die Prämie für Partie oder Teilspiel und Schlemmprämien darüber, dazu Strafpunkte für die Verteidiger bei einem gescheiterten Kontrakt. Jede Runde wird für sich gewertet, in Chicagos Blöcken von vier Runden oder Board für Board im Turnierbridge."
   },
   "euchre": {
     "lead": "Euchre ist das schnelle Trumpf-Ansagespiel für zwei Zweierteams, mit fünf Karten pro Spieler und einem kurzen Blatt; das erste Team mit zehn Punkten gewinnt.",
@@ -33,15 +33,15 @@
   },
   "cuarenta": {
     "lead": "Cuarenta ist Ecuadors Nationalkartenspiel: erobere Karten vom Tisch in Paaren und Folgen, erziele Caídas und Limpias, und lauf mit deiner Seite bis 40.",
-    "scoring": "Jede Runde trägst du ein, wie viele der 40 Karten deine Seite erobert hat, plus die Caídas und Limpias jeder Seite. Caídas und Limpias bringen je 2 Punkte, und eroberte Karten über 19 bringen je einen Punkt, bis maximal 6. Die Summen laufen weiter, und die erste Seite mit 40 Punkten gewinnt."
+    "scoring": "Jede Runde trägst du ein, wie viele der 40 Karten deine Seite erobert hat, plus die Caídas und Limpias jeder Seite. Caídas und Limpias bringen je 2 Punkte. Zwanzig eroberte Karten bringen 6 Punkte, und jede Karte über 20 bringt einen mehr, aufgerundet auf eine gerade Zahl; bei 20 zu 20 punktet nur die Seite, die nicht gegeben hat. Die Summen laufen weiter, und die erste Seite mit 40 Punkten gewinnt."
   },
   "mus": {
     "lead": "Mus ist das spanische Bluffspiel für zwei Paare mit 40 Karten, bei dem jedes Blatt in vier Phasen geboten wird: Grande, Chica, Pares und Juego.",
-    "scoring": "Für jedes Blatt trägst du ein, welches Paar Grande, Chica, Pares und Juego gewonnen hat, plus alles, was beim Bieten erhöht wurde. Grande, Chica und Pares bringen einen Grundwert von 1, Juego bringt 2, und eine Phase, die niemand hält, entfällt. Das erste Paar mit 40 Punkten gewinnt, oder mit 30 im Kurzspiel."
+    "scoring": "Für jedes Blatt trägst du ein, welches Paar Grande, Chica, Pares und Juego gewonnen hat, oder den Punto, wenn niemand Juego hat, plus alles, was beim Bieten erhöht wurde. Grande, Chica und Punto bringen 1 Punkt plus das Gebot. Bei Pares und Juego geht das Gebot an den Gewinner des Bietens, und das Paar mit den besten Händen bekommt zusätzlich deren Wert. Ein angenommener Órdago beendet die Partie. Das erste Paar mit 40 Punkten gewinnt, oder mit 30 im Kurzspiel."
   },
   "hearts": {
     "lead": "Hearts ist das Stichspiel, das du durch Vermeiden von Stichen gewinnst: jedes Herz kostet einen Punkt, die Pik-Dame kostet 13, und ein Moonshot dreht alles um.",
-    "scoring": "Trage die Strafpunkte ein, die jeder Spieler in einer Runde bekommen hat, zusammen 26. Ein Moonshot dreht die Runde um, wenn ein Spieler alle Herzen und die Pik-Dame nimmt. Die Partie endet, sobald jemand 100 Punkte erreicht, und die niedrigste Summe gewinnt. Omnibus, Spot und Cancellation sind eingebaut, und du kannst eine ganze Partie in der App gegen drei Computergegner spielen."
+    "scoring": "Trage die Strafpunkte ein, die jeder Spieler in einer Runde bekommen hat, zusammen 26, und der Punktezettel schlägt den Anteil des letzten Spielers vor. Ein Moonshot dreht die Runde um, wenn ein Spieler alle Herzen und die Pik-Dame nimmt. Die Partie endet, sobald jemand 100 Punkte erreicht, oder das Limit, das du festlegst, und die niedrigste Summe gewinnt. Omnibus, Spot und Cancellation sind eingebaut, Cancellation für 6 bis 11 Spieler, und du kannst eine ganze Partie in der App gegen drei Computergegner spielen."
   },
   "poker": {
     "lead": "Poker deckt Texas Hold'em, Omaha, Seven Card Stud und Five Card Draw ab. Braggster wertet nur, wer wo landet, nie, was jemand eingesetzt hat.",
@@ -49,7 +49,7 @@
   },
   "blackjack": {
     "lead": "Einundzwanzig ist der Wettlauf bis 21 gegen den Dealer. Spiel Hände gegen einen echten Dealer am Bildschirm, oder zähl ein Spiel mit echten Karten.",
-    "scoring": "Jede Hand wertet ihr Ergebnis: ein Blackjack bringt 3 Punkte, ein Sieg 2, ein Push 1 und eine Niederlage 0, und die höchste Summe gewinnt. Am Tisch in der App gibt und spielt der Dealer seine Hand selbst, und das Ergebnis wird für dich gewertet. Classic-, European-, Atlantic-City- und Spanish-21-Regeln sind alle enthalten."
+    "scoring": "Jede Hand wertet ihr Ergebnis: ein Blackjack bringt 3 Punkte, ein Sieg 2, ein Push 1 und eine Niederlage 0, und die höchste Summe gewinnt. Am Tisch in der App, in den Varianten Klassisch und Europäisch, gibt und spielt der Dealer seine Hand selbst, und das Ergebnis wird für dich gewertet. Atlantic City und Spanisch 21 werden von Hand gewertet, für ein Spiel mit echten Karten."
   },
   "solitaire": {
     "lead": "Patience ist das Solospiel gegen die ausgeteilten Karten. Spiel Klondike direkt in der App, oder zähl ein Spiel mit echten Karten.",
@@ -61,19 +61,19 @@
   },
   "canasta": {
     "lead": "Canasta ist das Kombinierspiel mit zwei Decks, bei dem sieben gleiche Karten Canastas bilden, Joker und Zweien wild sind, und eine Partie bis 5000 Punkte geht.",
-    "scoring": "Der Punktezettel ist ein Strichraster für jede Hand: Kombinationswerte, 500 für eine reine Canasta, 300 für eine gemischte, 100 fürs Ausgehen, minus was dir noch auf der Hand bleibt. Er verfolgt auch das steigende Mindestmaß für die erste Kombination, während deine Punktzahl wächst. Die Buraco-Variante nutzt dieselbe Engine mit ihren eigenen Canasta-Regeln."
+    "scoring": "Der Punktezettel ist ein Strichraster für jede Hand: Kombinationswerte, 500 für eine reine Canasta, 300 für eine gemischte, 100 fürs Ausgehen, minus was dir noch auf der Hand bleibt. Klassisch zählt auch rote Dreien und verdecktes Ausgehen und verfolgt das steigende Mindestmaß für die erste Kombination, während deine Punktzahl wächst. Die Buraco-Variante nutzt dieselbe Engine mit ihren eigenen Canasta-Regeln."
   },
   "jokeren": {
     "lead": "Joker-Rommé ist das niederländische Rommé mit zwei Decks und Jokern: leg Folgen und Gruppen aus, geh als Erster aus, und halte deine Strafpunkte niedrig.",
-    "scoring": "Geht jemand aus, trägt jeder andere Spieler den Strafwert der Karten ein, die ihm noch auf der Hand liegen, und der Gewinner trägt 0 ein. Euer Tisch legt fest, wie viel ein Joker wert ist. Nach ein paar Blättern gewinnt die niedrigste Summe, und die Rangliste wertet entsprechend."
+    "scoring": "Geht jemand aus, tippst du ihn als Gewinner an, und jeder andere Spieler trägt den Strafwert der Karten ein, die ihm noch auf der Hand liegen. Euer Tisch legt fest, wie viel ein Joker wert ist. Nach ein paar Blättern gewinnt die niedrigste Summe, und die Rangliste wertet entsprechend."
   },
   "pesten": {
     "lead": "Mau-Mau (niederländisch Pesten) ist das Abwurfspiel aus der Crazy-Eights-Familie: Karten lassen den Nächsten ziehen, aussetzen oder die Farbe wechseln.",
-    "scoring": "Hat ein Spieler keine Karten mehr, trägt jeder andere die Strafpunkte ein, die ihm noch auf der Hand liegen, und der Gewinner trägt 0 ein. Die Summen laufen über mehrere Blätter, und die niedrigste Summe gewinnt. Der Regelbildschirm listet die Sonderkarten, die die meisten Tische verwenden, denn Hausregeln unterscheiden sich je nach Region."
+    "scoring": "Hat ein Spieler keine Karten mehr, tippst du ihn als Gewinner an, und jeder andere trägt die Strafpunkte ein, die ihm noch auf der Hand liegen. Die Summen laufen über mehrere Blätter, die niedrigste Summe gewinnt, und beim Start kannst du ein Limit von 100 festlegen. Die Variante Nur Siege lässt die Strafpunkte weg und zählt gewonnene Hände. Der Regelbildschirm listet die Sonderkarten, die die meisten Tische verwenden, denn Hausregeln unterscheiden sich je nach Region."
   },
   "toepen": {
     "lead": "Toepen ist das niederländische Knock-out-Kartenspiel mit vier Karten und viel Nerven: klopf, um den Wert der Hand zu erhöhen, und wer übrig bleibt, gewinnt.",
-    "scoring": "Wer eine Hand verliert, bekommt Strafpunkte in Höhe ihres Werts nach jedem Toep, und ein Spieler, der ausgestiegen ist, bekommt den niedrigeren Wert von davor. Der Punktezettel verfolgt jeden Spieler bis zum Limit und wirft ihn bei 15 raus, oder bei 10 in der kürzeren Variante. Wer als Letzter übrig bleibt, gewinnt."
+    "scoring": "Wähle, wer den letzten Stich gemacht hat und was die Hand nach jedem Toep wert war, und jeder andere Spieler, der noch dabei ist, bekommt so viele Strafpunkte; ein Spieler, der früher ausgestiegen ist, bekommt den niedrigeren Wert von davor. Der Punktezettel verfolgt jeden Spieler bis zum Limit und wirft ihn bei 15 raus, oder bei 10 in der kürzeren Variante. Wer als Letzter übrig bleibt, gewinnt."
   },
   "bollen": {
     "lead": "Bollen ist das niederländische Vorhersagespiel: sag deine Stiche voraus, eine falsche Vorhersage bringt eine Bol, während die Kartenzahl steigt und fällt.",
@@ -93,7 +93,7 @@
   },
   "briscola": {
     "lead": "Briscola ist Italiens beliebtestes Stichspiel mit 40 Karten: erobere Asse und Dreien, behalte den Trumpf im Blick, und erreiche 61 der 120 Punkte.",
-    "scoring": "Nach jeder Hand trägt jeder Spieler die Kartenpunkte ein, die er erobert hat, zusammen 120: Ass 11, Drei 10, König 4, Cavallo 3 und Bube 2. Die Summen laufen über so viele Hände, wie ihr vereinbart. Die Cinque-carte-Variante teilt fünf Karten aus und verzichtet auf Nachziehen."
+    "scoring": "Nach jeder Hand trägt jeder Spieler die Kartenpunkte ein, die er erobert hat, zusammen 120: Ass 11, Drei 10, König 4, Cavallo 3 und Bube 2. Spielt allein oder paarweise, und legt beim Start ein Ziel fest oder spielt, so lange ihr wollt. Die Cinque-carte-Variante teilt fünf Karten aus und verzichtet auf Nachziehen, und Gewonnene Spiele zählt Hände statt Punkte, Best of Three oder Best of Five."
   },
   "scopa": {
     "lead": "Scopa ist das italienische Einsammelspiel: nimm Tischkarten durch passenden Wert und leer den ganzen Tisch für eine Scopa, erster bis 11 Punkte.",
@@ -105,27 +105,27 @@
   },
   "skat": {
     "lead": "Skat ist Deutschlands Dreierklassiker: ersteigere das Alleinspiel, nimm den Skat auf, und schlag die anderen beiden mit mindestens 61 der 120 Punkte.",
-    "scoring": "Der Punktezettel ist eine echte Skatliste. Trage das Spiel, die Matadore, die Kartenpunkte und ein Schneider oder Schwarz ein, und sie berechnet den Spielwert, addiert ihn bei einem Gewinn und zieht ihn bei einem Verlust doppelt ab. Nullspiele werten ihren festen Wert, und die Bock-Variante verdoppelt die nächste Hand."
+    "scoring": "Der Punktezettel ist eine echte Skatliste. Trage das Spiel, die Matadore, die Kartenpunkte und ein Schneider oder Schwarz ein, und sie berechnet den Spielwert, addiert ihn bei einem Gewinn und zieht ihn bei einem Verlust doppelt ab. Kontra verdoppelt ein Spiel, und Re verdoppelt es noch einmal. Nullspiele werten ihren festen Wert, und die Bock-Variante verdoppelt die nächste Hand."
   },
   "doppelkopf": {
     "lead": "Doppelkopf ist das deutsche Vierspielerspiel mit einem doppelten 48-Karten-Deck, bei dem die Spieler mit den Kreuz-Damen heimlich das Re-Team bilden.",
-    "scoring": "Trage ein, wer Re gespielt hat und wie viele der 240 im Spiel befindlichen Punkte er genommen hat. Der Punktezettel wertet den Gewinn gegen die Schwellen 90, 60 und 30 sowie Schwarz, addiert den Extrapunkt für den Sieg gegen die Kreuz-Damen und bucht einem Solospieler das Dreifache dessen, was jeder Gegner gewinnt oder verliert. Jede Hand summiert sich am Tisch auf null. Hochzeit ist eine eigene Variante."
+    "scoring": "Trage ein, wer Re gespielt hat, wie viele der 240 im Spiel befindlichen Punkte er genommen hat, und die Ansagen von Re und Kontra bis schwarz. Der Punktezettel wertet den Gewinn gegen die Schwellen 90, 60 und 30 sowie Schwarz, addiert die Ansagepunkte und den Extrapunkt für den Sieg gegen die Kreuz-Damen und bucht einem Solospieler das Dreifache dessen, was jeder Gegner gewinnt oder verliert. Jede Hand summiert sich am Tisch auf null. Hochzeit ist eine eigene Variante."
   },
   "schnapsen": {
     "lead": "Schnapsen ist der österreichische Zweispielerwettlauf bis 66 Kartenpunkte mit 20 Karten, Mariagen zu 20 oder 40, und der Option, den Stock zu schließen.",
-    "scoring": "Nach jeder Hand trägst du ein, wer sie gewonnen hat und wie viele Spielpunkte sie brachte, von 1 bis 3 je nachdem, wie weit der Verlierer zurücklag, oder 2, wenn das Schließen misslingt. Der erste Spieler mit sieben Spielpunkten gewinnt die Partie. Die Bela-Variante bringt ihren Extrapunkt, und der Regelbildschirm zeigt die Karten."
+    "scoring": "Nach jeder Hand trägst du ein, wer sie gewonnen hat und wie viele Spielpunkte sie brachte, von 1 bis 3 je nachdem, wie weit der Verlierer zurücklag. Wer den Talon zudreht und scheitert, gibt dem anderen 2 Punkte, oder 3, wenn dieser beim Zudrehen noch keinen Stich hatte. Der erste Spieler mit sieben Spielpunkten gewinnt die Partie, und der Regelbildschirm zeigt die Karten."
   },
   "tarot": {
-    "lead": "Königrufen ist das österreichische Tarockspiel für vier Spieler: der Ansager ruft einen König, und wer ihn hält, wird sein heimlicher Partner.",
-    "scoring": "Trage den Kontrakt, den Ansager und Partner sowie die Kartenpunkte ein, die die ansagende Seite erobert hat. Der Punktezettel misst den Abstand über 36, addiert einen festen Punkt, verdoppelt ihn bei einem Solo, und bucht ihn für die ansagende Seite und gegen die Verteidiger. Eine vereinfachte Variante spielt jede Hand als Solo."
+    "lead": "Tarot gibt es in Frankreich und Österreich: Standard ist Französisches Tarot zu dritt bis fünft, oder Königrufen zu viert, wo der Spielmacher einen König ruft.",
+    "scoring": "Französisches Tarot ist der Standard: Trage das Spiel, den Spielmacher, die Bouts und die Kartenpunkte des Angriffs ein, dazu einen Petit au bout, eine Poignée oder einen Chelem, und der Punktezettel wertet jeden Spieler, zu fünft mit dem Partner des gerufenen Königs. Königrufen wertet jeden Kontrakt mit seinem festen Wert, mit Kontra, Prämien wie dem Trull und Pagat ultimo, und Trischaken, wenn alle passen. Eine einfache Variante behält nur Rufer, Solo, Dreier und Trischaken."
   },
   "twentyfive": {
     "lead": "Twenty-Five ist das irische Stichspiel, bei dem die Fünf Trumpf alles schlägt, jeder Stich 5 Punkte bringt, und wer zuerst 25 erreicht, gewinnt.",
-    "scoring": "Nach jeder Hand trägst du ein, wie viele Stiche jeder Spieler gemacht hat und wer den höchsten Trumpf gespielt hat. Jeder Stich bringt 5 Punkte, und der höchste Trumpf bringt 5 weitere. Der Punktezettel läuft bis 25, oder bis 45 für Partnerschaften in Forty-Five, oder bis 110 in der längeren Variante."
+    "scoring": "Nach jeder Hand tippst du an, wie viele Stiche jeder Spieler gemacht hat und wer den höchsten Trumpf gespielt hat. Jeder Stich bringt 5 Punkte, und der höchste Trumpf bringt 5 weitere. Der Punktezettel läuft bis 25, oder bis 45 in Forty-Five, allein oder in Partnerschaften, oder bis 110 in der längeren Variante, die auch den Bieter und das Gebot festhält: Ein Bieter, der darunter bleibt, verliert das Gebot."
   },
   "allfours": {
     "lead": "All Fours ist das alte Stichspiel, das in der Karibik noch immer beliebt ist: jede Hand bietet vier Punkte, High, Low, Jack und Game, erster bis 14.",
-    "scoring": "Trage die Punkte jedes Spielers für die Hand ein: High für den höchsten ausgeteilten Trumpf, Low für den niedrigsten, Jack fürs Gewinnen des Trumpf-Buben, und Game für die meisten Kartenpunkte in Stichen. Wer zuerst 14 erreicht, gewinnt, oder 7 bei Seven Up. Eine karibische Variante ergänzt den Joker."
+    "scoring": "Tippe an, wer High, Low, Jack und Game in der Hand geholt hat, und ergänze Extrapunkte: den Kick für den aufgedeckten Trumpf, einen gewährten Punkt nach einer Bitte, und 3 fürs Aufhängen des Buben im karibischen Spiel. Wer zuerst 14 erreicht, gewinnt, oder 7 bei Seven Up, außer du legst beim Start ein anderes Ziel fest. Eine karibische Variante ergänzt den Joker."
   },
   "burro": {
     "lead": "Burro ist das lateinamerikanische Tempospiel mit wandernden Karten: hat jemand vier Gleiche, bekommt der Langsamste einen Buchstaben von BURRO.",
@@ -173,7 +173,7 @@
   },
   "killersudoku": {
     "lead": "Killer Sudoku ergänzt das 9x9-Raster um Käfige: ihre Ziffern ergeben die gedruckte Summe und wiederholen sich nie, zusätzlich zu den Sudoku-Regeln.",
-    "scoring": "Jedes Rätsel wird frisch erzeugt und gemeinsam nach den Sudoku- und Käfigregeln auf Eindeutigkeit geprüft, über fünf Schwierigkeitsstufen. Die Summe eines Käfigs wird zu Tinte, sobald seine Ziffern stimmen. Deine Wertung ist Lösezeit plus Abzüge für Fehler und Hinweise, die niedrigste gewinnt."
+    "scoring": "Jedes Rätsel wird frisch erzeugt und gemeinsam nach den Sudoku- und Käfigregeln auf Eindeutigkeit geprüft, über fünf Schwierigkeitsstufen. Die Summe eines Käfigs wird zu Tinte, sobald der Käfig voll ist, seine Summe ergibt und keine Ziffer wiederholt. Deine Wertung ist Lösezeit plus Abzüge für Fehler und Hinweise, die niedrigste gewinnt."
   },
   "kakuro": {
     "lead": "Kakuro ist das Kreuzsummenrätsel: fülle jede Reihe weißer Felder mit unterschiedlichen Ziffern von 1 bis 9, die zusammen die Vorgabe am Reihenkopf ergeben.",
@@ -197,7 +197,7 @@
   },
   "nonogram": {
     "lead": "Nonogram ist Bildlogik: die Zahlen neben jeder Zeile und über jeder Spalte geben die Blöcke gefüllter Felder an, und das gelöste Raster zeigt ein Bild.",
-    "scoring": "Die Raster reichen von 5x5 bis 15x15, aus einem Vorrat handgemachter Bilder, die jeweils auf eine einzige Lösung geprüft sind. Tipp, um ein Feld zu füllen, und halte gedrückt, um eins durchzustreichen. Lösezeit plus Abzüge für Fehler und Hinweise ergeben deine Wertung, weniger ist besser."
+    "scoring": "Die Raster reichen von 5x5 bis 15x15, aus einem Vorrat handgemachter Bilder, die jeweils auf eine einzige Lösung geprüft sind. Wähle Füllen oder Kreuz, dann tippe auf ein Feld oder ziehe entlang einer Zeile oder Spalte; halte ein Feld gedrückt für die andere Markierung, und Rückgängig nimmt einen Strich zurück. Lösezeit plus Abzüge für Fehler und Hinweise ergeben deine Wertung, weniger ist besser."
   },
   "minesweeper": {
     "lead": "Minesweeper ohne das Raten: jedes Feld ist durch reine Logik beweisbar lösbar, bevor du es siehst, von 9x9 mit 10 Minen bis 16x30 mit 99.",
@@ -249,7 +249,7 @@
   },
   "rummikub": {
     "lead": "Rummikub ist das Steine-Rommé: leg Folgen und Gruppen aus, eröffne mit 30 Punkten, und leer als Erster dein Gestell.",
-    "scoring": "Endet eine Runde, trägt jeder andere Spieler den Wert der Steine ein, die ihm im Gestell bleiben, ein Joker zählt 30. Der Sieger bekommt die ganze Summe gutgeschrieben, und alle anderen gehen mit ihrer eigenen Summe ins Minus. Nach ein paar Runden gewinnt die höchste Summe."
+    "scoring": "Endet eine Runde, trägt jeder andere Spieler den Wert der Steine ein, die ihm im Gestell bleiben, ein Joker zählt 30. Der Sieger bekommt die ganze Summe gutgeschrieben, und alle anderen gehen mit ihrer eigenen Summe ins Minus. Ein Schalter markiert eine blockierte Runde, in der das niedrigste Gestell gewinnt. Nach ein paar Runden gewinnt die höchste Summe."
   },
   "cluedo": {
     "lead": "Cluedo ist der klassische Mordfall-Brettspielklassiker. Braggster gibt dir einen privaten Detektivblock, sodass niemand dir aufs Blatt schaut.",
@@ -257,7 +257,7 @@
   },
   "darts": {
     "lead": "Darts ab 501 oder 301: zähl mit drei Darts pro Zug herunter, lande auf genau null, um zu gewinnen, und wirf bust, wenn du drüber schießt.",
-    "scoring": "Trage jeden Wurf auf einer Dartscheibe am Bildschirm ein, oder gib die Zugsumme direkt ein, und der Punktezettel zieht sie von deinem verbleibenden Wert ab. Ein Zug, der dich unter null bringen würde, ist ein Bust und zählt nicht. Der erste Spieler, der genau bei null landet, gewinnt das Leg."
+    "scoring": "Trage jeden Wurf auf einer Dartscheibe am Bildschirm ein, oder gib die Zugsumme direkt ein, und der Punktezettel zieht sie von deinem verbleibenden Wert ab. Ein Zug, der dich unter null bringen würde, ist ein Bust und zählt nicht. Der erste Spieler, der genau bei null landet, gewinnt das Leg, und bei 501 Double Out muss der letzte Pfeil ein Doppel oder das Bull sein."
   },
   "bowling": {
     "lead": "Zehn-Pin-Bowling gewertet wie der Papierbogen an der Bahn: zehn Frames, Strikes tragen die nächsten zwei Bälle, Spares den nächsten einen.",

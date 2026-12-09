@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Bridge Scoring Explained: Contracts, Vulnerability and Rubbers
@@ -111,12 +111,14 @@ The scorecard follows the paper pad: one column per partnership, with a line acr
 For each deal you enter who played the contract, the bid level, the trump suit, any double or
 redouble, whether that side is vulnerable and how many tricks it won. Braggster writes the contract
 points below the line in the declaring side's column and the bonuses above it, or the penalty above
-the line for the defenders if the contract goes down, and keeps a total for each side. Rubber and
+the line for the defenders if the contract goes down, and keeps a total for each side. Chicago and
 Duplicate are both there.
 
-It scores each deal on its own, so you switch the vulnerable setting on yourself once a side has won
-its first game. It adds the game bonus when a deal's contract reaches 100, and it does not carry part
-scores forward or add the rubber bonus or honours, so add those on top if your table plays them.
+It scores each deal on its own, which is how Chicago works: four deals to a cycle, with the
+vulnerability fixed for each deal, and you switch the vulnerable setting on for every deal where the
+declaring side is vulnerable. It adds the game bonus when a deal's contract reaches 100 and a 50 point
+partscore bonus otherwise, and it does not carry part scores forward or add a rubber bonus or honours,
+so add those on top if your table plays them.
 
 The point of a digital sheet here is not that Bridge scoring is impossible by hand. It is that the
 doubled undertrick sequence and the vulnerability switch are exactly the kind of rule that gets

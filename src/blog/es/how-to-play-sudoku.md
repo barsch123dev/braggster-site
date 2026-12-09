@@ -15,7 +15,7 @@ secondary_keywords:
   - "como mejorar en sudoku"
   - "sudoku notas a lapiz"
 search_intent: informational
-updated: 2026-10-21
+updated: 2026-12-09
 priority: 1
 schema:
   - Article
@@ -111,7 +111,9 @@ probar, porque la app te avisará si te equivocas. Quítale eso y tienes que est
 Los errores se cuentan en silencio y se revelan en el resumen final, así que descubres qué tan
 limpia fue tu resolución sin que nadie te vaya guiando.
 
-Ayudas disponibles: **notas a lápiz y pistas.** Nada más.
+Ayudas disponibles: **notas a lápiz, pistas y Deshacer.** Cuando todas las casillas están llenas pero
+el puzle no está resuelto, la app te lo dice, y **Mostrar casillas incorrectas** marca las cifras
+erróneas a cambio de una pista. Nada más.
 
 ## Cómo se puntúa una resolución
 
@@ -134,7 +136,8 @@ No mientras juegas. Los errores se cuentan en silencio y se muestran en el resum
 deliberado en todos los puzles de la app.
 
 **¿Puedo usar notas a lápiz?**
-Sí. Las notas a lápiz y las pistas son las dos ayudas disponibles.
+Sí. Las notas a lápiz son una de las ayudas, junto con las pistas, Deshacer y Mostrar casillas
+incorrectas con la cuadrícula llena.
 
 **¿Los puzles se repiten alguna vez?**
 No. Se generan al momento a partir de un generador con semilla en lugar de sacarse de un banco ya

@@ -16,7 +16,7 @@ secondary_keywords:
 search_intent: informational
 priority: 1
 published: 2026-09-28
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -31,6 +31,7 @@ internal_links:
   - /games/backgammon/
   - /games/reversi/
   - /games/memory/
+  - /games/freestyle/
   - /blog/how-to-score-yahtzee/
   - /blog/how-to-play-memory/
   - /blog/how-to-score-backgammon/
@@ -111,6 +112,8 @@ Either way there is no account to create, no username and no friend list.
 - **[Memory](/games/memory/)**, for up to six players. Only the host's phone holds the layout; every
   other phone sees the cards that are face up and nothing more, so nobody can peek. See
   [how to play Memory](/blog/how-to-play-memory/).
+- **[Freestyle](/games/freestyle/)**, the free card and dice table, where each player sees only
+  their own hand.
 
 ![A Yahtzee scorecard for Alex, Sam, Mia and Lee, with Alex's digital dice roll below it and what that roll would score in each category](shot:yahtzee "Yahtzee, with digital dice for the whole table.")
 ![A chess board in the starting position with Alex to move against Sam, a white knight selected and its two possible moves marked](shot:chess "Chess, with every legal move enforced.")
@@ -167,7 +170,7 @@ with an invite link. Both players see the board live and each moves from their o
 **Can we play online with friends who are not in the same room?**
 Yes. Start a table, tap **Send an invite** and send the link in WhatsApp or any other app, or read out
 the 8-character code. It works with Yahtzee, Memory, Chess, Checkers, International draughts,
-Backgammon and Othello. There is no account to create, joining is free, and the match is end-to-end encrypted, so the
+Backgammon, Othello and Freestyle. There is no account to create, joining is free, and the match is end-to-end encrypted, so the
 server only passes it on and cannot read it.
 
 **Do we need an internet connection?**
@@ -182,6 +185,7 @@ online can share one table.
 **How many players can join a table?**
 Yahtzee and Memory take up to six players, a phone each. Chess, Checkers, International draughts, Backgammon
 and Othello are two-player games, so two phones.
+Freestyle takes up to eight players, a phone each.
 
 **Does everyone need to buy the game?**
 No. Only the host needs the game. Joining a table is free, on Wi-Fi and online.

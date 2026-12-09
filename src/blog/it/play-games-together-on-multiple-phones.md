@@ -17,7 +17,7 @@ secondary_keywords:
 search_intent: informational
 priority: 1
 published: 2026-09-28
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -32,6 +32,7 @@ internal_links:
   - /games/backgammon/
   - /games/reversi/
   - /games/memory/
+  - /games/freestyle/
   - /blog/how-to-score-yahtzee/
   - /blog/how-to-play-memory/
   - /blog/how-to-score-backgammon/
@@ -114,6 +115,8 @@ In entrambi i casi non c'è nessun account da creare, né nome utente né elenco
 - **[Memory](/games/memory/)**, fino a sei giocatori. Solo il telefono dell'host conosce la
   disposizione; ogni altro telefono vede le carte scoperte e nient'altro, quindi nessuno può
   sbirciare. Vedi [come si gioca a Memory](/blog/how-to-play-memory/).
+- **[Freestyle](/games/freestyle/)**, il tavolo gratuito di carte e dadi, dove ogni giocatore vede
+  solo la propria mano.
 
 ![Un segnapunti Yahtzee per Alex, Sam, Mia e Lee, con sotto il lancio dei dadi digitali di Alex e quanto varrebbe quel lancio in ogni categoria](shot:yahtzee "Yahtzee, con i dadi digitali per tutto il tavolo.")
 ![Una scacchiera nella posizione iniziale, tocca ad Alex contro Sam, con un cavallo bianco selezionato e le sue due mosse possibili segnate](shot:chess "Scacchi, con ogni mossa legale verificata.")
@@ -175,7 +178,7 @@ proprio telefono.
 **Possiamo giocare online con amici che non sono nella stessa stanza?**
 Sì. Apri un tavolo, tocca **Invia un invito** e manda il link con WhatsApp o un'altra app, oppure detta
 il codice di 8 caratteri. Funziona con Yahtzee, Memory, Chess, Checkers, International draughts,
-Backgammon e Othello. Non c'è nessun account da creare, partecipare è gratis e la partita è cifrata end-to-end,
+Backgammon, Othello e Freestyle. Non c'è nessun account da creare, partecipare è gratis e la partita è cifrata end-to-end,
 quindi il server si limita a inoltrarla e non può leggerla.
 
 **Serve una connessione internet?**
@@ -190,6 +193,7 @@ gioca online possono dividere lo stesso tavolo.
 **Quanti giocatori possono partecipare a un tavolo?**
 Yahtzee e Memory arrivano fino a sei giocatori, un telefono a testa. Chess, Checkers, International draughts,
 Backgammon e Othello sono giochi per due, quindi due telefoni.
+Freestyle arriva fino a otto giocatori, un telefono a testa.
 
 **Tutti devono comprare il gioco?**
 No. Solo l'host deve avere il gioco. Partecipare a un tavolo è gratis, sul Wi-Fi e online.

@@ -15,7 +15,7 @@ secondary_keywords:
   - "muistipeli"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -151,7 +151,9 @@ palautetta.** Jos laitat väärän numeron, sovellus ei välähdä sitä punaise
 ja paljastetaan ratkaisuyhteenvedossa lopussa. Pulma, joka kertoo heti, kun olet väärässä, ei ole
 enää oikeasti logiikkapulma vaan arvauspeli, jossa on tarkastaja.
 
-Apuvälineinä ovat vain muistiinpanot ja vihjeet pulmasta riippuen.
+Apuvälineinä ovat muistiinpanot, vihjeet ja Kumoa pulmasta riippuen. Numeroruudukoissa
+**Näytä väärät ruudut** merkitsee väärät ruudut yhden vihjeen hinnalla, kun jokainen ruutu on täytetty
+mutta pulmaa ei ole ratkaistu.
 
 ## Miksi yksiselitteiset ratkaisut ovat tärkeitä
 

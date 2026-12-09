@@ -16,7 +16,7 @@ secondary_keywords:
   - "sudoku a somme come si gioca"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -120,8 +120,10 @@ Il tabellone Killer riusa la struttura della griglia Sudoku e aggiunge un livell
 tinte, bordi tratteggiati delle gabbie e un'etichetta con la somma nell'angolo. Cinque tinte bastano
 perché le gabbie adiacenti siano sempre diverse senza trasformare la griglia in un grafico di colori.
 
-Gli aiuti sono appunti a matita e suggerimenti. Non c'e mai un riscontro immediato sugli errori nei
-puzzle di Braggster, quindi gli errori vengono contati in silenzio e rivelati nel riepilogo finale. Il
+Gli aiuti sono appunti a matita, suggerimenti e Annulla. Non c'e mai un riscontro immediato sugli
+errori nei puzzle di Braggster, quindi gli errori vengono contati in silenzio e rivelati nel riepilogo
+finale. Quando tutte le caselle sono piene ma il puzzle non è risolto, Mostra caselle sbagliate segna
+le cifre sbagliate al prezzo di un suggerimento. Il
 punteggio è il tempo di risoluzione più una penalità per ogni errore e ogni suggerimento, vince il
 totale più basso.
 

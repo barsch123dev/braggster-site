@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Poängräkning i bridge: kontrakt, zon och rubber
@@ -111,11 +111,12 @@ Blocket följer papperslappen: en kolumn per par, med ett streck tvärs över mi
 du vem som spelade kontraktet, budnivån, trumffärgen, eventuell kontra eller rekontra, om sidan är i
 zon och hur många stick den tog. Braggster skriver kontraktspoängen under strecket i spelförarsidans
 kolumn och bonusarna över det, eller straffet över strecket för försvararna om kontraktet går ner, och
-håller en summa för varje sida. Rubber och Duplicate finns båda.
+håller en summa för varje sida. Chicago och Duplicate finns båda.
 
-Varje giv räknas för sig, så du slår själv på zonläget när en sida har vunnit sitt första game. Gamebonus
-läggs till när en givs kontrakt når 100, men delkontrakt förs inte över, och rubberbonus och honnörer
-läggs inte till, så addera dem ovanpå om ert bord spelar med dem.
+Varje giv räknas för sig, vilket är så Chicago fungerar: fyra givar per serie, med zonläget bestämt för
+varje giv, och du slår på zonläget för varje giv där den spelande sidan är i zon. Gamebonus läggs till
+när en givs kontrakt når 100 och en delkontraktsbonus på 50 annars, men delkontrakt förs inte över, och
+ingen rubberbonus eller honnörer läggs till, så addera dem ovanpå om ert bord spelar med dem.
 
 Poängen med ett digitalt block här är inte att poängräkning i bridge vore omöjlig för hand. Det är att
 följden för kontrade understick och zonomställningen är precis den sortens regel som tillämpas ur

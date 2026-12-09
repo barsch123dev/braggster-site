@@ -15,7 +15,7 @@ secondary_keywords:
   - "kuinka paremmaksi sudokussa"
   - "sudoku muistiinpanot"
 search_intent: informational
-updated: 2026-10-21
+updated: 2026-12-09
 priority: 1
 schema:
   - Article
@@ -111,7 +111,9 @@ sovellus kertoo, jos olet väärässä. Ota se pois, ja sinun on oikeasti oltava
 Virheet lasketaan äänettömästi ja paljastetaan lopun ratkaisuyhteenvedossa, joten saat tietää, kuinka
 puhdas ratkaisusi oli, ilman että sinua holhotaan matkan varrella.
 
-Käytettävissä olevat apuvälineet: **kynämuistiinpanot ja vihjeet.** Ei muuta.
+Käytettävissä olevat apuvälineet: **kynämuistiinpanot, vihjeet ja Kumoa.** Kun jokainen ruutu on
+täytetty mutta pulmaa ei ole ratkaistu, sovellus kertoo sen, ja **Näytä väärät ruudut** merkitsee väärät
+numerot yhden vihjeen hinnalla. Ei muuta.
 
 ## Miten ratkaisu pisteytetään
 
@@ -134,7 +136,8 @@ Ei pelatessasi. Virheet lasketaan äänettömästi ja näytetään ratkaisuyhtee
 näin kaikissa sovelluksen pulmissa.
 
 **Voinko käyttää kynämuistiinpanoja?**
-Kyllä. Kynämuistiinpanot ja vihjeet ovat kaksi apuvälinettä.
+Kyllä. Kynämuistiinpanot ovat yksi apuvälineistä vihjeiden, Kumoa-toiminnon ja täyden ruudukon Näytä
+väärät ruudut -toiminnon ohella.
 
 **Toistuvatko pulmat?**
 Eivät. Ne luodaan tuoreina tarpeen mukaan siemenpohjaisella generaattorilla eikä mukana toimitetusta

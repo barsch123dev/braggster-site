@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Comptage des points au Bridge : contrats, vulnérabilité et robres
@@ -120,12 +120,13 @@ Pour chaque donne, tu saisis qui a joué le contrat, le niveau de l'enchère, la
 éventuel contre ou surcontre, si ce camp est vulnérable et combien de levées il a faites. Braggster
 inscrit les points du contrat sous la ligne, dans la colonne du camp déclarant, et les bonus
 au-dessus, ou, si le contrat chute, la pénalité au-dessus de la ligne pour les défenseurs, et tient
-un total par camp. Robre et duplicate y sont tous les deux.
+un total par camp. Chicago et duplicate y sont tous les deux.
 
-Elle compte chaque donne séparément : tu actives toi-même la vulnérabilité dès qu'un camp a remporté
-sa première manche. Le bonus de manche est versé quand le contrat d'une donne atteint 100, mais les
-scores partiels ne sont pas reportés et la prime de robre et les honneurs ne sont pas ajoutés, donc
-ajoute-les toi-même si votre table les joue.
+Elle compte chaque donne séparément, comme le veut le Chicago : quatre donnes par cycle, avec une
+vulnérabilité fixée pour chaque donne, et tu actives la vulnérabilité pour chaque donne où le camp
+déclarant est vulnérable. Le bonus de manche est versé quand le contrat d'une donne atteint 100, et un
+bonus de partielle de 50 points sinon, mais les scores partiels ne sont pas reportés et aucune prime
+de robre ni les honneurs ne sont ajoutés, donc ajoute-les toi-même si votre table les joue.
 
 L'intérêt d'une feuille numérique ici n'est pas que le calcul du bridge soit impossible à la main.
 C'est que la progression des chutes contrées et le changement de vulnérabilité sont exactement le

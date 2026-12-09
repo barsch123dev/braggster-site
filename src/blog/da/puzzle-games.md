@@ -15,7 +15,7 @@ secondary_keywords:
   - "gåder offline"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -149,7 +149,9 @@ forkerte felter.** Skriv et forkert ciffer, og appen blinker det ikke rødt ad d
 stille og afsløres i løsningsoversigten til sidst. En gåde, der straks fortæller dig, når du tager fejl,
 er ikke længere rigtig logik, det er et gættespil med en kontrollant.
 
-Hjælpemidlerne er kun blyantsnoter og hint, afhængigt af gåden.
+Hjælpemidlerne er blyantsnoter, hint og Fortryd, afhængigt af gåden. På talgitrene markerer
+**Vis forkerte felter** de forkerte felter for prisen af ét hint, når alle felter er udfyldt, men gåden
+ikke er løst.
 
 ## Hvorfor unikke løsninger betyder noget
 

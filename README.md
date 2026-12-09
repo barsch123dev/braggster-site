@@ -23,7 +23,7 @@ src/well-known/        files served from /.well-known/ (apple-app-site-associati
 src/blog.html          blog index template
 src/article.html       one blog article
 src/blog/<locale>/*.md the articles themselves; see src/blog/README.md
-src/games.json         the game catalogue: 73 entries, extracted from the app
+src/games.json         the game catalogue: 79 entries, extracted from the app
 src/gamenames.json     each game's name in each locale, copied from the app's ARBs
 src/styles.css         all styling; brand tokens live in :root
 src/locales/*.json     one file per language, all copy
@@ -46,9 +46,9 @@ pages are relative, so the output works from a subpath as well as from the apex 
 
 `src/games.json` is the one home for the game list. It was extracted from the app repo's game
 definitions (`app/lib/games/*/*_game_definition.dart`), and the counts it encodes are the app's
-(v3.1.0): 73 games, 34 card / 2 dice / 10 board / 18 puzzle / 7 sports / 2 always free, 31
-playable in the app, 6 against the computer, 6 playable together on several phones, 25 that rank
-lowest-wins, 9 that carry a publisher disclaimer. Those numbers are not written into the copy: the
+(v4.1.0): 79 games, 37 card / 2 dice / 10 board / 19 puzzle / 9 sports / 2 always free, 33
+playable in the app, 7 against the computer, 8 playable together on several phones, 26 that rank
+lowest-wins, 12 that carry a publisher disclaimer. Those numbers are not written into the copy: the
 locales spell them `{n}`, `{play}`, `{ai}`, `{together}`, `{puzzles}` and `{low}`, and `build.py`
 counts games.json and substitutes. They were spelled out until the app shipped its 54th game and all seven locales had
 to be chased, and `check_copy.py` now fails on a placeholder that survives into the HTML. `/games/` renders from it, and the
@@ -64,7 +64,7 @@ they are rendered as real text because they exist to be found.
 The category filter and the three toggles (play in app, play the computer, play together) are plain
 radio and checkbox inputs with **no JavaScript**. `build.py` generates `:has(:checked)` rules from
 `games.json` into a `<style>` block on the page, including the rules that show the empty state for
-the filter combinations that genuinely match nothing. A browser without `:has()` shows all 73, which is the right fallback for
+the filter combinations that genuinely match nothing. A browser without `:has()` shows all 79, which is the right fallback for
 a page whose job is to list them. If you add a category, the CSS follows automatically; there is
 no hand-written selector to keep in sync.
 

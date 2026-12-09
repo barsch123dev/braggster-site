@@ -1,6 +1,6 @@
 {
-  "_comment": "The game catalogue, extracted 2026-11-26 from the app repo's game definitions at v4.0.0 (app/lib/games/*/*_game_definition.dart, registered in GameRegistry.standard in game_registry.dart; the unregistered Bingo definition is not part of it). Game names are the app's English display names, proper nouns that are never translated; only the surrounding UI copy in src/locales/ and the per-game prose in src/gamepages/ is. 'functionality' is reference data in English and is never rendered: the per-game pages read src/gamepages/<locale>.json instead. Flags mirror the definitions: playInApp is hasInAppPlay, vsComputer is hasComputerOpponent, playTogether is supportsLiveTable, lowestWins is rankingDirection lowerWins, trademark is a non-null trademarkDisclaimer. players.perSide 2 means partnership play (2 teams of 2). Categories mirror the app's GameCategory, except that the blank scorecard and the Freestyle table are broken out of 'other' into 'free' because they are always free. Site ids 'generic', 'unoflip' and 'memorysolo' are the app's 'generic_board', 'unoFlip' and 'memory_solo', kept as they are because they are URLs.",
-  "generated": "2026-11-26",
+  "_comment": "The game catalogue, extracted from the app repo's game definitions at v4.0.0 on 2026-11-26 and rechecked at v4.1.0 on 2026-12-09 (app/lib/games/*/*_game_definition.dart, registered in GameRegistry.standard in game_registry.dart; the unregistered Bingo definition is not part of it). Game names are the app's English display names, proper nouns that are never translated; only the surrounding UI copy in src/locales/ and the per-game prose in src/gamepages/ is. 'functionality' is reference data in English and is never rendered: the per-game pages read src/gamepages/<locale>.json instead. Flags mirror the definitions: playInApp is hasInAppPlay, vsComputer is hasComputerOpponent, playTogether is supportsLiveTable, lowestWins is rankingDirection lowerWins, trademark is a non-null trademarkDisclaimer. players.perSide 2 means partnership play (2 teams of 2). Categories mirror the app's GameCategory, except that the blank scorecard and the Freestyle table are broken out of 'other' into 'free' because they are always free. Site ids 'generic', 'unoflip' and 'memorysolo' are the app's 'generic_board', 'unoFlip' and 'memory_solo', kept as they are because they are URLs.",
+  "generated": "2026-12-09",
   "games": [
     {
       "id": "klaverjassen",
@@ -47,7 +47,7 @@
         "CH",
         "LI"
       ],
-      "functionality": "Calculating scorecard to 2500, Weis melds and trump multipliers, Schieber and Coiffeur variants",
+      "functionality": "Calculating scorecard on a 157-point deal to 2500, match bonus, best Weis and Stöck, trump multipliers, Schieber and Coiffeur variants",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -71,7 +71,7 @@
         "BE",
         "MC"
       ],
-      "functionality": "Bidding and trick scoring, Classic and Coinche variants",
+      "functionality": "Head-to-head trick scoring in Classic; Coinche records the contract, with coinche and surcoinche doubling it",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -97,7 +97,7 @@
         "BE",
         "Caribbean"
       ],
-      "functionality": "Tricks above the book of six, race to 5, Classic and Wiezen variants",
+      "functionality": "Tricks above the book of six, race to 5 or 7, set when the match starts",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -116,10 +116,11 @@
       "tags": [
         "contract bridge",
         "rubber bridge",
+        "chicago bridge",
         "duplicate bridge",
         "bridgen"
       ],
-      "functionality": "Contract scoring, Rubber and Duplicate variants",
+      "functionality": "Contract scoring, Chicago (each deal scored on its own, vulnerability set per deal) and Duplicate variants",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -215,7 +216,7 @@
         "EC",
         "BO"
       ],
-      "functionality": "Race to 40 with caidas, limpias and captures beyond 19",
+      "functionality": "Race to 40 with caidas, limpias and the cartón: 20 captured cards score 6, every card above adds one, rounded up to even",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -238,7 +239,7 @@
         "ES",
         "AR"
       ],
-      "functionality": "Four bidding phases (grande, chica, pares, juego), Long (to 40) and Short (to 30) variants",
+      "functionality": "Four bidding phases (grande, chica, pares, juego, or punto), stones for the best pares and juego, órdago, Long (to 40) and Short (to 30) variants",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -251,7 +252,7 @@
       "category": "card",
       "players": {
         "min": 3,
-        "max": 6,
+        "max": 11,
         "perSide": 1
       },
       "tags": [
@@ -260,7 +261,7 @@
         "harten jagen",
         "shooting the moon"
       ],
-      "functionality": "Standard, Omnibus, Spot and Cancellation hearts variants",
+      "functionality": "Standard, Omnibus, Spot and Cancellation hearts variants; Cancellation seats 6 to 11 with two decks, and the moon shot follows the variant",
       "playInApp": true,
       "lowestWins": true,
       "trademark": false,
@@ -308,7 +309,7 @@
         "pontoon",
         "casino card game"
       ],
-      "functionality": "A real dealer deals and plays hands against you, or score hands played with a physical deck: blackjack 3, win 2, push 1, loss 0. Classic (Vegas), European, Atlantic City and Spanish 21 variants",
+      "functionality": "A real dealer deals and plays hands against you in the Classic (Vegas) and European variants, or score hands played with a physical deck: blackjack 3, win 2, push 1, loss 0. Atlantic City and Spanish 21 are scored by hand",
       "playInApp": true,
       "lowestWins": false,
       "trademark": false,
@@ -384,7 +385,7 @@
         "AR",
         "CL"
       ],
-      "functionality": "Race to 5000, Classic and Buraco variants on one engine",
+      "functionality": "Race to 5000, red threes and going out concealed in Classic, Classic and Buraco variants on one engine, solo or in partners",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -406,7 +407,7 @@
         "Dutch rummy",
         "dubbel spel kaarten"
       ],
-      "functionality": "Double deck plus jokers, per-round penalty totals",
+      "functionality": "Double deck plus jokers, tap the winner, per-round penalty totals, optional limit of 100",
       "playInApp": false,
       "lowestWins": true,
       "trademark": false,
@@ -428,7 +429,7 @@
         "mau mau",
         "Dutch card game"
       ],
-      "functionality": "Round penalty scorecard",
+      "functionality": "Round penalty scorecard: tap the winner, the others enter their penalty, optional limit of 100. A Wins only variant ranks by hands won",
       "playInApp": false,
       "lowestWins": true,
       "trademark": false,
@@ -450,7 +451,7 @@
         "Dutch bluffing game",
         "brabants kaartspel"
       ],
-      "functionality": "To 15 and To 10 variants",
+      "functionality": "Pick the hand winner and its value, everyone still in takes it. To 15 and To 10 variants",
       "playInApp": false,
       "lowestWins": true,
       "trademark": false,
@@ -568,7 +569,7 @@
         "PT",
         "BR"
       ],
-      "functionality": "Point capture on a 40-card deck, Classic and Cinque carte variants",
+      "functionality": "Point capture on a 40-card deck, Classic, Cinque carte and Hands won (best of three or five) variants, solo or in partners",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -606,7 +607,7 @@
       "category": "card",
       "players": {
         "min": 2,
-        "max": 4,
+        "max": 6,
         "perSide": 1
       },
       "tags": [
@@ -642,7 +643,7 @@
         "DE",
         "LU"
       ],
-      "functionality": "Bidding and 120-point declarer scoring, Standard and Bock variants",
+      "functionality": "Bidding and 120-point declarer scoring, Kontra and Re, overbid games, Standard and Bock variants",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -665,7 +666,7 @@
         "hidden partners",
         "DE"
       ],
-      "functionality": "48-card double deck scoring, Classic and Hochzeit variants",
+      "functionality": "48-card double deck scoring with Re, Kontra and keine 90 to schwarz announcements, Classic and Hochzeit variants",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -689,7 +690,7 @@
         "AT",
         "LI"
       ],
-      "functionality": "66-point race, Classic and Bela variants",
+      "functionality": "66-point race to 7 game points; closing the stock and failing gives 2, or 3 if the opponent had no trick yet",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -698,11 +699,11 @@
     },
     {
       "id": "tarot",
-      "name": "Königrufen",
+      "name": "Tarot",
       "category": "card",
       "players": {
-        "min": 4,
-        "max": 4,
+        "min": 3,
+        "max": 5,
         "perSide": 1
       },
       "tags": [
@@ -710,12 +711,13 @@
         "koenigrufen",
         "tarock",
         "tarot",
+        "french tarot",
         "called king",
         "AT",
         "FR",
         "CH"
       ],
-      "functionality": "54-card tarock scoring, classic Königrufen and a simplified solo variant",
+      "functionality": "French Tarot by default for 3 to 5 players: contracts from Petite to Garde contre, bouts, petit au bout, poignée and chelem. Königrufen and Königrufen simple for exactly 4: flat contract values, Kontra and bonuses, and Trischaken when everyone passes",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -739,7 +741,7 @@
         "Irish card game",
         "IE"
       ],
-      "functionality": "5 points a trick, Twenty-Five, Forty-Five and 110 variants",
+      "functionality": "5 points a trick, Twenty-Five, Forty-Five (solo or partners) and 110 variants; 110 records the bidder and the bid",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -764,7 +766,7 @@
         "TT",
         "GY"
       ],
-      "functionality": "Scores High, Low, Jack and Game to 14. Seven Up and Caribbean variants",
+      "functionality": "Scores High, Low, Jack and Game to 14, plus kick, beg and hang jack extras. Seven Up and Caribbean variants",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -1265,7 +1267,7 @@
         "japanese crossword",
         "japanse puzzel"
       ],
-      "functionality": "Live picture-logic board from 5x5 to 15x15, row and column run-length clues reveal a titled picture, 32 hand-authored bitmaps each verified to have a unique solution, hints only",
+      "functionality": "Live picture-logic board from 5x5 to 15x15, row and column run-length clues reveal a titled picture, 32 hand-authored bitmaps each verified to have a unique solution, Fill and Cross modes with drag-fill, undo and hints",
       "playInApp": true,
       "lowestWins": true,
       "trademark": false,
@@ -1587,7 +1589,7 @@
         "tile rummy",
         "joker tiles"
       ],
-      "functionality": "Per-round tile scoring for the physical set",
+      "functionality": "Per-round tile scoring for the physical set, including a blocked round",
       "playInApp": false,
       "lowestWins": false,
       "trademark": true,
@@ -1634,7 +1636,7 @@
         "dartbord",
         "oche"
       ],
-      "functionality": "Leg scoring with an on-screen dartboard for entering the throws you made. 501 and 301 variants",
+      "functionality": "Leg scoring with an on-screen dartboard for entering the throws you made. 501, 301 and 501 double out variants",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -1721,7 +1723,7 @@
       "category": "sports",
       "players": {
         "min": 2,
-        "max": 2,
+        "max": 4,
         "perSide": 1
       },
       "tags": [
@@ -1730,7 +1732,7 @@
         "tiebreak",
         "match score"
       ],
-      "functionality": "Games, sets and match scoring. Best of 3 and Best of 5 sets",
+      "functionality": "Games, sets and match scoring, singles or doubles. Best of 3 and Best of 5 sets",
       "playInApp": false,
       "lowestWins": false,
       "trademark": false,
@@ -1870,12 +1872,12 @@
         "any game",
         "free scorekeeper"
       ],
-      "functionality": "Always free, no purchase. An in-app card and dice table for a game you brought yourself: pick how many cards and dice to deal, deal them per player or to a shared table, and keep score by hand",
+      "functionality": "Always free, no purchase. An in-app card and dice table for a game you brought yourself: pick how many cards and dice to deal, deal them per player or to a shared table, and keep score by hand. Plays together on several phones, where each player sees only their own hand",
       "playInApp": true,
       "lowestWins": false,
       "trademark": false,
       "vsComputer": false,
-      "playTogether": false
+      "playTogether": true
     }
   ]
 }

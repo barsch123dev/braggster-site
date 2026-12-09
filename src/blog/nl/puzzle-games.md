@@ -15,7 +15,7 @@ secondary_keywords:
   - "puzzelspellen zonder advertenties"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -156,7 +156,9 @@ foute invoer.** Zet een fout cijfer neer en de app knippert niet rood. Fouten wo
 geteld en onthuld in de samenvatting aan het eind. Een puzzel die je meteen vertelt dat je fout zit,
 is eigenlijk geen logicapuzzel meer, het is een gokspel met een validator.
 
-Hulpmiddelen zijn alleen potloodnotities en hints, afhankelijk van de puzzel.
+Hulpmiddelen zijn potloodnotities, hints en Ongedaan maken, afhankelijk van de puzzel. Bij de
+cijferpuzzels markeert **Toon foute vakjes** de foute vakjes voor de prijs van één hint, zodra alle
+vakjes zijn ingevuld maar de puzzel niet is opgelost.
 
 ## Waarom unieke oplossingen ertoe doen
 

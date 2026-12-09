@@ -15,7 +15,7 @@ secondary_keywords:
   - "jeux de reflexion hors ligne"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -163,7 +163,9 @@ erreurs sont comptées en silence et révélées dans le résumé final. Un puzz
 immédiatement que tu t'es trompé n'est plus vraiment un puzzle logique, c'est un jeu de devinette
 avec un validateur.
 
-L'aide se limite aux notes au crayon et aux indices, selon le puzzle.
+Les aides sont les notes au crayon, les indices et Annuler, selon le puzzle. Sur les grilles de
+chiffres, une fois toutes les cases remplies sans que le puzzle soit résolu, **Montrer les cases
+fausses** marque celles qui sont fausses au prix d'un indice.
 
 ## Pourquoi la solution unique compte
 

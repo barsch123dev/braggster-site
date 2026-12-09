@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Pesten og Vri åtter: Regler og poeng for det nederlandske kortspillet
@@ -80,9 +80,10 @@ pestkaarten, med jokeren som tyngst av alle. Lavest sum gjennom serien vinner.
 Alternativet, enklere og vanligere ved familiebord, er å føre **vunne runder**: spilleren som går ut,
 tar runden, og dere spiller til et avtalt tall.
 
-Braggsters Pesten-poengark følger straffetellingen: etter hver hånd legger du inn straffepoengene hver
-spiller sitter igjen med, vinneren legger inn 0, og arket fører de løpende summene med lavest i
-ledelsen. Det finnes ingen egen modus for vunne runder. Grunnen til å bruke et poengark i det hele tatt
+Braggsters Pesten-poengark følger straffetellingen: etter hver hånd trykker du på vinneren, legger inn
+straffepoengene hver av de andre spillerne sitter igjen med, og arket fører de løpende summene med
+lavest i ledelsen. Du kan sette en grense på 100 når kampen starter. For bord som teller vunne runder,
+noterer varianten Bare seire bare hvem som gikk ut, og rangerer etter vunne hender. Grunnen til å bruke et poengark i det hele tatt
 for et så enkelt spill er ikke regnestykket, men oversikten: en Pesten-kveld er ti eller femten runder,
 og spørsmålet på slutten er hvem som egentlig vant kvelden.
 

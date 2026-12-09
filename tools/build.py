@@ -1107,7 +1107,8 @@ def page_values(loc: dict[str, str], root: str, ldir: str) -> dict[str, str]:
         terms_href=f"{root}{ldir}terms/",
         together_href=f"{root}{ldir}play-together/",
         # The home page's "New" banner points here; move it with the banner.
-        announce_href=f"{root}{ldir}games/memory/",
+        # 4.1 announces the Statistics redesign, which is a features card.
+        announce_href=f"{root}{ldir}#features",
         store_href=APP_STORE_URL,
         play_store_href=PLAY_STORE_URL,
         contact_email=CONTACT_EMAIL,

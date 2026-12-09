@@ -16,7 +16,7 @@ secondary_keywords:
   - "sudoku notizen"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -114,7 +114,9 @@ sicher sein.
 Fehler werden still gezählt und in der Lösungszusammenfassung am Ende angezeigt, sodass du erfährst,
 wie sauber deine Lösung war, ohne bei jedem Schritt bevormundet zu werden.
 
-Verfügbare Hilfen: **Notizen und Hinweise.** Sonst nichts.
+Verfügbare Hilfen: **Notizen, Hinweise und Rückgängig.** Sobald jedes Feld ausgefüllt, das Rätsel
+aber nicht gelöst ist, sagt die App das, und **Falsche Felder zeigen** markiert die falschen Ziffern
+für den Preis eines Hinweises. Sonst nichts.
 
 ## Wie eine Lösung gewertet wird
 
@@ -136,7 +138,8 @@ Nicht während des Spiels. Fehler werden still gezählt und in der Lösungszusam
 gilt bewusst für jedes Rätsel in der App.
 
 **Kann ich Notizen benutzen?**
-Ja. Notizen und Hinweise sind die beiden Hilfen.
+Ja. Notizen sind eine der Hilfen, neben Hinweisen, Rückgängig und Falsche Felder zeigen bei einem
+vollen Gitter.
 
 **Wiederholen sich die Rätsel jemals?**
 Nein. Sie werden auf Abruf frisch aus einem seed-basierten Generator erzeugt statt aus einer

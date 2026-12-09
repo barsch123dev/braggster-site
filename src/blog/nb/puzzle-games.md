@@ -15,7 +15,7 @@ secondary_keywords:
   - "hjernetrim uten reklame"
 search_intent: informational
 priority: 1
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -150,7 +150,9 @@ tegn mens du spiller.** Skriver du et galt siffer, blinker ikke appen rødt mot 
 og vises i oppsummeringen av løsningen til slutt. En oppgave som forteller deg med en gang at du tar
 feil, er egentlig ikke en logikkoppgave lenger, men et gjettespill med kontrollør.
 
-Hjelpemidlene er bare blyantnotater og hint, avhengig av oppgaven.
+Hjelpemidlene er blyantnotater, hint og Angre, avhengig av oppgaven. På tallrutenettene markerer
+**Vis feil ruter** de feil rutene for prisen av ett hint, når alle rutene er fylt ut, men oppgaven
+ikke er løst.
 
 ## Hvorfor entydige løsninger er viktige
 

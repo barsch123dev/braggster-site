@@ -15,7 +15,7 @@ secondary_keywords:
   - "come migliorare a sudoku"
   - "sudoku appunti a matita"
 search_intent: informational
-updated: 2026-10-21
+updated: 2026-12-09
 priority: 1
 schema:
   - Article
@@ -110,7 +110,9 @@ sicuro.
 Gli errori vengono contati in silenzio e rivelati nel riepilogo finale, così scopri quanto è stata
 pulita la tua risoluzione senza essere seguito passo passo.
 
-Aiuti disponibili: **appunti a matita e suggerimenti.** Nient'altro.
+Aiuti disponibili: **appunti a matita, suggerimenti e Annulla.** Quando tutte le caselle sono piene
+ma il puzzle non è risolto, l'app lo dice, e **Mostra caselle sbagliate** segna le cifre sbagliate al
+prezzo di un suggerimento. Nient'altro.
 
 ## Come viene calcolato il punteggio
 
@@ -131,7 +133,8 @@ Medio, Difficile e Diabolico richiedono più dei singoli, con meno caselle date 
 Non mentre giochi. Gli errori vengono contati in silenzio e mostrati nel riepilogo finale. È deliberato per ogni puzzle dell'app.
 
 **Posso usare gli appunti a matita?**
-Sì. Appunti a matita e suggerimenti sono i due aiuti disponibili.
+Sì. Gli appunti a matita sono uno degli aiuti, insieme a suggerimenti, Annulla e Mostra caselle
+sbagliate su una griglia piena.
 
 **I puzzle si ripetono mai?**
 No. Sono generati al momento da un generatore con seme invece che presi da un archivio già pronto,

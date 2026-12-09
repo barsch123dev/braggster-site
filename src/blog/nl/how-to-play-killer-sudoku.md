@@ -16,7 +16,7 @@ secondary_keywords:
   - "somsudoku uitleg"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -120,9 +120,10 @@ Het Killer-bord hergebruikt de roosteropbouw van Sudoku en voegt een kooilaag to
 gestippelde kooiranden en een somlabel in de hoek. Vijf tinten is genoeg om naast elkaar liggende
 kooien altijd te laten verschillen zonder dat het rooster een kleurkaart wordt.
 
-Hulpmiddelen zijn potloodnotities en hints. Er is nergens in de puzzels van Braggster directe feedback
-bij een foute invoer, dus fouten worden stilzwijgend geteld en pas onthuld in de samenvatting na
-afloop. De score is oplostijd plus een straf per fout en per hint, en het laagste totaal wint.
+Hulpmiddelen zijn potloodnotities, hints en Ongedaan maken. Er is nergens in de puzzels van
+Braggster directe feedback bij een foute invoer, dus fouten worden stilzwijgend geteld en pas onthuld
+in de samenvatting na afloop. Zodra alle vakjes zijn ingevuld maar de puzzel niet is opgelost,
+markeert Toon foute vakjes de foute cijfers voor de prijs van één hint. De score is oplostijd plus een straf per fout en per hint, en het laagste totaal wint.
 
 ## Veelgestelde vragen
 

@@ -17,7 +17,7 @@ secondary_keywords:
 search_intent: informational
 priority: 1
 published: 2026-09-28
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -32,6 +32,7 @@ internal_links:
   - /games/backgammon/
   - /games/reversi/
   - /games/memory/
+  - /games/freestyle/
   - /blog/how-to-score-yahtzee/
   - /blog/how-to-play-memory/
   - /blog/how-to-score-backgammon/
@@ -115,6 +116,8 @@ In beide gevallen hoef je geen account aan te maken, en er is geen gebruikersnaa
 - **[Memory](/games/memory/)**, voor maximaal zes spelers. Alleen de telefoon van de gastheer kent de
   indeling; elke andere telefoon ziet de kaarten die open liggen en verder niets, dus niemand kan
   spieken. Zie [Memory spelen](/blog/how-to-play-memory/).
+- **[Freestyle](/games/freestyle/)**, de gratis kaart- en dobbeltafel, waar elke speler alleen zijn
+  eigen hand ziet.
 
 ![Een Yahtzee-scoreformulier voor Alex, Sam, Mia en Lee, met daaronder de digitale worp van Alex en wat die worp in elke categorie zou opleveren](shot:yahtzee "Yahtzee, met digitale dobbelstenen voor de hele tafel.")
 ![Een schaakbord in de beginopstelling, Alex is aan zet tegen Sam, met een wit paard geselecteerd en zijn twee mogelijke zetten gemarkeerd](shot:chess "Schaken, met elke geldige zet gecontroleerd.")
@@ -174,7 +177,7 @@ een uitnodigingslink. Beide spelers zien het bord live en zetten vanaf hun eigen
 **Kunnen we online spelen met vrienden die niet in dezelfde ruimte zijn?**
 Ja. Start een tafel, tik op **Uitnodiging sturen** en stuur de link via WhatsApp of een andere app, of
 lees de code van 8 tekens voor. Het werkt met Yahtzee, Memory, Chess, Checkers, International draughts,
-Backgammon en Othello. Je hoeft geen account aan te maken, meedoen is gratis en de partij is
+Backgammon, Othello en Freestyle. Je hoeft geen account aan te maken, meedoen is gratis en de partij is
 end-to-end versleuteld, dus de server geeft alles alleen door en kan het niet lezen.
 
 **Hebben we een internetverbinding nodig?**
@@ -189,6 +192,7 @@ en spelers online kunnen één tafel delen.
 **Hoeveel spelers kunnen aan een tafel meedoen?**
 Yahtzee en Memory zijn er voor maximaal zes spelers, een telefoon per speler. Chess, Checkers, International
 draughts, Backgammon en Othello zijn spellen voor twee spelers, dus twee telefoons.
+Freestyle is er voor maximaal acht spelers, een telefoon per speler.
 
 **Moet iedereen het spel kopen?**
 Nee. Alleen de gastheer heeft het spel nodig. Meedoen aan een tafel is gratis, op wifi en online.

@@ -17,7 +17,7 @@ secondary_keywords:
 search_intent: informational
 priority: 1
 published: 2026-09-28
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -32,6 +32,7 @@ internal_links:
   - /games/backgammon/
   - /games/reversi/
   - /games/memory/
+  - /games/freestyle/
   - /blog/how-to-score-yahtzee/
   - /blog/how-to-play-memory/
   - /blog/how-to-score-backgammon/
@@ -116,6 +117,8 @@ Nos dois casos não há conta para criar, nem nome de usuário, nem lista de ami
 - **[Memory](/games/memory/)**, para até seis jogadores. Só o celular do anfitrião guarda a posição das
   cartas; todos os outros celulares veem as cartas viradas para cima e mais nada, então ninguém
   consegue espiar. Veja [como jogar Memory](/blog/how-to-play-memory/).
+- **[Freestyle](/games/freestyle/)**, a mesa gratuita de cartas e dados, em que cada jogador vê só a
+  própria mão.
 
 ![Uma planilha de Yahtzee para Alex, Sam, Mia e Lee, com a rolagem de dados digital de Alex embaixo e quanto essa rolagem valeria em cada categoria](shot:yahtzee "Yahtzee, com dados digitais para a mesa toda.")
 ![Um tabuleiro de xadrez na posição inicial, vez de Alex contra Sam, com um cavalo branco selecionado e seus dois lances possíveis marcados](shot:chess "Xadrez, com todo lance legal garantido.")
@@ -175,7 +178,7 @@ um link de convite. Os dois jogadores veem o tabuleiro ao vivo e cada um joga do
 **Dá para jogar online com amigos que não estão no mesmo lugar?**
 Dá. Abra uma mesa, toque em **Enviar um convite** e mande o link por WhatsApp ou outro app, ou fale o
 código de 8 caracteres em voz alta. Funciona com Yahtzee, Memory, Chess, Checkers, International
-draughts, Backgammon e Othello. Não há conta para criar, entrar é grátis e a partida é criptografada de ponta a
+draughts, Backgammon, Othello e Freestyle. Não há conta para criar, entrar é grátis e a partida é criptografada de ponta a
 ponta, então o servidor só repassa e não consegue ler.
 
 **Precisamos de conexão com a internet?**
@@ -190,6 +193,7 @@ joga online podem dividir a mesma mesa.
 **Quantos jogadores podem entrar em uma mesa?**
 O Yahtzee e o Memory aceitam até seis jogadores, um celular para cada um. Chess, Checkers, International
 draughts, Backgammon e Othello são jogos para dois jogadores, então dois celulares.
+O Freestyle aceita até oito jogadores, um celular para cada um.
 
 **Todo mundo precisa comprar o jogo?**
 Não. Só o anfitrião precisa ter o jogo. Entrar em uma mesa é grátis, na Wi-Fi e online.

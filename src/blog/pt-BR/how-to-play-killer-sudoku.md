@@ -16,7 +16,7 @@ secondary_keywords:
   - "como jogar sudoku de somas"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -121,9 +121,10 @@ O tabuleiro Killer reaproveita a anatomia de grade do Sudoku e soma uma camada d
 tons, bordas de gaiola tracejadas e uma etiqueta de soma no canto. Cinco tons bastam para gaiolas
 vizinhas sempre diferirem sem a grade virar um gráfico de cores.
 
-As ajudas são anotações a lápis e dicas. Não existe feedback ao vivo de entrada errada em nenhum
-quebra-cabeça do Braggster, então os erros são contados silenciosamente e revelados no resumo da
-solução. A pontuação é o tempo de resolução mais uma penalidade por erro e por dica, e menor
+As ajudas são anotações a lápis, dicas e Desfazer. Não existe feedback ao vivo de entrada errada em
+nenhum quebra-cabeça do Braggster, então os erros são contados silenciosamente e revelados no resumo
+da solução. Quando todas as casas estão preenchidas mas o quebra-cabeça não está resolvido, Mostrar
+casas erradas marca os dígitos errados ao custo de uma dica. A pontuação é o tempo de resolução mais uma penalidade por erro e por dica, e menor
 pontuação vence.
 
 ## Perguntas frequentes

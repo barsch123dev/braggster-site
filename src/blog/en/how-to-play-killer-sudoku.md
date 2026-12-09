@@ -16,7 +16,7 @@ secondary_keywords:
   - "sum sudoku how to play"
 search_intent: informational
 priority: 1
-updated: 2026-10-21
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -117,8 +117,9 @@ The Killer board reuses Sudoku's grid anatomy and adds a cage layer: five tints,
 and a corner sum label. Five tints is enough for adjacent cages to always differ without the grid
 turning into a colour chart.
 
-Assists are pencil notes and hints. There is no live wrong entry feedback anywhere in Braggster's
-puzzles, so mistakes are counted silently and revealed in the solve summary. Scoring is solve time
+Assists are pencil notes, hints and Undo. There is no live wrong entry feedback anywhere in Braggster's
+puzzles, so mistakes are counted silently and revealed in the solve summary. Once every cell is filled
+but the puzzle is not solved, Show wrong cells marks the wrong digits for the price of one hint. Scoring is solve time
 plus a penalty per mistake and hint, lowest wins.
 
 ## Frequently asked questions

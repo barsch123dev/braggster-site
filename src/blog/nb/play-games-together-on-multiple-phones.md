@@ -16,7 +16,7 @@ secondary_keywords:
 search_intent: informational
 priority: 1
 published: 2026-09-28
-updated: 2026-11-26
+updated: 2026-12-09
 schema:
   - Article
   - FAQPage
@@ -31,6 +31,7 @@ internal_links:
   - /games/backgammon/
   - /games/reversi/
   - /games/memory/
+  - /games/freestyle/
   - /blog/how-to-score-yahtzee/
   - /blog/how-to-play-memory/
   - /blog/how-to-score-backgammon/
@@ -110,6 +111,8 @@ Uansett er det ingen konto å opprette, ingen brukernavn og ingen vennliste.
 - **[Memory](/games/memory/)**, for opptil seks spillere. Bare vertens telefon har oppsettet. Alle de
   andre telefonene ser kortene som ligger åpne og ingenting mer, så ingen kan titte. Se
   [slik spiller du Memory](/blog/how-to-play-memory/).
+- **[Freestyle](/games/freestyle/)**, det gratis kort- og terningbordet, der hver spiller bare ser
+  sin egen hånd.
 
 ![En Yatzy-poengblokk for Alex, Sam, Mia og Lee, med Alex' digitale terningkast under og hva kastet ville gitt i hver kategori](shot:yahtzee "Yatzy, med digitale terninger for hele bordet.")
 ![Et sjakkbrett i utgangsstilling der Alex skal trekke mot Sam, en hvit springer er valgt og de to mulige trekkene er markert](shot:chess "Sjakk, med alle lovlige trekk håndhevet.")
@@ -167,8 +170,8 @@ med en invitasjonslenke. Begge spillerne ser brettet live, og hver flytter fra s
 
 **Kan vi spille på nett med venner som ikke er i samme rom?**
 Ja. Start et bord, trykk på **Send en invitasjon** og send lenken i WhatsApp eller en annen app, eller
-les opp koden på 8 tegn. Det fungerer med Yatzy, Memory, sjakk, dam, internasjonal dam, backgammon og
-Othello. Du trenger ingen konto, det er gratis å bli med, og partiet er ende-til-ende-kryptert, så
+les opp koden på 8 tegn. Det fungerer med Yatzy, Memory, sjakk, dam, internasjonal dam, backgammon,
+Othello og Freestyle. Du trenger ingen konto, det er gratis å bli med, og partiet er ende-til-ende-kryptert, så
 serveren bare sender det videre og kan ikke lese det.
 
 **Trenger vi internettforbindelse?**
@@ -183,6 +186,7 @@ nett kan dele ett bord.
 **Hvor mange spillere kan bli med på et bord?**
 Yatzy og Memory tar opptil seks spillere, hver sin telefon. Sjakk, dam, internasjonal dam, backgammon
 og Othello er spill for to, så to telefoner.
+Freestyle tar opptil åtte spillere, hver sin telefon.
 
 **Må alle kjøpe spillet?**
 Nei. Bare verten trenger spillet. Det er gratis å bli med på et bord, både på Wi-Fi og på nett.

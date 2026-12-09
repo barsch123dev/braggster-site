@@ -24,7 +24,7 @@ internal_links:
   - /games/
   - /blog/card-game-score-sheets/
 trademark_note: null
-updated: 2026-10-21
+updated: 2026-12-09
 ---
 
 # Bridgen pisteytys selitettynä: sopimukset, haavoittuvuus ja rubberit
@@ -114,13 +114,14 @@ Pistelomake noudattaa paperista blokkia: yksi sarake kutakin paria kohti ja viiv
 jaosta kirjaat, kuka pelasi sopimuksen, tarjoustason, valttimaan, mahdollisen kontran tai rekontran,
 onko puoli haavoittuva ja montako tikkiä se voitti. Braggster kirjoittaa sopimuspisteet viivan alle
 pelinviejäpuolen sarakkeeseen ja bonukset viivan yläpuolelle, tai puolustajille sakon viivan
-yläpuolelle, jos sopimus kaatuu, ja pitää kummallekin puolelle kokonaissumman. Rubber ja Duplicate
+yläpuolelle, jos sopimus kaatuu, ja pitää kummallekin puolelle kokonaissumman. Chicago ja Duplicate
 ovat molemmat mukana.
 
-Se pisteyttää jokaisen jaon erikseen, joten kytket haavoittuvuuden itse päälle, kun puoli on voittanut
-ensimmäisen pelikatkonsa. Se lisää pelikatkobonuksen, kun jaon sopimus yltää 100:aan, mutta ei kuljeta
-osapisteitä eteenpäin eikä lisää rubberbonusta tai honnöörejä, joten lisää ne itse, jos pöydässänne
-pelataan niillä.
+Se pisteyttää jokaisen jaon erikseen, ja juuri niin Chicago toimii: neljä jakoa sarjassa ja kiinteä
+haavoittuvuus jokaiselle jaolle, ja kytket haavoittuvuuden päälle jokaisessa jaossa, jossa pelinviejän
+puoli on haavoittuva. Se lisää pelikatkobonuksen, kun jaon sopimus yltää 100:aan, ja muuten 50 pisteen
+osapelibonuksen, mutta ei kuljeta osapisteitä eteenpäin eikä lisää rubberbonusta tai honnöörejä, joten
+lisää ne itse, jos pöydässänne pelataan niillä.
 
 Digitaalisen lomakkeen tarkoitus ei ole se, että bridgen pisteytys olisi käsin mahdotonta. Se on se,
 että kontrattujen alitikkien sarja ja haavoittuvuuskytkin ovat juuri sellaisia sääntöjä, joita
